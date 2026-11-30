@@ -50,6 +50,7 @@ export default (c) => {
       <ul class="acces-liste" data-anime="cascade">
         ${['tram', 'bus', 'voiture', 'parking', 'pied'].map((k) => html`<li><span class="acces-pastille" aria-hidden="true">${{ tram: 'T6', bus: 'Bus', voiture: 'Auto', parking: 'P', pied: '→' }[k]}</span><span>${T(k)}</span></li>`)}
       </ul>
+      <p class="acces-itineraire" data-anime><a class="bouton bouton--contour" href="https://www.google.com/maps/dir/?api=1&amp;destination=10+avenue+Louis+Breguet+78140+V%C3%A9lizy-Villacoublay" target="_blank" rel="noopener">${T('itineraire')}<span class="visuellement-cache"> (${c.s('commun.nouvelOnglet')})</span></a></p>
       ${c.media({ nom: 'salle-attente', alt: c.s('contact.attenteAlt'), cadrage: '50% 55%', classe: 'acces-media', sizes: '(max-width: 760px) 100vw, 40vw', attrs: 'data-anime="rideau"' })}
     </div>
   </div>
@@ -57,6 +58,7 @@ export default (c) => {
 
 <section class="formulaire-bloc conteneur" id="formulaire">
   <div class="section-tete">${titre(c, { texte: c.s('contact.formTitre') })}<p data-anime>${T('formTexte')}</p><p data-anime>${T('zone')}</p></div>
+  <p class="raccourci-rdv" data-anime><span>${T('raccourci')}</span> ${c.lien('seances-et-tarifs', { ancre: 'rendez-vous', classe: 'lien-fleche', texte: html`${T('raccourciLien')} <span aria-hidden="true">→</span>` })}</p>
   <form data-formulaire class="formulaire" action="#" novalidate data-anime>
     <div class="formulaire-deux">
       <div class="champ"><label for="f-prenom">${T('prenom')}</label><input id="f-prenom" name="prenom" autocomplete="given-name" required></div>
@@ -70,7 +72,6 @@ export default (c) => {
       <div class="champ"><label for="f-sujet">${T('sujet')}</label>
         <select id="f-sujet" name="sujet">
           <option value="info" selected>${T('sujetInfo')}</option>
-          <option value="rendez-vous">${T('sujetRdv')}</option>
           <option value="cadeau">${T('sujetCadeau')}</option>
           <option value="entreprise">${T('sujetEntreprise')}</option>
           <option value="atelier">${T('sujetAtelier')}</option>

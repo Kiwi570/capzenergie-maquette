@@ -1,0 +1,7 @@
+[
+  { "id": "bois", "nom": "Le Bois", "saison": "Printemps", "emotion": "la colère", "qualite": "L'élan, la croissance, l'envie d'avancer." },
+  { "id": "feu", "nom": "Le Feu", "saison": "Été", "emotion": "la joie", "qualite": "La chaleur, le lien aux autres, le rayonnement." },
+  { "id": "terre", "nom": "La Terre", "saison": "Fin de l'été", "emotion": "les soucis", "qualite": "L'ancrage, la stabilité, ce qui nourrit." },
+  { "id": "metal", "nom": "Le Métal", "saison": "Automne", "emotion": "la tristesse", "qualite": "Le tri, le lâcher-prise, la respiration." },
+  { "id": "eau", "nom": "L'Eau", "saison": "Hiver", "emotion": "la peur", "qualite": "Le repos, les réserves, le retour à soi." }
+]

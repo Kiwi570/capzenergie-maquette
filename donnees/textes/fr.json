@@ -91,29 +91,20 @@
       "action": "Prendre rendez-vous",
       "secondaire": "Quel est votre besoin ?",
       "info": "1re séance · 1 h 30 · 90 €",
-      "lieu": "Au cabinet, en entreprise ou à distance"
+      "lieu": "Au cabinet, en entreprise ou à distance",
+      "soleil": "Lever le soleil : six respirations guidées, une minute",
+      "aide": "Tirez le soleil vers le haut : six respirations, une minute.",
+      "arreter": "Arrêter la respiration"
     },
     "cap": {
       "surtitre": "En quoi puis-je vous aider ?",
       "titre": "Quel est votre cap ?",
-      "texte": "Choisissez ce qui vous amène : l'aiguille vous montre l'accompagnement qui vous correspond.",
+      "texte": "Tournez l'aiguille, ou choisissez ce qui vous amène : l'accompagnement qui vous correspond s'affiche.",
       "groupe": "Ce qui vous amène",
       "techniques": "Techniques :",
       "voir": "Voir"
     },
-    "approche": {
-      "titre": "Deux savoirs, une seule personne",
-      "texte": "L'accompagnement réunit deux regards sur le corps : chacun porte en soi des ressources pour retrouver son équilibre.",
-      "occident": "L'Occident",
-      "occidentTexte": "Anatomie, physiologie, système nerveux : comprendre comment le corps réagit au stress et à la douleur.",
-      "orient": "L'Orient",
-      "orientTexte": "Centres d'énergie, méridiens, cinq éléments et voie chamanique : écouter ce que le corps exprime."
-    },
     "techniques": {
-      "surtitre": "Des techniques qui se combinent",
-      "titre": "Ce qui se passe sous les mains",
-      "texte": "Selon vous, Carole associe une ou plusieurs techniques dans la même séance.",
-      "region": "Les techniques, faites glisser",
       "lien": "Toutes les techniques"
     },
     "respirer": {
@@ -148,7 +139,9 @@
       "enfants": "Enfants : 30 min · 40 € jusqu'à 5 ans, 45 min · 55 € de 6 à 10 ans.",
       "cadeau": "Offrir une séance",
       "tous": "Tous les tarifs",
-      "choisir": "Réserver"
+      "choisir": "Réserver",
+      "enfantsTitre": "Enfants",
+      "adoPrix": "Tarif adulte"
     },
     "carole": {
       "surtitre": "Qui suis-je ?",
@@ -169,7 +162,8 @@
       "lieu": "Au cabinet, en petit groupe · 25 € par personne",
       "horaire": "Horaire confirmé à l'inscription",
       "action": "Réserver ma place",
-      "alt": "Tapis de yoga disposés en cercle avec coussins et couvertures"
+      "alt": "Tapis de yoga disposés en cercle avec coussins et couvertures",
+      "suite": "Le soleil du haut de page vous a fait respirer ? L'atelier prolonge l'exercice, en petit groupe."
     },
     "fin": {
       "citation": "Un voyage de mille lieues commence toujours par un premier pas.",
@@ -177,6 +171,28 @@
       "texte": "Le premier pas, c'est une première séance d'1 h 30, pour définir ensemble votre accompagnement.",
       "action": "Prendre rendez-vous",
       "acces": "Tram T6, stations Robert Wagner ou L'Onde · Parking gratuit"
+    },
+    "savoirs": {
+      "surtitre": "Deux savoirs, une seule personne",
+      "titre": "Ce qui se passe *sous les mains*",
+      "texte": "L'accompagnement réunit deux regards sur le corps. Touchez le pied, faites tourner la roue.",
+      "occident": "L'Occident",
+      "piedTitre": "La carte réflexe du pied",
+      "piedTexte": "Sous les pouces de Carole, chaque zone du pied correspond à une partie du corps. Touchez le pied.",
+      "piedGroupe": "Zones réflexes du pied",
+      "piedNote": "Une carte de la réflexologie, pas un diagnostic.",
+      "orient": "L'Orient",
+      "roueTitre": "Les cinq éléments",
+      "roueTexte": "Dans l'énergétique chinoise, cinq éléments se nourrissent l'un l'autre au fil des saisons. Faites tourner la roue.",
+      "roueGroupe": "Les cinq éléments",
+      "saison": "Saison :",
+      "emotion": "Émotion :",
+      "aussi": "Et aussi, selon vos besoins"
+    },
+    "cadeau": {
+      "titre": "Noël approche :",
+      "texte": "offrez une séance. Cartes cadeaux de 60 à 150 €, électroniques ou papier.",
+      "action": "Composer une carte"
     }
   },
   "accompagnements": {
@@ -198,7 +214,10 @@
     "sante": "Ces séances accompagnent, elles ne remplacent ni un traitement ni un diagnostic médical. Signalez tout problème de santé.",
     "finTitre": "Pas sûr de votre cap ?",
     "finTexte": "Appelez Carole ou commencez par une première séance : elle sert justement à faire le point.",
-    "finAction": "Prendre rendez-vous"
+    "finAction": "Prendre rendez-vous",
+    "courbe": "suivez le point : 5 secondes à la montée, 5 à la descente.",
+    "courbeLien": "Respirer avec le soleil de l'accueil",
+    "corpsTitre": "Où sont les tensions ?"
   },
   "entreprises": {
     "surtitre": "Entreprises · Qualité de vie au travail",
@@ -226,7 +245,22 @@
     "financementTexte": "Contrat de 3 heures de prestations au minimum, devis personnalisé.",
     "devisSurtitre": "Devis",
     "devisTitre": "Parlons de votre équipe",
-    "devisTexte": "Trois étapes, une minute : Carole vous rappelle avec une proposition."
+    "devisTexte": "Trois étapes, une minute : Carole vous rappelle avec une proposition.",
+    "actionCourte": "Devis",
+    "baroSurtitre": "Baromètre d'équipe",
+    "baroTitre": "Quel format pour *votre équipe* ?",
+    "baroTexte": "Trois questions : l'aiguille indique le format qui convient, et la demande de devis se remplit d'elle-même.",
+    "baroQ1": "Ce que vous cherchez",
+    "baroO1": "Soulager les tensions, au poste",
+    "baroO2": "Apprendre ensemble à gérer le stress",
+    "baroO3": "Un peu des deux",
+    "baroQ2": "Le moment",
+    "baroQ3": "L'équipe",
+    "baroE1": "Moins de 10 personnes",
+    "baroE2": "10 à 30 personnes",
+    "baroE3": "Plus de 30 personnes",
+    "baroResultat": "Format conseillé :",
+    "baroAction": "Préparer cette demande"
   },
   "carole": {
     "surtitre": "Qui suis-je ?",
@@ -237,7 +271,7 @@
     "action": "Prendre rendez-vous",
     "info": "Praticienne agréée FFMBE · adhérente au SPR",
     "citation": "Un voyage de mille lieues commence toujours par un premier pas.",
-    "auteur": "Lao Tseu",
+    "auteur": "Platon",
     "parcoursTitre": "Le parcours",
     "hublotAlt": "Vue par un hublot d'avion sur une mer de nuages au lever du soleil",
     "techniquesTitre": "Les techniques",
@@ -254,7 +288,7 @@
     "finTitre": "Faire connaissance",
     "finTexte": "La première séance commence par un échange : vos attentes, vos questions, votre rythme.",
     "salonAlt": "Le stand Cap ZENergie au salon du bien-être de Jouy-en-Josas",
-    "citationCite": "« Un voyage de mille lieues commence toujours par un premier pas. »"
+    "citationCite": "« Les maux du corps sont les mots de l'âme. »"
   },
   "seances": {
     "surtitre": "Séances et tarifs",
@@ -284,7 +318,11 @@
     "faqTitre": "Questions fréquentes",
     "mediation": "Médiation de la consommation : CNPM, 27 avenue de la Libération, 42400 Saint-Chamond.",
     "finTitre": "Une question avant de réserver ?",
-    "finTexte": "Carole répond entre deux séances, par téléphone ou par SMS."
+    "finTexte": "Carole répond entre deux séances, par téléphone ou par SMS.",
+    "ageLibelle": "Âge de l'enfant :",
+    "ans": "ans",
+    "faqSurtitre": "Avant de réserver",
+    "faqTexte": "Les questions que l'on pose le plus souvent avant une première séance."
   },
   "contact": {
     "surtitre": "Contact et accès",
@@ -324,7 +362,10 @@
     "message": "Votre message",
     "donnees": "Vos coordonnées servent seulement à vous répondre. <span class=\"a-completer\">Politique de confidentialité : à compléter</span>.",
     "envoyer": "Envoyer le message",
-    "zone": "Séances au cabinet, en entreprise ou à distance."
+    "zone": "Séances au cabinet, en entreprise ou à distance.",
+    "raccourci": "Pour un rendez-vous, le plus simple :",
+    "raccourciLien": "choisir un créneau en ligne",
+    "itineraire": "Ouvrir l'itinéraire"
   },
   "introuvable": {
     "surtitre": "Erreur 404",
@@ -389,7 +430,7 @@
     "q4": "Votre demande de rendez-vous",
     "confirmer": "Demander ce rendez-vous",
     "merci": "Demande notée (démonstration)",
-    "merciTexte": "Sur le vrai site, Carole confirmera ce créneau par SMS. Ici, rien n'a été envoyé.",
+    "merciTexte": "Sur le vrai site, Carole confirmerait ce créneau par SMS. Le jour venu, prévoyez une tenue souple. Ici, rien n'a été envoyé.",
     "nouveau": "Nouvelle demande",
     "parPersonne": "par personne, à régler à l'avance",
     "sms": "SMS ou appel :"

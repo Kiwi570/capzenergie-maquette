@@ -6,13 +6,13 @@
       "langue": "fr",
       "fichier": "assets/partage/accompagnements-fr.jpg",
       "gabarit": "droite",
-      "image": "grok/stress-960.webp",
-      "poids": 62074,
+      "image": "massage-dos-1440.webp",
+      "poids": 78596,
       "sujet": {
-        "x": 600,
-        "y": 0,
-        "l": 573,
-        "h": 630
+        "x": 697,
+        "y": 222,
+        "l": 407,
+        "h": 241
       },
       "textes": [
         {
@@ -32,6 +32,12 @@
           "y": 543,
           "l": 480,
           "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 88,
+          "h": 630
         }
       ],
       "recouvrement": 0
@@ -42,7 +48,7 @@
       "fichier": "assets/partage/accueil-fr.jpg",
       "gabarit": "droite",
       "image": "carole-seance-1200.webp",
-      "poids": 68730,
+      "poids": 65658,
       "sujet": {
         "x": 674,
         "y": 0,
@@ -83,7 +89,7 @@
       "fichier": "assets/partage/carole-fr.jpg",
       "gabarit": "droite",
       "image": "carole-portrait-1200.webp",
-      "poids": 70624,
+      "poids": 67415,
       "sujet": {
         "x": 721,
         "y": 0,
@@ -124,7 +130,7 @@
       "fichier": "assets/partage/contact-fr.jpg",
       "gabarit": "plein",
       "image": "salle-attente-960.webp",
-      "poids": 59167,
+      "poids": 57250,
       "sujet": {
         "x": 282,
         "y": 48,
@@ -158,13 +164,13 @@
       "langue": "fr",
       "fichier": "assets/partage/entreprises-fr.jpg",
       "gabarit": "droite",
-      "image": "grok/entreprise-1440.webp",
-      "poids": 61136,
+      "image": "amma-960.webp",
+      "poids": 72179,
       "sujet": {
-        "x": 600,
-        "y": 210,
-        "l": 600,
-        "h": 350
+        "x": 621,
+        "y": 106,
+        "l": 559,
+        "h": 496
       },
       "textes": [
         {
@@ -193,13 +199,13 @@
       "langue": "fr",
       "fichier": "assets/partage/seances-et-tarifs-fr.jpg",
       "gabarit": "droite",
-      "image": "cabinet-1440.webp",
-      "poids": 69192,
+      "image": "cabinet-clair-1200.webp",
+      "poids": 64302,
       "sujet": {
-        "x": 665,
-        "y": 222,
-        "l": 470,
-        "h": 148
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
       },
       "textes": [
         {
@@ -219,12 +225,6 @@
           "y": 543,
           "l": 480,
           "h": 35
-        },
-        {
-          "x": 600,
-          "y": 0,
-          "l": 57,
-          "h": 630
         }
       ],
       "recouvrement": 0

@@ -2071,5 +2071,292 @@
       "grok/page-404-mobile-640.webp": 56262
     },
     "media": "c.media({ nom: 'grok/page-404', alt: \"Une vieille barrière de bois grande ouverte sur un chemin d'herbe dans la lumière du matin\", cadrage: '49% 55%', cadrageMobile: '50% 55%', sizes: '100vw', ratio: '16 / 9' })"
+  },
+  "grok/energetique-2": {
+    "nom": "grok/energetique-2",
+    "source": "recu/grok/g-energetique-2.jpg",
+    "role": "galerie",
+    "alt": "Deux mains posées à quelques centimètres au-dessus d'un ventre couvert d'un drap de lin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "df350c730798cce7",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      720,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 6,
+      "width": 1280,
+      "height": 1600,
+      "source": [
+        1280,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/energetique-2-480.webp",
+      "grok/energetique-2-720.webp",
+      "grok/energetique-2-960.webp"
+    ],
+    "poids": {
+      "grok/energetique-2-480.webp": 13192,
+      "grok/energetique-2-720.webp": 25048,
+      "grok/energetique-2-960.webp": 39650
+    },
+    "media": "c.media({ nom: 'grok/energetique-2', alt: \"Deux mains posées à quelques centimètres au-dessus d'un ventre couvert d'un drap de lin\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/reflexes-2": {
+    "nom": "grok/reflexes-2",
+    "source": "recu/grok/g-reflexes-2.jpg",
+    "role": "galerie",
+    "alt": "Des mains d'enfant qui font rouler une balle souple bleu pâle sur un parquet clair",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "7c14573835492b4a",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      720,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "52% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 83,
+      "width": 1280,
+      "height": 1600,
+      "source": [
+        1280,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/reflexes-2-480.webp",
+      "grok/reflexes-2-720.webp",
+      "grok/reflexes-2-960.webp"
+    ],
+    "poids": {
+      "grok/reflexes-2-480.webp": 44642,
+      "grok/reflexes-2-720.webp": 91782,
+      "grok/reflexes-2-960.webp": 137218
+    },
+    "media": "c.media({ nom: 'grok/reflexes-2', alt: \"Des mains d'enfant qui font rouler une balle souple bleu pâle sur un parquet clair\", cadrage: '52% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/stress-2": {
+    "nom": "grok/stress-2",
+    "source": "recu/grok/g-stress-2.jpg",
+    "role": "galerie",
+    "alt": "Des pieds en chaussettes de laine posés sur un tapis, près d'une tasse de tisane, dans un rayon de soleil",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f1a9f2257966d7d1",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      720,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "42% 62%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 320,
+      "width": 1280,
+      "height": 1600,
+      "source": [
+        1280,
+        1920
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/stress-2-480.webp",
+      "grok/stress-2-720.webp",
+      "grok/stress-2-960.webp"
+    ],
+    "poids": {
+      "grok/stress-2-480.webp": 31522,
+      "grok/stress-2-720.webp": 57796,
+      "grok/stress-2-960.webp": 83062
+    },
+    "media": "c.media({ nom: 'grok/stress-2', alt: \"Des pieds en chaussettes de laine posés sur un tapis, près d'une tasse de tisane, dans un rayon de soleil\", cadrage: '42% 62%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "cabinet-clair": {
+    "nom": "cabinet-clair",
+    "source": "recu/cabinet-clair.jpg",
+    "role": "galerie",
+    "alt": "Le cabinet de Vélizy : table de soin et grande fenêtre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "cefa19467e09f4e3",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      720,
+      960,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 3.1,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 64,
+      "top": 0,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1280,
+        1440
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cabinet-clair-480.webp",
+      "cabinet-clair-720.webp",
+      "cabinet-clair-960.webp",
+      "cabinet-clair-1200.webp"
+    ],
+    "poids": {
+      "cabinet-clair-480.webp": 24092,
+      "cabinet-clair-720.webp": 44630,
+      "cabinet-clair-960.webp": 67834,
+      "cabinet-clair-1200.webp": 87818
+    },
+    "media": "c.media({ nom: 'cabinet-clair', alt: \"Le cabinet de Vélizy : table de soin et grande fenêtre\", cadrage: '50% 58%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
   }
 }

@@ -1,0 +1,6 @@
+[
+  { "id": "dos", "nom": "Nuque et dos", "texte": "Nuque et dos : réflexologie dorsale, neuro-réflexologie et massages, sans manipulation ni craquement." },
+  { "id": "bras", "nom": "Épaules, bras, mains", "texte": "Épaules, bras et mains : neuro-réflexologie et massages, adaptés à vos gestes du quotidien." },
+  { "id": "jambes", "nom": "Genoux, chevilles, pieds", "texte": "Genoux, chevilles et pieds : neuro-réflexologie et réflexologie plantaire." },
+  { "id": "tete", "nom": "Maux de tête", "texte": "Maux de tête : réflexologie crânienne et plantaire, exercices respiratoires à refaire chez soi." }
+]

@@ -1,8 +1,30 @@
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Nom du client",
-  "url": "https://nom-du-client-maquette.vercel.app/",
-  "telephone": "+33123456789",
-  "description": { "fr": "Description réelle tirée du relevé, à compléter.", "en": "Real description from the survey, to be completed." }
+  "@type": "HealthAndBeautyBusiness",
+  "name": "Cap ZENergie",
+  "url": "https://capzenergie-maquette.vercel.app/",
+  "image": "https://capzenergie-maquette.vercel.app/assets/partage/accueil-fr.jpg",
+  "description": "Carole Pluche, réflexologue corporelle et énergéticienne à Vélizy-Villacoublay : stress, émotions, douleurs, sportifs, enfants et entreprises.",
+  "telephone": "+33607759323",
+  "email": "contact@capzenergie.fr",
+  "priceRange": "40 € – 360 €",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10 avenue Louis Breguet",
+    "postalCode": "78140",
+    "addressLocality": "Vélizy-Villacoublay",
+    "addressCountry": "FR"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "14:30", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "14:30", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday", "Friday"], "opens": "10:30", "closes": "19:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "14:30", "closes": "17:00" }
+  ],
+  "founder": { "@type": "Person", "name": "Carole Pluche", "jobTitle": "Réflexologue corporelle et énergéticienne" },
+  "sameAs": [
+    "https://www.facebook.com/capzenergie/",
+    "https://www.instagram.com/carole_reflex_energie/",
+    "https://www.linkedin.com/in/carole-pluche-reflex-capzenergie"
+  ]
 }

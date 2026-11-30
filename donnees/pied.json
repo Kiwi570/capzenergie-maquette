@@ -1,0 +1,9 @@
+[
+  { "id": "tete", "nom": "La tête", "texte": "Le gros orteil correspond à la tête : on y travaille quand les pensées tournent en boucle." },
+  { "id": "sinus", "nom": "Les sinus", "texte": "Les petits orteils correspondent aux sinus et au visage." },
+  { "id": "poitrine", "nom": "La poitrine", "texte": "L'avant-pied correspond à la poitrine et aux poumons : la zone de la respiration." },
+  { "id": "plexus", "nom": "Le plexus solaire", "texte": "Au creux de l'avant-pied, le plexus solaire : la zone que l'on relâche en premier face au stress." },
+  { "id": "ventre", "nom": "Le ventre", "texte": "La voûte plantaire correspond au ventre et à la digestion." },
+  { "id": "colonne", "nom": "La colonne vertébrale", "texte": "Le bord intérieur du pied suit la colonne vertébrale, de la nuque au bas du dos." },
+  { "id": "bassin", "nom": "Le bassin", "texte": "Le talon correspond au bassin et au bas du dos." }
+]

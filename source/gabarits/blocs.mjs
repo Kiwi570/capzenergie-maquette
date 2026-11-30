@@ -48,6 +48,38 @@ export function horaires(c, { titreTexte, note, classe = '', iris = false, sansC
 </div>`;
 }
 
+/* Fin de page légère (pages intérieures) : texte et actions à gauche, une photo en hublot à droite, sur le ciel. */
+export function finClaire(c, { titreTexte, texte, action, image, alt = '', ancre = 'rendez-vous', page = 'seances-et-tarifs', params = '', id = 'fin', secondaire = null, personne = false }) {
+  return html`<section class="fin-claire bande bande--ciel" id="${id}">
+  <div class="conteneur fin-claire-grille">
+    <div class="fin-claire-texte">
+      <h2 class="titre" data-anime="lignes">${titreTexte}</h2>
+      <p class="appel-texte" data-anime>${texte}</p>
+      <p class="actions" data-anime>
+        ${c.lien(page, { ancre, params, classe: 'bouton', texte: action, attrs: 'data-survol="magnetique"' })}
+        ${secondaire || html`<a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')} ${c.site.contact.telephone}</a>`}
+      </p>
+      <p class="fin-claire-infos" data-anime><span>${c.site.contact.adresse}</span><span data-statut-jour data-h="${JSON.stringify(c.donnees.horaires)}"></span></p>
+    </div>
+    ${c.media({ nom: image, alt, classe: `fin-claire-media ${personne ? 'hublot-forme' : 'fin-claire-media--cadre'}`, sizes: '(max-width: 760px) 70vw, 30vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
+  </div>
+</section>`;
+}
+
+/* Curseur d'âge des enfants : la durée et le prix suivent l'âge choisi ; la liste reste lisible sans JavaScript. */
+export function curseurAge(c, { id = 'age' } = {}) {
+  const liste = c.donnees['tarifs-enfants'];
+  const bornes = { bebe: [0, 5], enfant: [6, 10], ado: [11, 17] };
+  return html`<div class="age" data-age data-effet="age" data-tranches="${JSON.stringify(liste.map((t) => ({ id: t.id, de: bornes[t.id][0], a: bornes[t.id][1], duree: t.duree, prix: t.prix ? `${t.prix} €` : c.s('seances.tarifAdulte') })))}">
+  <div class="age-reglage">
+    <label class="age-libelle" for="${id}">${c.t('seances.ageLibelle')} <output class="age-valeur" for="${id}" data-age-valeur>7 ${c.t('seances.ans')}</output></label>
+    <input type="range" id="${id}" min="0" max="17" step="1" value="7" data-age-curseur>
+    <p class="age-resultat" aria-live="polite"><span data-age-duree>45 min</span> · <b data-age-prix>55 €</b></p>
+  </div>
+  <ul class="tarifs-lignes">${liste.map((t) => html`<li data-tranche="${t.id}"><span>${t.nom}</span><span>${t.duree}</span><strong data-prix>${t.prix ? `${t.prix} €` : c.s('seances.tarifAdulte')}</strong></li>`)}</ul>
+</div>`;
+}
+
 /* Appel final de page, sur la nuit, avec l'horizon du soir. */
 export function appelFinal(c, { titreTexte, texte, action, ancre = 'rendez-vous', page = 'seances-et-tarifs', params = '', id = 'fin', citation = false }) {
   return html`<section class="appel bande bande--nuit" id="${id}">

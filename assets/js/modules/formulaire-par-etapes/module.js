@@ -3,7 +3,7 @@
 // en français, liés aux champs par aria-describedby), le récapitulatif modifiable et un envoi simulé :
 // aucun envoi réel, un événement « formulaire:envoye » porte les données, et un lien mailto: de repli est possible.
 // Sans JavaScript : toutes les étapes sont visibles et le formulaire reste un formulaire HTML ordinaire.
-import { pret } from '../pont.js?v=1';
+import { pret } from '../pont.js?v=2';
 
 const MESSAGES = {
   obligatoire: 'Ce champ est obligatoire.',
@@ -244,7 +244,7 @@ export async function init(root, options = {}) {
       if (o.mailto) lien.href = `mailto:${o.mailto}?subject=${encodeURIComponent(o.sujet)}&body=${encodeURIComponent(d.texte.slice(0, 1800))}`;
     }
     form.hidden = true; fin.hidden = false;
-    if (!calme() && gsap) gsap.fromTo(fin, { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: .5, ease: 'power3.out', clearProps: 'all' });
+    if (!calme() && gsap) gsap.fromTo(fin, { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: .5, ease: 'power3.out', clearProps: 'transform,opacity' });
     if (o.defilement) ramenerFin();
     (fin.querySelector('h3, h2') || fin).setAttribute('tabindex', '-1');
     (fin.querySelector('h3, h2') || fin).focus({ preventScroll: true });

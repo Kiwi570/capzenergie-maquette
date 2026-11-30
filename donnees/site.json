@@ -1,24 +1,58 @@
 {
-  "nom": "Cap ZENergie",
-  "sousNom": "Carole Pluche · Réflexologue",
-  "adresse": "https://capzenergie-maquette.vercel.app",
-  "siteActuel": "www.capzenergie.fr",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "accompagnements", "entreprises", "carole", "seances-et-tarifs", "contact"],
-  "actionEntete": { "page": "seances-et-tarifs", "ancre": "rendez-vous" },
-  "couleurs": { "fond": "#EEF2F2", "texte": "#14243A", "voile": "#14243A", "ouverture": "#14243A", "menu": "#EEF2F2", "theme": "#EEF2F2" },
-  "formeVoile": "vague",
-  "contact": {
-    "telephone": "06 07 75 93 23", "telephoneLien": "+33607759323", "email": "contact@capzenergie.fr",
-    "adresse": "10 avenue Louis Breguet, 78140 Vélizy-Villacoublay", "adresseCourte": "10 av. Louis Breguet, Vélizy"
+ "nom": "Cap ZENergie",
+ "sousNom": "Carole Pluche · Réflexologue",
+ "adresse": "https://capzenergie-maquette.vercel.app",
+ "siteActuel": "www.capzenergie.fr",
+ "version": 2,
+ "langues": [
+  "fr"
+ ],
+ "navigation": [
+  "accueil",
+  "accompagnements",
+  "entreprises",
+  "carole",
+  "seances-et-tarifs",
+  "contact"
+ ],
+ "actionEntete": {
+  "page": "seances-et-tarifs",
+  "ancre": "rendez-vous"
+ },
+ "couleurs": {
+  "fond": "#EEF2F2",
+  "texte": "#14243A",
+  "voile": "#14243A",
+  "ouverture": "#14243A",
+  "menu": "#EEF2F2",
+  "theme": "#EEF2F2"
+ },
+ "formeVoile": "vague",
+ "contact": {
+  "telephone": "06 07 75 93 23",
+  "telephoneLien": "+33607759323",
+  "email": "contact@capzenergie.fr",
+  "adresse": "10 avenue Louis Breguet, 78140 Vélizy-Villacoublay",
+  "adresseCourte": "10 av. Louis Breguet, Vélizy"
+ },
+ "reseaux": [
+  {
+   "nom": "Facebook",
+   "url": "https://www.facebook.com/capzenergie/"
   },
-  "reseaux": [
-    { "nom": "Facebook", "url": "https://www.facebook.com/capzenergie/" },
-    { "nom": "Instagram", "url": "https://www.instagram.com/carole_reflex_energie/" },
-    { "nom": "LinkedIn", "url": "https://www.linkedin.com/in/carole-pluche-reflex-capzenergie" }
-  ],
-  "polices": ["/assets/polices/fraunces.woff2", "/assets/polices/figtree.woff2"],
-  "imagePartage": "carole-seance-1200.webp",
-  "curseur": false
+  {
+   "nom": "Instagram",
+   "url": "https://www.instagram.com/carole_reflex_energie/"
+  },
+  {
+   "nom": "LinkedIn",
+   "url": "https://www.linkedin.com/in/carole-pluche-reflex-capzenergie"
+  }
+ ],
+ "polices": [
+  "/assets/polices/fraunces.woff2",
+  "/assets/polices/figtree.woff2"
+ ],
+ "imagePartage": "carole-seance-1200.webp",
+ "curseur": false
 }

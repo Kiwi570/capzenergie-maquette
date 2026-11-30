@@ -446,5 +446,79 @@
   "gabarit": "404",
   "beaute": 4,
   "alt": "Une vieille barrière de bois grande ouverte sur un chemin d'herbe dans la lumière du matin"
+ },
+ {
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   720,
+   960
+  ],
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "beaute": 4,
+  "source": "recu/grok/g-energetique-2.jpg",
+  "nom": "grok/energetique-2",
+  "page": "Carole",
+  "emplacement": "carte « Soins énergétiques » (remplace la table vide)",
+  "alt": "Deux mains posées à quelques centimètres au-dessus d'un ventre couvert d'un drap de lin",
+  "consigne_scene": "Tight close-up from the side: the two open hands of a practitioner held still a few centimetres above the abdomen of a person lying on a treatment table under a pale linen sheet, only hands, forearms in a light grey sleeve and the linen sheet are visible, soft morning light from the left, shallow depth of field, calm, no face, exactly two hands with five fingers each"
+ },
+ {
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   720,
+   960
+  ],
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "beaute": 4,
+  "source": "recu/grok/g-reflexes-2.jpg",
+  "nom": "grok/reflexes-2",
+  "page": "Accompagnements",
+  "emplacement": "carte « Réflexes archaïques » et volet Enfants",
+  "alt": "Des mains d'enfant qui font rouler une balle souple bleu pâle sur un parquet clair",
+  "consigne_scene": "Close-up seen from above of the small hands of a young child rolling a soft pale blue textured ball on a light oak floor next to a folded cream blanket, only hands and the ball are visible, no face, soft daylight, playful and calm, exactly two small hands with five fingers each"
+ },
+ {
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   720,
+   960
+  ],
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "beaute": 4,
+  "source": "recu/grok/g-stress-2.jpg",
+  "nom": "grok/stress-2",
+  "page": "Accompagnements",
+  "emplacement": "volet « Stress et émotions » (remplace la fenêtre et la tasse)",
+  "alt": "Des pieds en chaussettes de laine posés sur un tapis, près d'une tasse de tisane, dans un rayon de soleil",
+  "consigne_scene": "Low close-up of two feet in thick cream wool socks resting on a soft pale rug, a ceramic cup of herbal tea on the floor beside them, a long warm band of late afternoon sunlight across the floor, cropped at the ankles, no face, cosy and quiet, no window visible"
+ },
+ {
+  "source": "recu/cabinet-clair.jpg",
+  "nom": "cabinet-clair",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "alt": "Le cabinet de Vélizy : table de soin et grande fenêtre",
+  "beaute": 4,
+  "cadrage": [
+   50,
+   58
+  ],
+  "page": "Accueil, Séances et tarifs",
+  "emplacement": "séance en trois temps, ouverture « 90 € »"
  }
 ]

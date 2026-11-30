@@ -1,9 +1,9 @@
 [
   { "id": "reflexologie", "titre": "Réflexologie corporelle", "image": "reflexologie-pied", "alt": "Réflexologie plantaire : pression du pouce sous la voûte d'un pied",
     "texte": "Plantaire, crânienne, auriculaire, abdominale, dorsale : stimuler les zones réflexes pour détendre et rééquilibrer." },
-  { "id": "energetique", "titre": "Soins énergétiques", "image": "grok/energetique", "alt": "Table de soin couverte de lin blanc dans la lumière du matin",
+  { "id": "energetique", "titre": "Soins énergétiques", "image": "grok/energetique-2", "alt": "Deux mains posées à quelques centimètres au-dessus d'un ventre couvert d'un drap de lin",
     "texte": "Libérer les tensions physiques et émotionnelles, les blocages profonds, avec l'énergétique chinoise et ses cinq éléments." },
-  { "id": "reflexes", "titre": "Réflexes archaïques", "image": "grok/reflexes", "alt": "Tapis de sol, planche d'équilibre et balles souples dans une pièce claire",
+  { "id": "reflexes", "titre": "Réflexes archaïques", "image": "grok/reflexes-2", "alt": "Des mains d'enfant qui font rouler une balle souple bleu pâle sur un parquet clair",
     "texte": "Des mouvements simples, présentés pour les troubles de l'apprentissage et la concentration, à tout âge." },
   { "id": "respiration", "titre": "Cohérence cardiaque", "image": "grok/respiration", "alt": "Une personne de dos face à une fenêtre ouverte sur la campagne au matin",
     "texte": "Des exercices respiratoires à apprendre en séance, puis à refaire chez soi, quelques minutes par jour." },

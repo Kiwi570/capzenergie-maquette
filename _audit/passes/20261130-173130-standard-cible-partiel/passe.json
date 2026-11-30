@@ -1,0 +1,17 @@
+{
+ "id": "20261130-173130-standard-cible-partiel",
+ "date": "2026-11-30T17:35:33.765Z",
+ "niveau": "standard",
+ "pages": "/,/accompagnements",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "parcours"
+ ],
+ "version": "2",
+ "echecs": 1,
+ "aRegarder": 8,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

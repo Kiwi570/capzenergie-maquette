@@ -2,10 +2,10 @@
    enfants, prise de rendez-vous simulée sur les vrais horaires du cabinet, carte cadeau qui se compose,
    atelier collectif avec compte à rebours, avant et après la séance, questions fréquentes. */
 import { html, brut, typo } from '../../outils/gabarit.mjs';
-import { titre, tarifs, appelFinal, lignes } from '../gabarits/blocs.mjs';
+import { titre, tarifs, finClaire, curseurAge, lignes } from '../gabarits/blocs.mjs';
 
 export const page = {
-  cle: 'seances-et-tarifs', fichier: 'seances-et-tarifs', imagePartage: 'cabinet-1440.webp',
+  cle: 'seances-et-tarifs', fichier: 'seances-et-tarifs', imagePartage: 'cabinet-clair-1200.webp',
   styles: ['js/modules/tarifs-a-rouleaux/module.css', 'js/modules/formulaire-par-etapes/module.css', 'js/modules/carte-cadeau-qui-se-compose/module.css'],
 };
 
@@ -25,20 +25,32 @@ export default (c) => {
       <p class="actions ouv-apparait"><a class="bouton" href="#rendez-vous" data-sans-transition data-action-principale>${T('action')}</a></p>
       <p class="ouv-info ouv-apparait" data-info-cle><strong>${T('info')}</strong></p>
     </div>
-    ${c.media({ nom: 'cabinet', alt: c.s('seances.alt'), cadrage: '58% 60%', priorite: true, classe: 'ouv-prix-media hublot-forme', sizes: '(max-width: 760px) 80vw, 38vw', attrs: 'data-iris-centre data-fx="parallaxe" data-fx-force="6"' })}
+    ${c.media({ nom: 'cabinet-clair', alt: c.s('seances.alt'), cadrage: '50% 55%', priorite: true, classe: 'ouv-prix-media', sizes: '(max-width: 760px) 80vw, 38vw', attrs: 'data-iris-centre data-fx="parallaxe" data-fx-force="6"' })}
   </div>
 </section>
 
 ${tarifs(c, { liste: c.donnees.tarifs, surtitre: T('adultesTitre'), titreTexte: c.s('accueil.tarifs.titre'), id: 'tarifs',
   apres: html`<div class="enfants-tarifs" id="enfants">
       <h3 class="mini-titre" data-anime>${T('enfantsTitre')}</h3>
-      <ul class="tarifs-lignes" data-anime="cascade">${c.donnees['tarifs-enfants'].map((t) => html`<li><span>${t.nom}</span><span>${t.duree}</span><strong data-prix>${t.prix ? `${t.prix} €` : T('tarifAdulte')}</strong></li>`)}</ul>
+      ${curseurAge(c, { id: 'age-seances' })}
       <p class="tarifs-pied" data-anime>${c.t('commun.tva')}</p>
     </div>` })}
 
+<section class="faq conteneur" id="questions">
+  <div class="faq-grille">
+    <div>
+      <div class="section-tete">${titre(c, { surtitre: T('faqSurtitre'), texte: c.s('seances.faqTitre') })}<p data-anime>${T('faqTexte')}</p></div>
+      <p class="mediation" data-anime>${T('mediation')}</p>
+    </div>
+    <div class="faq-liste" data-anime="cascade">
+      ${c.donnees.faq.map((f) => html`<details class="faq-item"><summary>${f.q}</summary><p>${f.r}</p></details>`)}
+    </div>
+  </div>
+</section>
+
 <section class="rdv conteneur" id="rendez-vous">
   <div class="rdv-tete section-tete">${titre(c, { surtitre: T('rdvSurtitre'), texte: c.s('seances.rdvTitre') })}<p data-anime>${T('rdvTexte')}</p>
-    ${c.media({ nom: 'cabinet-table', alt: c.donnees.images['cabinet-table'].alt, cadrage: '50% 60%', classe: 'rdv-media', sizes: '(max-width: 760px) 60vw, 26vw', attrs: 'data-anime="rideau"' })}
+    ${c.media({ nom: 'salle-attente', alt: c.donnees.images['salle-attente'].alt, cadrage: '50% 55%', classe: 'rdv-media', sizes: '(max-width: 760px) 60vw, 26vw', attrs: 'data-anime="rideau"' })}
   </div>
   <div class="fpe rdv-form" data-module="formulaire-par-etapes" data-rendez-vous
     data-horaires-rdv="${JSON.stringify(c.donnees.horaires)}" data-textes="${JSON.stringify({ aucun: typo(c.s('rdv.aucun')), jours: typo(c.s('rdv.jours')), heures: typo(c.s('rdv.heures')) })}">
@@ -159,19 +171,6 @@ ${tarifs(c, { liste: c.donnees.tarifs, surtitre: T('adultesTitre'), titreTexte: 
   </div>
 </section>
 
-<section class="faq bande bande--ciel" id="questions">
-  <div class="conteneur faq-grille">
-    <div>
-      <div class="section-tete">${titre(c, { texte: c.s('seances.faqTitre') })}</div>
-      ${c.media({ nom: 'grok/apres-seance', alt: c.s('seances.apresAlt'), classe: 'faq-media', sizes: '(max-width: 760px) 100vw, 34vw', attrs: 'data-anime="rideau"' })}
-    </div>
-    <div class="faq-liste" data-anime="cascade">
-      ${c.donnees.faq.map((f) => html`<details class="faq-item"><summary>${f.q}</summary><p>${f.r}</p></details>`)}
-      <p class="mediation">${T('mediation')}</p>
-    </div>
-  </div>
-</section>
-
-${appelFinal(c, { titreTexte: c.s('seances.finTitre'), texte: c.s('seances.finTexte'), action: c.t('contact.formTitre'), page: 'contact', ancre: 'formulaire' })}
+${finClaire(c, { titreTexte: c.s('seances.finTitre'), texte: c.s('seances.finTexte'), action: c.t('contact.formTitre'), page: 'contact', ancre: 'formulaire', image: 'grok/apres-seance', alt: c.s('seances.apresAlt') })}
 `;
 };

@@ -1,6 +1,33 @@
 {
   "siteActuel": "www.capzenergie.fr",
-  "pagesTypes": ["/", "/accompagnements", "/entreprises", "/carole", "/seances-et-tarifs", "/contact"],
-  "effets": ["horizon", "hublot", "boussole", "occident-orient", "glisse", "souffle", "coucher", "eventail", "plein-cadre", "paliers", "portrait", "citation", "prix-geant", "cadran"],
-  "grille": { "dispenses": {} }
+  "pagesTypes": [
+    "/",
+    "/accompagnements",
+    "/entreprises",
+    "/carole",
+    "/seances-et-tarifs",
+    "/contact"
+  ],
+  "effets": [
+    "hublot",
+    "soleil",
+    "boussole",
+    "pied",
+    "cinq-elements",
+    "coucher",
+    "eventail",
+    "plein-cadre",
+    "courbe",
+    "barometre",
+    "courbe-souffle",
+    "corps",
+    "age",
+    "portrait",
+    "citation",
+    "prix-geant",
+    "cadran"
+  ],
+  "grille": {
+    "dispenses": {}
+  }
 }

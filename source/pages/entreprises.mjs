@@ -3,7 +3,12 @@
 import { html, brut } from '../../outils/gabarit.mjs';
 import { titre, pastilles, lignes } from '../gabarits/blocs.mjs';
 
-export const page = { cle: 'entreprises', fichier: 'entreprises', imagePartage: 'amma-960.webp', styles: ['js/modules/formulaire-par-etapes/module.css'] };
+export const page = { cle: 'entreprises', fichier: 'entreprises', imagePartage: 'amma-960.webp', styles: ['js/modules/formulaire-par-etapes/module.css'],
+  actionEntete: { page: 'entreprises', ancre: 'devis', texte: 'entreprises.action', court: 'entreprises.actionCourte' } };
+
+/* La courbe du stress : quatre paliers qui montent, tracés au défilement. */
+const PALIERS = [[125, 232], [375, 172], [625, 112], [875, 52]];
+const COURBE = 'M0 252 C60 252 70 232 125 232 C190 232 220 232 250 222 C290 206 320 172 375 172 C440 172 470 172 500 162 C540 146 570 112 625 112 C690 112 720 112 750 102 C790 86 820 52 875 52 C930 52 960 46 1000 40';
 
 const ICONES = [
   '<path d="M6 34 L24 8 L42 34 Z"/><path d="M14 34 V44 H34 V34"/>',
@@ -32,8 +37,18 @@ export default (c) => {
 
 <section class="paliers conteneur" id="stress">
   <div class="section-tete">${titre(c, { surtitre: T('niveauxSurtitre'), texte: c.s('entreprises.niveauxTitre') })}<p data-anime>${T('niveauxTexte')}</p></div>
-  <ol class="paliers-liste" data-effet="paliers" data-visuel>
-    ${e.niveaux.map((n, i) => html`<li style="--i:${i}"><span class="palier-barre" aria-hidden="true"><span></span></span><span class="palier-num" aria-hidden="true">${i + 1}</span><h3>${n.nom}</h3><p>${n.texte}</p></li>`)}
+  <div class="courbe" data-effet="courbe">
+    <svg class="courbe-svg" viewBox="0 0 1000 280" preserveAspectRatio="none" aria-hidden="true">
+      <defs><linearGradient id="courbe-degrade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#9FB8C9"/><stop offset=".55" stop-color="#F08A6E"/><stop offset="1" stop-color="#B8432A"/></linearGradient>
+      <linearGradient id="courbe-aire" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F08A6E" stop-opacity=".28"/><stop offset="1" stop-color="#F08A6E" stop-opacity="0"/></linearGradient></defs>
+      <path class="courbe-aire" d="${COURBE} L1000 280 L0 280 Z"/>
+      ${brut([1, 2, 3].map((k) => `<line class="courbe-repere" x1="${k * 250}" x2="${k * 250}" y1="0" y2="280"/>`).join(''))}
+      <path class="courbe-ligne" d="${COURBE}" data-courbe-ligne/>
+    </svg>
+    ${PALIERS.map(([x, y], i) => html`<span class="courbe-point" style="left:${x / 10}%;top:${(y / 280) * 100}%" data-courbe-point aria-hidden="true">${i + 1}</span>`)}
+  </div>
+  <ol class="paliers-liste">
+    ${e.niveaux.map((n, i) => html`<li><h3>${n.nom}</h3><p>${n.texte}</p></li>`)}
   </ol>
   <div class="paliers-origines" data-anime><h3 class="mini-titre">${T('origines')}</h3>${pastilles(e.origines)}</div>
 </section>
@@ -63,6 +78,35 @@ export default (c) => {
     <h3 class="mini-titre">${T('financementTitre')}</h3>
     <ul class="financement-liste">${e.financement.map((f) => html`<li>${f}</li>`)}</ul>
     <p>${T('financementTexte')}</p>
+  </div>
+</section>
+
+<section class="barometre conteneur" id="barometre">
+  <div class="barometre-grille">
+    <div class="barometre-tete">
+      ${titre(c, { surtitre: T('baroSurtitre'), texte: c.s('entreprises.baroTitre') })}
+      <p data-anime>${T('baroTexte')}</p>
+      <div class="baro-cadran" data-effet="barometre" aria-hidden="true">
+        <svg viewBox="0 0 320 180">
+          <path class="baro-arc" d="M30 160 A130 130 0 0 1 290 160"/>
+          <path class="baro-secteur" data-secteur="0" d="M30 160 A130 130 0 0 1 94.9 47.4"/>
+          <path class="baro-secteur" data-secteur="1" d="M94.9 47.4 A130 130 0 0 1 225.1 47.4"/>
+          <path class="baro-secteur" data-secteur="2" d="M225.1 47.4 A130 130 0 0 1 290 160"/>
+          <g class="baro-aiguille" data-baro-aiguille><path d="M160 160 L156 64 L160 52 L164 64 Z"/><circle cx="160" cy="160" r="10"/></g>
+        </svg>
+        <p class="baro-etiquettes"><span>${D('f1')}</span><span>${D('f3')}</span><span>${D('f2')}</span></p>
+      </div>
+    </div>
+    <form class="barometre-form" data-barometre>
+      <fieldset><legend>${T('baroQ1')}</legend>
+        <div class="baro-puces">${[1, 2, 3].map((n) => html`<label class="baro-puce"><input type="radio" name="b-objectif" value="${n}"${n === 1 ? brut(' checked') : ''}><span>${T('baroO' + n)}</span></label>`)}</div></fieldset>
+      <fieldset><legend>${T('baroQ2')}</legend>
+        <div class="baro-puces">${[1, 2, 3, 4].map((n) => html`<label class="baro-puce"><input type="radio" name="b-moment" value="${n}"${n === 1 ? brut(' checked') : ''}><span>${D('m' + n)}</span></label>`)}</div></fieldset>
+      <fieldset><legend>${T('baroQ3')}</legend>
+        <div class="baro-puces">${['10', '30', '50'].map((n, i) => html`<label class="baro-puce"><input type="radio" name="b-effectif" value="${n}"${i === 0 ? brut(' checked') : ''}><span>${T('baroE' + (i + 1))}</span></label>`)}</div></fieldset>
+      <p class="baro-resultat" aria-live="polite"><span>${T('baroResultat')}</span> <b data-baro-format>${D('f1')}</b> <span data-baro-moment>${c.s('devis.m1')}</span></p>
+      <p class="actions"><a class="bouton" href="#devis" data-sans-transition data-baro-aller>${T('baroAction')}</a></p>
+    </form>
   </div>
 </section>
 

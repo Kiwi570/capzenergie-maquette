@@ -1,7 +1,7 @@
-/* Carole : ouverture portrait (photo face à la mer) et citation de Lao Tseu en très grand, parcours en frise
+/* Carole : ouverture portrait (photo face à la mer) et citation de Platon en très grand, parcours en frise
    avec le hublot, techniques, formations, valeurs en mots géants, engagements et adhésions. */
 import { html } from '../../outils/gabarit.mjs';
-import { titre, pastilles, appelFinal, lignes } from '../gabarits/blocs.mjs';
+import { titre, finClaire, lignes } from '../gabarits/blocs.mjs';
 
 export const page = { cle: 'carole', fichier: 'carole', imagePartage: 'carole-portrait-1200.webp' };
 
@@ -62,15 +62,14 @@ export default (c) => {
 </section>
 
 <div class="valeurs" data-fx="mots-geants" aria-hidden="true" data-ruban data-visuel>
-  <p data-fx-rangee>${[...v, ...v].map((x) => html`${x} · `)}</p>
-  <p data-fx-rangee data-sens="-1">${[...v.slice(2), ...v, ...v.slice(0, 2)].map((x) => html`${x} · `)}</p>
+  <p data-fx-rangee>${[...v, ...v].map((x, i) => (i % 2 ? html`<em>${x}</em> · ` : html`${x} · `))}</p>
 </div>
 
 <section class="formations conteneur" id="formations">
   <div class="formations-grille">
     <div>
       <div class="section-tete">${titre(c, { texte: c.s('carole.formationsTitre') })}</div>
-      ${pastilles(c.donnees.formations, 'pastilles--grandes')}
+      <ol class="formations-liste" data-anime="cascade">${c.donnees.formations.map((f, i) => html`<li><span class="formations-num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>${f}</li>`)}</ol>
       <h3 class="mini-titre">${T('valeursTitre')}</h3>
       <p class="valeurs-liste">${v.join(', ')}.</p>
     </div>
@@ -87,6 +86,6 @@ export default (c) => {
   </div>
 </section>
 
-${appelFinal(c, { titreTexte: c.s('carole.finTitre'), texte: c.s('carole.finTexte'), action: c.t('commun.actionEntete') })}
+${finClaire(c, { titreTexte: c.s('carole.finTitre'), texte: c.s('carole.finTexte'), action: c.t('commun.actionEntete'), params: 'formule=premiere', image: 'carole-seance', alt: c.donnees.images['carole-seance'].alt, personne: true })}
 `;
 };

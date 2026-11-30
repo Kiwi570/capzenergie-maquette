@@ -1,6 +1,6 @@
 /* Pont entre les modules de la bibliothèque (qui attendent pret() de leur socle) et le socle de la maquette :
    GSAP et ScrollTrigger sont déjà chargés par la page, le rafraîchissement regroupé est celui du socle. */
-import { rafraichir, boucle } from '../socle/index.js?v=1';
+import { rafraichir, boucle } from '../socle/index.js?v=2';
 
 const s = {
   get gsap() { return window.gsap || null; },

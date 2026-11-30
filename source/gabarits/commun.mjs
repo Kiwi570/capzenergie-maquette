@@ -2,6 +2,8 @@
    Les conventions data-* sont celles que lisent le socle JavaScript et l'audit (voir le README). */
 import { html, brut } from '../../outils/gabarit.mjs';
 
+/* Action de l'en-tête et de la barre du téléphone : celle de la page si elle en a une (Entreprises : devis), sinon celle du site. */
+const action = (c) => c.page.actionEntete || c.site.actionEntete;
 const navigation = (c) => c.site.navigation.filter((cle) => c.pages[cle] && (c.pages[cle].langues || c.langues).includes(c.l));
 
 function tete(c) {
@@ -60,7 +62,7 @@ function entete(c) {
     </nav>
     <div class="entete-actions">
       ${autreLangue.map((a) => html`<a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}" aria-label="${c.s('commun.langueAutre')}">${a.l}</a>`)}
-      ${c.site.actionEntete ? html`<a class="bouton" href="${c.url(c.site.actionEntete.page, c.site.actionEntete.ancre || '')}" data-libelle="${c.libelle(c.site.actionEntete.page)}"><span class="masque-court">${c.t('commun.actionEntete')}</span><span class="seul-court">${c.t('commun.actionCourte')}</span></a>` : ''}
+      ${action(c) ? html`<a class="bouton" href="${c.url(action(c).page, action(c).ancre || '')}" data-libelle="${c.libelle(action(c).page)}"><span class="masque-court">${c.t(action(c).texte || 'commun.actionEntete')}</span><span class="seul-court">${c.t(action(c).court || 'commun.actionCourte')}</span></a>` : ''}
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="${c.s('commun.menu')}" data-libelle-fermer="${c.s('commun.fermer')}"><span data-libelle-bouton>${c.t('commun.menu')}</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>${c.t('commun.menu')}</a>
     </div>
@@ -126,10 +128,10 @@ function pied(c) {
 }
 
 function barre(c) {
-  const a = c.site.actionEntete;
+  const a = action(c);
   return html`<div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')}</a>
-  ${a ? html`<a class="bouton" href="${c.url(a.page, a.ancre || '')}" data-libelle="${c.libelle(a.page)}">${c.t('commun.actionCourte')}</a>` : ''}
+  ${a ? html`<a class="bouton" href="${c.url(a.page, a.ancre || '')}" data-libelle="${c.libelle(a.page)}">${c.t(a.court || 'commun.actionCourte')}</a>` : ''}
 </div>`;
 }
 
