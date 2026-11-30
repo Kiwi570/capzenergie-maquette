@@ -1,0 +1,16 @@
+{
+ "id": "20261130-145050-standard-cible-partiel",
+ "date": "2026-11-30T14:52:28.076Z",
+ "niveau": "standard",
+ "pages": "/,/carole,/contact,/entreprises",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 16,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

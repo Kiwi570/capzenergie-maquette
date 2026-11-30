@@ -1,0 +1,2075 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo-transparent.png",
+    "role": "logo",
+    "alt": "Cap ZENergie, Carole Pluche",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "f36a9bebced37a81",
+    "ratio": null,
+    "largeurs": [
+      240
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 21822
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Cap ZENergie, Carole Pluche\", sizes: '240px' })"
+  },
+  "carole-seance": {
+    "nom": "carole-seance",
+    "source": "recu/carole-pluche-reflexologue-corporelle-25.jpg",
+    "role": "portrait",
+    "alt": "Carole Pluche pendant une séance, les mains posées sur le dos d'une personne allongée",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "45e76e84a3e6905b",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      720,
+      960,
+      1200
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "43% 26%"
+    },
+    "cadrage": "43% 22%",
+    "sujet": {
+      "x": 12.4,
+      "y": 0,
+      "l": 60.7,
+      "h": 53.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "carole-seance-480.webp",
+      "carole-seance-720.webp",
+      "carole-seance-960.webp",
+      "carole-seance-1200.webp",
+      "carole-seance-mobile-640.webp",
+      "carole-seance-mobile-1080.webp"
+    ],
+    "poids": {
+      "carole-seance-480.webp": 24458,
+      "carole-seance-720.webp": 47358,
+      "carole-seance-960.webp": 74548,
+      "carole-seance-1200.webp": 99080,
+      "carole-seance-mobile-640.webp": 36216,
+      "carole-seance-mobile-1080.webp": 82584
+    },
+    "media": "c.media({ nom: 'carole-seance', alt: \"Carole Pluche pendant une séance, les mains posées sur le dos d'une personne allongée\", cadrage: '43% 22%', cadrageMobile: '43% 26%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '2 / 3' })"
+  },
+  "carole-portrait": {
+    "nom": "carole-portrait",
+    "source": "recu/clients-disent-2.jpg",
+    "role": "portrait",
+    "alt": "Carole Pluche, souriante, assise face à la mer au coucher du soleil",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "03d537c6912f7d37",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      720,
+      960,
+      1200
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "48% 23%"
+    },
+    "cadrage": "48% 23%",
+    "sujet": {
+      "x": 20.2,
+      "y": 0,
+      "l": 54.8,
+      "h": 57.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1283,
+      "height": 1604,
+      "source": [
+        1284,
+        1604
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "carole-portrait-480.webp",
+      "carole-portrait-720.webp",
+      "carole-portrait-960.webp",
+      "carole-portrait-1200.webp",
+      "carole-portrait-mobile-640.webp",
+      "carole-portrait-mobile-1080.webp"
+    ],
+    "poids": {
+      "carole-portrait-480.webp": 28026,
+      "carole-portrait-720.webp": 45024,
+      "carole-portrait-960.webp": 63840,
+      "carole-portrait-1200.webp": 82334,
+      "carole-portrait-mobile-640.webp": 39152,
+      "carole-portrait-mobile-1080.webp": 73840
+    },
+    "media": "c.media({ nom: 'carole-portrait', alt: \"Carole Pluche, souriante, assise face à la mer au coucher du soleil\", cadrage: '48% 23%', cadrageMobile: '48% 23%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "massage-dos": {
+    "nom": "massage-dos",
+    "source": "recu/carole-pluche-reflexologue-corporelle-33.png",
+    "role": "galerie",
+    "alt": "Massage du dos d'un homme allongé sur une table, mains à plat sur les omoplates",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2f957ecc50b550e5",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      960,
+      1440
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 56%"
+    },
+    "cadrage": "68% 56%",
+    "sujet": {
+      "x": 44.9,
+      "y": 35.3,
+      "l": 43.1,
+      "h": 38.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 24,
+      "top": 0,
+      "width": 1976,
+      "height": 1317,
+      "source": [
+        2000,
+        1317
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "massage-dos-640.webp",
+      "massage-dos-960.webp",
+      "massage-dos-1440.webp",
+      "massage-dos-mobile-640.webp",
+      "massage-dos-mobile-1080.webp"
+    ],
+    "poids": {
+      "massage-dos-640.webp": 35480,
+      "massage-dos-960.webp": 75660,
+      "massage-dos-1440.webp": 151780,
+      "massage-dos-mobile-640.webp": 62282,
+      "massage-dos-mobile-1080.webp": 128922
+    },
+    "media": "c.media({ nom: 'massage-dos', alt: \"Massage du dos d'un homme allongé sur une table, mains à plat sur les omoplates\", cadrage: '68% 56%', cadrageMobile: '50% 56%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "reflexologie-pied": {
+    "nom": "reflexologie-pied",
+    "source": "recu/carole-pluche-reflexologue-corporelle-32.jpg",
+    "role": "galerie",
+    "alt": "Réflexologie plantaire : pression du pouce sous la voûte d'un pied",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "4a996350c829db7c",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      720,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "52% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 10.9,
+      "l": 100,
+      "h": 89.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "reflexologie-pied-480.webp",
+      "reflexologie-pied-720.webp",
+      "reflexologie-pied-960.webp"
+    ],
+    "poids": {
+      "reflexologie-pied-480.webp": 24678,
+      "reflexologie-pied-720.webp": 49222,
+      "reflexologie-pied-960.webp": 78552
+    },
+    "media": "c.media({ nom: 'reflexologie-pied', alt: \"Réflexologie plantaire : pression du pouce sous la voûte d'un pied\", cadrage: '52% 51%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "sportif-jambe": {
+    "nom": "sportif-jambe",
+    "source": "recu/carole-pluche-reflexologue-corporelle-31.jpg",
+    "role": "galerie",
+    "alt": "Carole Pluche masse le mollet d'un sportif lors d'une course",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "30802d9f1370c448",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960,
+      1440
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 20%"
+    },
+    "cadrage": "63% 20%",
+    "sujet": {
+      "x": 44.9,
+      "y": 0,
+      "l": 35.9,
+      "h": 51.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "sportif-jambe-640.webp",
+      "sportif-jambe-960.webp",
+      "sportif-jambe-1440.webp",
+      "sportif-jambe-mobile-640.webp",
+      "sportif-jambe-mobile-1080.webp"
+    ],
+    "poids": {
+      "sportif-jambe-640.webp": 29964,
+      "sportif-jambe-960.webp": 53682,
+      "sportif-jambe-1440.webp": 91964,
+      "sportif-jambe-mobile-640.webp": 38574,
+      "sportif-jambe-mobile-1080.webp": 77718
+    },
+    "media": "c.media({ nom: 'sportif-jambe', alt: \"Carole Pluche masse le mollet d'un sportif lors d'une course\", cadrage: '63% 20%', cadrageMobile: '50% 20%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "sportif-plein-air": {
+    "nom": "sportif-plein-air",
+    "source": "recu/carole-pluche-reflexologue-corporelle-28.jpg",
+    "role": "galerie",
+    "alt": "Séance en plein air sous une tente, pendant une randonnée VTT",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d77985a8825c7863",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 40,
+      "y": 36.1,
+      "l": 16.9,
+      "h": 51.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 132,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1799
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "sportif-plein-air-640.webp",
+      "sportif-plein-air-960.webp",
+      "sportif-plein-air-1440.webp"
+    ],
+    "poids": {
+      "sportif-plein-air-640.webp": 66200,
+      "sportif-plein-air-960.webp": 133512,
+      "sportif-plein-air-1440.webp": 252882
+    },
+    "media": "c.media({ nom: 'sportif-plein-air', alt: \"Séance en plein air sous une tente, pendant une randonnée VTT\", cadrage: '49% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "mains-dos": {
+    "nom": "mains-dos",
+    "source": "recu/carole-pluche-reflexologue-corporelle-26.jpg",
+    "role": "vignette",
+    "alt": "Mains qui glissent le long du dos, en gros plan",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b1aa89aeffc33d10",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 22.8,
+      "y": 14.7,
+      "l": 71.1,
+      "h": 64.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.24,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 152,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "mains-dos-640.webp",
+      "mains-dos-800.webp"
+    ],
+    "poids": {
+      "mains-dos-640.webp": 15808,
+      "mains-dos-800.webp": 21666
+    },
+    "media": "c.media({ nom: 'mains-dos', alt: \"Mains qui glissent le long du dos, en gros plan\", cadrage: '50% 42%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "carole-cabinet": {
+    "nom": "carole-cabinet",
+    "source": "recu/carole-pluche-reflexologue-corporelle-35.jpg",
+    "role": "vignette",
+    "alt": "Carole Pluche en séance, la personne allongée sous une couverture",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "75916c09574e1592",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "67% 17%",
+    "sujet": {
+      "x": 45.2,
+      "y": 0.5,
+      "l": 27.6,
+      "h": 51
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.6,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 108,
+      "top": 0,
+      "width": 996,
+      "height": 747,
+      "source": [
+        1104,
+        747
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1104 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "carole-cabinet-640.webp",
+      "carole-cabinet-800.webp"
+    ],
+    "poids": {
+      "carole-cabinet-640.webp": 28552,
+      "carole-cabinet-800.webp": 44256
+    },
+    "media": "c.media({ nom: 'carole-cabinet', alt: \"Carole Pluche en séance, la personne allongée sous une couverture\", cadrage: '67% 17%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "cabinet": {
+    "nom": "cabinet",
+    "source": "recu/information-reservation.jpg",
+    "role": "galerie",
+    "alt": "Le cabinet de Vélizy : table de soin, grande fenêtre, bibliothèque et lampe de sel",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3d096e4e07a2118b",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960,
+      1440
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "57% 55%"
+    },
+    "cadrage": "55% 55%",
+    "sujet": {
+      "x": 20.6,
+      "y": 35.3,
+      "l": 55.9,
+      "h": 23.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cabinet-640.webp",
+      "cabinet-960.webp",
+      "cabinet-1440.webp",
+      "cabinet-mobile-640.webp",
+      "cabinet-mobile-1080.webp"
+    ],
+    "poids": {
+      "cabinet-640.webp": 32750,
+      "cabinet-960.webp": 62806,
+      "cabinet-1440.webp": 116038,
+      "cabinet-mobile-640.webp": 41740,
+      "cabinet-mobile-1080.webp": 91288
+    },
+    "media": "c.media({ nom: 'cabinet', alt: \"Le cabinet de Vélizy : table de soin, grande fenêtre, bibliothèque et lampe de sel\", cadrage: '55% 55%', cadrageMobile: '57% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "cabinet-table": {
+    "nom": "cabinet-table",
+    "source": "recu/information-reservation-2.jpg",
+    "role": "galerie",
+    "alt": "Table de soin du cabinet, serviettes pliées, mur prune et galets au mur",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "143595de2b8f67c0",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      720,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "47% 48%",
+    "sujet": {
+      "x": 20.9,
+      "y": 11.6,
+      "l": 65.9,
+      "h": 77.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.51,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cabinet-table-480.webp",
+      "cabinet-table-720.webp",
+      "cabinet-table-960.webp"
+    ],
+    "poids": {
+      "cabinet-table-480.webp": 34336,
+      "cabinet-table-720.webp": 75976,
+      "cabinet-table-960.webp": 126638
+    },
+    "media": "c.media({ nom: 'cabinet-table', alt: \"Table de soin du cabinet, serviettes pliées, mur prune et galets au mur\", cadrage: '47% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "salle-attente": {
+    "nom": "salle-attente",
+    "source": "recu/salle-attente.png",
+    "role": "vignette",
+    "alt": "Salle d'attente du cabinet, trois chaises bleues et une lampe allumée",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5373e005faffd3be",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "52% 45%",
+    "sujet": {
+      "x": 23.5,
+      "y": 35.3,
+      "l": 57.4,
+      "h": 20.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.5,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salle-attente-640.webp",
+      "salle-attente-960.webp"
+    ],
+    "poids": {
+      "salle-attente-640.webp": 21468,
+      "salle-attente-960.webp": 37962
+    },
+    "media": "c.media({ nom: 'salle-attente', alt: \"Salle d'attente du cabinet, trois chaises bleues et une lampe allumée\", cadrage: '52% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "amma": {
+    "nom": "amma",
+    "source": "recu/massage-assis-amma.jpg",
+    "role": "galerie",
+    "alt": "Massage assis Amma sur chaise ergonomique, lors d'un événement",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c0017d63533fcf68",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "46% 41%",
+    "sujet": {
+      "x": 12.8,
+      "y": 16.9,
+      "l": 66.5,
+      "h": 78.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1083,
+      "height": 812,
+      "source": [
+        1083,
+        812
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1083 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "amma-640.webp",
+      "amma-960.webp"
+    ],
+    "poids": {
+      "amma-640.webp": 32864,
+      "amma-960.webp": 59144
+    },
+    "media": "c.media({ nom: 'amma', alt: \"Massage assis Amma sur chaise ergonomique, lors d'un événement\", cadrage: '46% 41%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "salon": {
+    "nom": "salon",
+    "source": "recu/salon-bien-etre-jouy.jpg",
+    "role": "vignette",
+    "alt": "Le stand Cap ZENergie au salon du bien-être de Jouy-en-Josas",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e4cd5bf75b8cdf76",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "70% 50%",
+    "sujet": {
+      "x": 74,
+      "y": 18.7,
+      "l": 18.3,
+      "h": 72.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.47,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salon-640.webp",
+      "salon-960.webp"
+    ],
+    "poids": {
+      "salon-640.webp": 38478,
+      "salon-960.webp": 71322
+    },
+    "media": "c.media({ nom: 'salon', alt: \"Le stand Cap ZENergie au salon du bien-être de Jouy-en-Josas\", cadrage: '70% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/horizon-aube": {
+    "nom": "grok/horizon-aube",
+    "source": "recu/grok/g-horizon-aube.jpg",
+    "role": "section-fond",
+    "alt": "Ciel pâle de l'aube au-dessus d'un horizon de collines dans la brume",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "9b9741ae099c3fb6",
+    "ratio": "16:9",
+    "largeurs": [
+      960,
+      1440,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 76%"
+    },
+    "cadrage": "50% 76%",
+    "sujet": {
+      "x": 0,
+      "y": 33.3,
+      "l": 100,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.88,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.53,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/horizon-aube-960.webp",
+      "grok/horizon-aube-1440.webp",
+      "grok/horizon-aube-1920.webp",
+      "grok/horizon-aube-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/horizon-aube-960.webp": 8866,
+      "grok/horizon-aube-1440.webp": 40528,
+      "grok/horizon-aube-1920.webp": 116818,
+      "grok/horizon-aube-mobile-640.webp": 40492
+    },
+    "media": "c.media({ nom: 'grok/horizon-aube', alt: \"Ciel pâle de l'aube au-dessus d'un horizon de collines dans la brume\", cadrage: '50% 76%', cadrageMobile: '50% 76%', sizes: '100vw' })"
+  },
+  "grok/horizon-nuit": {
+    "nom": "grok/horizon-nuit",
+    "source": "recu/grok/g-horizon-nuit.jpg",
+    "role": "section-fond",
+    "alt": "Heure bleue sur un horizon de champs, dernière lueur corail",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "8a29dec77780ce1f",
+    "ratio": "16:9",
+    "largeurs": [
+      960,
+      1440,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 70%"
+    },
+    "cadrage": "54% 70%",
+    "sujet": {
+      "x": 0,
+      "y": 5.6,
+      "l": 100,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/horizon-nuit-960.webp",
+      "grok/horizon-nuit-1440.webp",
+      "grok/horizon-nuit-1920.webp",
+      "grok/horizon-nuit-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/horizon-nuit-960.webp": 10590,
+      "grok/horizon-nuit-1440.webp": 45130,
+      "grok/horizon-nuit-1920.webp": 123668,
+      "grok/horizon-nuit-mobile-640.webp": 44282
+    },
+    "media": "c.media({ nom: 'grok/horizon-nuit', alt: \"Heure bleue sur un horizon de champs, dernière lueur corail\", cadrage: '54% 70%', cadrageMobile: '50% 70%', sizes: '100vw' })"
+  },
+  "grok/respiration": {
+    "nom": "grok/respiration",
+    "source": "recu/grok/g-respiration.jpg",
+    "role": "galerie",
+    "alt": "Une personne de dos, enveloppée d'une couverture, face à une fenêtre ouverte sur la campagne au matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "cfb6c6754182aab2",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      720,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "54% 32%",
+    "sujet": {
+      "x": 9.1,
+      "y": 6.3,
+      "l": 86.4,
+      "h": 93.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.52,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/respiration-480.webp",
+      "grok/respiration-720.webp",
+      "grok/respiration-960.webp"
+    ],
+    "poids": {
+      "grok/respiration-480.webp": 12994,
+      "grok/respiration-720.webp": 22874,
+      "grok/respiration-960.webp": 36936
+    },
+    "media": "c.media({ nom: 'grok/respiration', alt: \"Une personne de dos, enveloppée d'une couverture, face à une fenêtre ouverte sur la campagne au matin\", cadrage: '54% 32%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/energetique": {
+    "nom": "grok/energetique",
+    "source": "recu/grok/g-energetique.jpg",
+    "role": "galerie",
+    "alt": "Table de soin couverte de lin blanc, couverture pliée et bol en céramique dans la lumière du matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "2245eaa68f874359",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      720,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "45% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 205,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/energetique-480.webp",
+      "grok/energetique-720.webp",
+      "grok/energetique-960.webp"
+    ],
+    "poids": {
+      "grok/energetique-480.webp": 29528,
+      "grok/energetique-720.webp": 63848,
+      "grok/energetique-960.webp": 103202
+    },
+    "media": "c.media({ nom: 'grok/energetique', alt: \"Table de soin couverte de lin blanc, couverture pliée et bol en céramique dans la lumière du matin\", cadrage: '45% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/reflexes": {
+    "nom": "grok/reflexes",
+    "source": "recu/grok/g-reflexes.jpg",
+    "role": "galerie",
+    "alt": "Tapis de sol, planche d'équilibre en bois et balles souples dans une pièce claire",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "077de426b53c6354",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      720,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "40% 50%",
+    "sujet": {
+      "x": 4.5,
+      "y": 1.1,
+      "l": 90.9,
+      "h": 98.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 106,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/reflexes-480.webp",
+      "grok/reflexes-720.webp",
+      "grok/reflexes-960.webp"
+    ],
+    "poids": {
+      "grok/reflexes-480.webp": 29992,
+      "grok/reflexes-720.webp": 67460,
+      "grok/reflexes-960.webp": 107018
+    },
+    "media": "c.media({ nom: 'grok/reflexes', alt: \"Tapis de sol, planche d'équilibre en bois et balles souples dans une pièce claire\", cadrage: '40% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/atelier": {
+    "nom": "grok/atelier",
+    "source": "recu/grok/g-atelier.jpg",
+    "role": "galerie",
+    "alt": "Tapis de yoga disposés en cercle avec coussins et couvertures, lumière douce du soir",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "99a80e026b792ef4",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      960,
+      1440
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 36%"
+    },
+    "cadrage": "54% 36%",
+    "sujet": {
+      "x": 6.3,
+      "y": 4.5,
+      "l": 93.7,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/atelier-640.webp",
+      "grok/atelier-960.webp",
+      "grok/atelier-1440.webp",
+      "grok/atelier-mobile-640.webp",
+      "grok/atelier-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/atelier-640.webp": 19226,
+      "grok/atelier-960.webp": 37696,
+      "grok/atelier-1440.webp": 76084,
+      "grok/atelier-mobile-640.webp": 33848,
+      "grok/atelier-mobile-1080.webp": 73874
+    },
+    "media": "c.media({ nom: 'grok/atelier', alt: \"Tapis de yoga disposés en cercle avec coussins et couvertures, lumière douce du soir\", cadrage: '54% 36%', cadrageMobile: '50% 36%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/stress": {
+    "nom": "grok/stress",
+    "source": "recu/grok/g-stress.jpg",
+    "role": "galerie",
+    "alt": "Fenêtre ouverte, voilage de lin soulevé par la brise, tasse de thé sur le rebord",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "78bd8faf5eb9e760",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      720,
+      960
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "48% 42%"
+    },
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 145,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/stress-480.webp",
+      "grok/stress-720.webp",
+      "grok/stress-960.webp",
+      "grok/stress-mobile-640.webp",
+      "grok/stress-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/stress-480.webp": 15682,
+      "grok/stress-720.webp": 34438,
+      "grok/stress-960.webp": 60386,
+      "grok/stress-mobile-640.webp": 25690,
+      "grok/stress-mobile-1080.webp": 70938
+    },
+    "media": "c.media({ nom: 'grok/stress', alt: \"Fenêtre ouverte, voilage de lin soulevé par la brise, tasse de thé sur le rebord\", cadrage: '48% 50%', cadrageMobile: '48% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/enfants": {
+    "nom": "grok/enfants",
+    "source": "recu/grok/g-enfants.jpg",
+    "role": "galerie",
+    "alt": "Un nid douillet de couvertures et de coussins avec un petit lapin en tricot",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "4655f22373ee7f37",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      720,
+      960
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "48% 42%"
+    },
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 205,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/enfants-480.webp",
+      "grok/enfants-720.webp",
+      "grok/enfants-960.webp",
+      "grok/enfants-mobile-640.webp",
+      "grok/enfants-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/enfants-480.webp": 43772,
+      "grok/enfants-720.webp": 83248,
+      "grok/enfants-960.webp": 121036,
+      "grok/enfants-mobile-640.webp": 70512,
+      "grok/enfants-mobile-1080.webp": 143592
+    },
+    "media": "c.media({ nom: 'grok/enfants', alt: \"Un nid douillet de couvertures et de coussins avec un petit lapin en tricot\", cadrage: '48% 50%', cadrageMobile: '48% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/enfants-2": {
+    "nom": "grok/enfants-2",
+    "source": "recu/grok/g-enfants-2.jpg",
+    "role": "galerie",
+    "alt": "Petites chaussettes tricotées, hochet en bois et couverture de laine sur un drap blanc",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "3a42740836105610",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "36% 63%",
+    "sujet": {
+      "x": 12.5,
+      "y": 36.4,
+      "l": 50,
+      "h": 45.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.83,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.72,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.47,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/enfants-2-640.webp",
+      "grok/enfants-2-960.webp",
+      "grok/enfants-2-1440.webp"
+    ],
+    "poids": {
+      "grok/enfants-2-640.webp": 18120,
+      "grok/enfants-2-960.webp": 36294,
+      "grok/enfants-2-1440.webp": 68850
+    },
+    "media": "c.media({ nom: 'grok/enfants-2', alt: \"Petites chaussettes tricotées, hochet en bois et couverture de laine sur un drap blanc\", cadrage: '36% 63%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/entreprise": {
+    "nom": "grok/entreprise",
+    "source": "recu/grok/g-entreprise.jpg",
+    "role": "ouverture",
+    "alt": "Coin calme d'un bureau moderne avec une chaise de massage ergonomique et des plantes",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "43faf940259f5c59",
+    "ratio": "16:9",
+    "largeurs": [
+      960,
+      1440,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 65%"
+    },
+    "cadrage": "63% 65%",
+    "sujet": {
+      "x": 43.8,
+      "y": 33.3,
+      "l": 56.2,
+      "h": 55.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.82,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.64,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/entreprise-960.webp",
+      "grok/entreprise-1440.webp",
+      "grok/entreprise-1920.webp",
+      "grok/entreprise-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/entreprise-960.webp": 26522,
+      "grok/entreprise-1440.webp": 51386,
+      "grok/entreprise-1920.webp": 75356,
+      "grok/entreprise-mobile-640.webp": 35252
+    },
+    "media": "c.media({ nom: 'grok/entreprise', alt: \"Coin calme d'un bureau moderne avec une chaise de massage ergonomique et des plantes\", cadrage: '63% 65%', cadrageMobile: '50% 65%', sizes: '100vw', priorite: true })"
+  },
+  "grok/entreprise-atelier": {
+    "nom": "grok/entreprise-atelier",
+    "source": "recu/grok/g-entreprise-atelier.jpg",
+    "role": "galerie",
+    "alt": "Salle de réunion préparée pour un atelier : chaises en cercle, tapis et coussins",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "0c3d4490b07c89e5",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      960,
+      1440
+    ],
+    "mobile": null,
+    "cadrage": "56% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/entreprise-atelier-640.webp",
+      "grok/entreprise-atelier-960.webp",
+      "grok/entreprise-atelier-1440.webp"
+    ],
+    "poids": {
+      "grok/entreprise-atelier-640.webp": 19974,
+      "grok/entreprise-atelier-960.webp": 36578,
+      "grok/entreprise-atelier-1440.webp": 72862
+    },
+    "media": "c.media({ nom: 'grok/entreprise-atelier', alt: \"Salle de réunion préparée pour un atelier : chaises en cercle, tapis et coussins\", cadrage: '56% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/hublot": {
+    "nom": "grok/hublot",
+    "source": "recu/grok/g-hublot.jpg",
+    "role": "galerie",
+    "alt": "Vue par un hublot d'avion sur une mer de nuages au lever du soleil",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "46dac79382b1454d",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      720,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "47% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 86,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/hublot-480.webp",
+      "grok/hublot-720.webp",
+      "grok/hublot-960.webp"
+    ],
+    "poids": {
+      "grok/hublot-480.webp": 10134,
+      "grok/hublot-720.webp": 18058,
+      "grok/hublot-960.webp": 27516
+    },
+    "media": "c.media({ nom: 'grok/hublot', alt: \"Vue par un hublot d'avion sur une mer de nuages au lever du soleil\", cadrage: '47% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/apres-seance": {
+    "nom": "grok/apres-seance",
+    "source": "recu/grok/g-apres-seance.jpg",
+    "role": "galerie",
+    "alt": "Un verre d'eau et une serviette pliée sur une table en bois près d'une fenêtre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "30724263907a7a83",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "49% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/apres-seance-640.webp",
+      "grok/apres-seance-960.webp"
+    ],
+    "poids": {
+      "grok/apres-seance-640.webp": 21668,
+      "grok/apres-seance-960.webp": 42172
+    },
+    "media": "c.media({ nom: 'grok/apres-seance', alt: \"Un verre d'eau et une serviette pliée sur une table en bois près d'une fenêtre\", cadrage: '49% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/g-404.jpg",
+    "role": "404",
+    "alt": "Une vieille barrière de bois grande ouverte sur un chemin d'herbe dans la lumière du matin",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "0fa8288289ecaf03",
+    "ratio": "16:9",
+    "largeurs": [
+      960,
+      1440,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 55%"
+    },
+    "cadrage": "49% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-960.webp",
+      "grok/page-404-1440.webp",
+      "grok/page-404-1920.webp",
+      "grok/page-404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/page-404-960.webp": 60418,
+      "grok/page-404-1440.webp": 115586,
+      "grok/page-404-1920.webp": 159502,
+      "grok/page-404-mobile-640.webp": 56262
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Une vieille barrière de bois grande ouverte sur un chemin d'herbe dans la lumière du matin\", cadrage: '49% 55%', cadrageMobile: '50% 55%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}

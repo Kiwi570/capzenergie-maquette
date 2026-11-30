@@ -1,0 +1,34 @@
+{
+ "fuseau": "Europe/Paris",
+ "seuil_ferme_bientot": 30,
+ "regle_feries": "ferme",
+ "feries": [],
+ "adresses": [
+  {
+   "id": "cabinet",
+   "nom": "Le cabinet de Vélizy",
+   "adresse": "10 avenue Louis Breguet, 78140 Vélizy-Villacoublay",
+   "telephone": "06 07 75 93 23",
+   "semaine": {
+    "lundi": [],
+    "mardi": [
+     "14:30-18:00"
+    ],
+    "mercredi": [
+     "14:30-19:00"
+    ],
+    "jeudi": [
+     "10:30-19:30"
+    ],
+    "vendredi": [
+     "10:30-19:30"
+    ],
+    "samedi": [
+     "14:30-17:00"
+    ],
+    "dimanche": []
+   },
+   "exceptions": []
+  }
+ ]
+}

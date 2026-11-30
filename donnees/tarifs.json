@@ -1,0 +1,10 @@
+[
+  { "id": "premiere", "nom": "1re séance d'accompagnement", "duree": "1 h 30", "prix": "90", "conseillee": true,
+    "texte": "Échange, séance courte et retour : on définit ensemble votre accompagnement.", "formule": "premiere" },
+  { "id": "suivi", "nom": "Séance de suivi sur mesure", "duree": "1 h – 1 h 15", "prix": "80",
+    "texte": "Réflexologie corporelle et soins énergétiques, recommandée en cas de stress, de douleurs ou de fatigue.", "formule": "suivi" },
+  { "id": "forfait-3", "nom": "Forfait 3 séances", "duree": "3 × 1 h 15", "prix": "220",
+    "texte": "Trois séances de suivi à tarif préférentiel.", "formule": "forfait-3" },
+  { "id": "forfait-5", "nom": "Forfait 5 séances", "duree": "5 × 1 h 15", "prix": "360",
+    "texte": "Cinq séances de suivi à tarif préférentiel.", "formule": "forfait-5" }
+]

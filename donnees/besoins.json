@@ -1,0 +1,22 @@
+[
+  { "id": "stress-emotions", "court": "Stress", "titre": "Stress et émotions", "angle": 0,
+    "texte": "Stress, surmenage, charge mentale, burn-out, deuil ou blocages émotionnels : un temps pour relâcher les tensions et retrouver du calme.",
+    "techniques": ["Réflexologie", "Soins énergétiques", "Cohérence cardiaque"],
+    "format": "1re séance · 1 h 30 · 90 €", "page": "accompagnements", "ancre": "stress-emotions", "lien": "L'accompagnement stress et émotions" },
+  { "id": "douleurs", "court": "Douleurs", "titre": "Douleurs et tensions", "angle": 72,
+    "texte": "Maux de tête, nuque, dos, épaules, genoux : tensions musculaires et articulaires, troubles musculo-squelettiques. Sans manipulation ni craquement.",
+    "techniques": ["Neuro-réflexologie", "Réflexologie", "Massages"],
+    "format": "Séance de suivi · 1 h – 1 h 15 · 80 €", "page": "accompagnements", "ancre": "douleurs", "lien": "L'accompagnement des douleurs" },
+  { "id": "sportifs", "court": "Sport", "titre": "Sportifs", "angle": 144,
+    "texte": "Cyclisme, natation, tennis, running, danse : une séance avant l'effort, après l'effort, ou les deux, pour préparer le corps et récupérer.",
+    "techniques": ["Réflexologie", "Massage lymphatique", "Cohérence cardiaque"],
+    "format": "Séance simple 1 h · complète 1 h 30", "page": "accompagnements", "ancre": "sportifs", "lien": "L'accompagnement des sportifs" },
+  { "id": "enfants", "court": "Enfants", "titre": "Enfants et adolescents", "angle": 216,
+    "texte": "Dès la naissance : émotions, sommeil, concentration, apprentissages, petits inconforts. Des gestes doux, adaptés à l'âge.",
+    "techniques": ["Réflexologie", "Réflexes archaïques", "Soins énergétiques"],
+    "format": "Jusqu'à 5 ans · 30 min · 40 €", "page": "accompagnements", "ancre": "enfants", "lien": "L'accompagnement des enfants" },
+  { "id": "entreprises", "court": "Entreprise", "titre": "Entreprises", "angle": 288,
+    "texte": "Séances de 20 à 30 min sur le lieu de travail et ateliers collectifs : prévention du stress et des TMS, qualité de vie au travail.",
+    "techniques": ["Massage assis Amma", "Réflexologie", "Ateliers"],
+    "format": "Sur devis · 3 h de prestations au minimum", "page": "entreprises", "ancre": "", "lien": "L'offre entreprises" }
+]

@@ -1,0 +1,233 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accompagnements",
+      "langue": "fr",
+      "fichier": "assets/partage/accompagnements-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/stress-960.webp",
+      "poids": 62074,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 573,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "carole-seance-1200.webp",
+      "poids": 68730,
+      "sujet": {
+        "x": 674,
+        "y": 0,
+        "l": 364,
+        "h": 408
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 202,
+          "l": 480,
+          "h": 258
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 66,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "carole",
+      "langue": "fr",
+      "fichier": "assets/partage/carole-fr.jpg",
+      "gabarit": "droite",
+      "image": "carole-portrait-1200.webp",
+      "poids": 70624,
+      "sujet": {
+        "x": 721,
+        "y": 0,
+        "l": 329,
+        "h": 398
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "plein",
+      "image": "salle-attente-960.webp",
+      "poids": 59167,
+      "sujet": {
+        "x": 282,
+        "y": 48,
+        "l": 689,
+        "h": 185
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 468,
+          "l": 460,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 547,
+          "l": 460,
+          "h": 35
+        },
+        {
+          "x": 1069,
+          "y": 518,
+          "l": 67,
+          "h": 64
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "entreprises",
+      "langue": "fr",
+      "fichier": "assets/partage/entreprises-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/entreprise-1440.webp",
+      "poids": 61136,
+      "sujet": {
+        "x": 600,
+        "y": 210,
+        "l": 600,
+        "h": 350
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "seances-et-tarifs",
+      "langue": "fr",
+      "fichier": "assets/partage/seances-et-tarifs-fr.jpg",
+      "gabarit": "droite",
+      "image": "cabinet-1440.webp",
+      "poids": 69192,
+      "sujet": {
+        "x": 665,
+        "y": 222,
+        "l": 470,
+        "h": 148
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 57,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

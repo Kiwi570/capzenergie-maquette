@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Séances, tarifs et rendez-vous · Cap ZENergie</title>
+<meta name="description" content="Tarifs des séances adultes et enfants, forfaits, prise de rendez-vous, cartes cadeaux et atelier collectif au cabinet de Vélizy.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://capzenergie-maquette.vercel.app/seances-et-tarifs">
+<style>:root{--fond:#EEF2F2;--texte:#14243A;--voile-fond:#14243A;--ouverture-fond:#14243A;--menu-fond:#EEF2F2}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/js/modules/tarifs-a-rouleaux/module.css?v=1">
+<link rel="stylesheet" href="/assets/js/modules/formulaire-par-etapes/module.css?v=1">
+<link rel="stylesheet" href="/assets/js/modules/carte-cadeau-qui-se-compose/module.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#EEF2F2">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cap ZENergie">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Séances, tarifs et rendez-vous · Cap ZENergie">
+<meta property="og:description" content="Tarifs des séances adultes et enfants, forfaits, prise de rendez-vous, cartes cadeaux et atelier collectif au cabinet de Vélizy.">
+<meta property="og:url" content="https://capzenergie-maquette.vercel.app/seances-et-tarifs">
+<meta property="og:image" content="https://capzenergie-maquette.vercel.app/assets/partage/seances-et-tarifs-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le cabinet Cap ZENergie à Vélizy">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><span class="voile-soleil"></span><span data-voile-libelle>Séances et tarifs</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <p class="ouverture-nom">Cap <b>ZEN</b>ergie</p>
+  <div class="ouverture-scene">
+    <svg class="ouverture-horizon" viewBox="0 0 1200 200" preserveAspectRatio="none"><path d="M0 100 H1200" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+    <span class="ouverture-soleil" data-ouverture-objet></span>
+  </div>
+  <p class="ouverture-ligne">Réflexologie · Soins énergétiques</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Cap ZENergie, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-embleme.png" alt="" width="46" height="40"><span class="entete-nom"><span>Cap <b>ZEN</b>ergie</span><small>Carole Pluche · Réflexologue</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/carole" data-libelle="Carole">Carole</a></li><li><a href="/seances-et-tarifs" data-libelle="Séances et tarifs" aria-current="page">Séances et tarifs</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/seances-et-tarifs#rendez-vous" data-libelle="Séances et tarifs"><span class="masque-court">Prendre rendez-vous</span><span class="seul-court">Rendez-vous</span></a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/accompagnements" class="menu-lien" data-libelle="Accompagnements">Accompagnements</a></li><li style="--i:2"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:3"><a href="/carole" class="menu-lien" data-libelle="Carole">Carole</a></li><li style="--i:4"><a href="/seances-et-tarifs" class="menu-lien" data-libelle="Séances et tarifs" aria-current="page">Séances et tarifs</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33607759323">Appeler 06 07 75 93 23</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-prix" id="debut">
+  <div class="conteneur ouv-prix-grille">
+    <div class="ouv-prix-texte">
+      <p class="surtitre ouv-apparait">Séances et tarifs</p>
+      <h1 class="ouv-titre ouv-titre--prix"><span class="ligne-masque ligne-masque--prix"><span class="ouv-ligne prix-geant" data-effet="prix-geant" data-prix>90</span></span><span class="ligne-masque"><span class="ouv-ligne">€ la première séance,</span></span><span class="ligne-masque"><span class="ouv-ligne">pour faire le point</span></span></h1>
+      <p class="ouv-intro ouv-apparait masque-ecran-bas">1 h 30 pour échanger, essayer et définir ensemble votre accompagnement. Puis des séances de suivi, espacées d&#39;une à trois semaines.</p>
+      <p class="actions ouv-apparait"><a class="bouton" href="#rendez-vous" data-sans-transition data-action-principale>Choisir un créneau</a></p>
+      <p class="ouv-info ouv-apparait" data-info-cle><strong>Au cabinet · du mardi au samedi</strong></p>
+    </div>
+    <figure class="media ouv-prix-media hublot-forme" data-iris-centre data-fx="parallaxe" data-fx-force="6" style="--cadrage:58% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/cabinet-mobile-640.webp 640w, /assets/images/cabinet-mobile-1080.webp 1080w" sizes="(max-width: 760px) 80vw, 38vw">
+    <img src="/assets/images/cabinet-1440.webp" srcset="/assets/images/cabinet-640.webp 640w, /assets/images/cabinet-960.webp 960w, /assets/images/cabinet-1440.webp 1440w" sizes="(max-width: 760px) 80vw, 38vw" alt="Le cabinet de Vélizy, table de soin et grande fenêtre" width="1440" height="1080" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="trf tarifs bande bande--ciel " data-module="tarifs-a-rouleaux" aria-labelledby="trf-titre" id="tarifs">
+  <div class="conteneur">
+    <div class="trf__tete section-tete"><p class="surtitre" data-anime>Adultes</p><h2 id="trf-titre" class="titre " data-anime="lignes">Des séances claires</h2></div>
+    <ul class="trf__grille" data-anime="cascade"><li class="trf__formule" data-formule="1re séance d&#39;accompagnement" data-conseillee>
+      <h3 class="trf__nom">1re séance d&#39;accompagnement</h3>
+      <p class="trf__prix" data-prix-bloc><span class="trf__montant" data-prix='{"base":"90"}'>90</span> <span class="trf__unite">€</span></p>
+      <p class="trf__duree">1 h 30</p>
+      <p class="trf__texte">Échange, séance courte et retour : on définit ensemble votre accompagnement.</p>
+      <a href="/seances-et-tarifs?formule=premiere#rendez-vous" class="bouton bouton--contour trf__choisir" data-libelle="Séances et tarifs" aria-label="Réserver : 1re séance d'accompagnement">Réserver</a>
+    </li><li class="trf__formule" data-formule="Séance de suivi sur mesure">
+      <h3 class="trf__nom">Séance de suivi sur mesure</h3>
+      <p class="trf__prix" data-prix-bloc><span class="trf__montant" data-prix='{"base":"80"}'>80</span> <span class="trf__unite">€</span></p>
+      <p class="trf__duree">1 h – 1 h 15</p>
+      <p class="trf__texte">Réflexologie corporelle et soins énergétiques, recommandée en cas de stress, de douleurs ou de fatigue.</p>
+      <a href="/seances-et-tarifs?formule=suivi#rendez-vous" class="bouton bouton--contour trf__choisir" data-libelle="Séances et tarifs" aria-label="Réserver : Séance de suivi sur mesure">Réserver</a>
+    </li><li class="trf__formule" data-formule="Forfait 3 séances">
+      <h3 class="trf__nom">Forfait 3 séances</h3>
+      <p class="trf__prix" data-prix-bloc><span class="trf__montant" data-prix='{"base":"220"}'>220</span> <span class="trf__unite">€</span></p>
+      <p class="trf__duree">3 × 1 h 15</p>
+      <p class="trf__texte">Trois séances de suivi à tarif préférentiel.</p>
+      <a href="/seances-et-tarifs?formule=forfait-3#rendez-vous" class="bouton bouton--contour trf__choisir" data-libelle="Séances et tarifs" aria-label="Réserver : Forfait 3 séances">Réserver</a>
+    </li><li class="trf__formule" data-formule="Forfait 5 séances">
+      <h3 class="trf__nom">Forfait 5 séances</h3>
+      <p class="trf__prix" data-prix-bloc><span class="trf__montant" data-prix='{"base":"360"}'>360</span> <span class="trf__unite">€</span></p>
+      <p class="trf__duree">5 × 1 h 15</p>
+      <p class="trf__texte">Cinq séances de suivi à tarif préférentiel.</p>
+      <a href="/seances-et-tarifs?formule=forfait-5#rendez-vous" class="bouton bouton--contour trf__choisir" data-libelle="Séances et tarifs" aria-label="Réserver : Forfait 5 séances">Réserver</a>
+    </li></ul>
+    <div class="enfants-tarifs" id="enfants">
+      <h3 class="mini-titre" data-anime>Enfants et adolescents</h3>
+      <ul class="tarifs-lignes" data-anime="cascade"><li><span>Bébé et enfant jusqu&#39;à 5 ans</span><span>30 min</span><strong data-prix>40 €</strong></li><li><span>Enfant de 6 à 10 ans</span><span>45 min</span><strong data-prix>55 €</strong></li><li><span>Adolescent dès 11 ans</span><span>1 h 15</span><strong data-prix>Tarif adulte</strong></li></ul>
+      <p class="tarifs-pied" data-anime>TVA non applicable, article 293 B du CGI · SIREN 839 422 193</p>
+    </div>
+  </div>
+</section>
+<section class="rdv conteneur" id="rendez-vous">
+  <div class="rdv-tete section-tete"><p class="surtitre" data-anime>Rendez-vous</p><h2 class="titre " data-anime="lignes">Choisir un créneau</h2><p data-anime>Les créneaux suivent les horaires du cabinet. Carole confirme chaque rendez-vous par SMS.</p>
+    <figure class="media rdv-media" data-anime="rideau" style="--cadrage:50% 60%">
+  <picture>
+    <img src="/assets/images/cabinet-table-960.webp" srcset="/assets/images/cabinet-table-480.webp 480w, /assets/images/cabinet-table-720.webp 720w, /assets/images/cabinet-table-960.webp 960w" sizes="(max-width: 760px) 60vw, 26vw" alt="Table de soin du cabinet, serviettes pliées, mur prune et galets au mur" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <div class="fpe rdv-form" data-module="formulaire-par-etapes" data-rendez-vous
+    data-horaires-rdv="{&quot;fuseau&quot;:&quot;Europe/Paris&quot;,&quot;seuil_ferme_bientot&quot;:30,&quot;regle_feries&quot;:&quot;ferme&quot;,&quot;feries&quot;:[],&quot;adresses&quot;:[{&quot;id&quot;:&quot;cabinet&quot;,&quot;nom&quot;:&quot;Le cabinet de Vélizy&quot;,&quot;adresse&quot;:&quot;10 avenue Louis Breguet, 78140 Vélizy-Villacoublay&quot;,&quot;telephone&quot;:&quot;06 07 75 93 23&quot;,&quot;semaine&quot;:{&quot;lundi&quot;:[],&quot;mardi&quot;:[&quot;14:30-18:00&quot;],&quot;mercredi&quot;:[&quot;14:30-19:00&quot;],&quot;jeudi&quot;:[&quot;10:30-19:30&quot;],&quot;vendredi&quot;:[&quot;10:30-19:30&quot;],&quot;samedi&quot;:[&quot;14:30-17:00&quot;],&quot;dimanche&quot;:[]},&quot;exceptions&quot;:[]}]}" data-textes="{&quot;aucun&quot;:&quot;Choisissez d&#39;abord un jour.&quot;,&quot;jours&quot;:&quot;Prochains jours d&#39;ouverture&quot;,&quot;heures&quot;:&quot;Heures de début possibles&quot;}">
+    <div class="fpe__carton">
+      <form class="fpe__form" novalidate>
+        <fieldset class="fpe__etape" data-etape="Séance">
+          <legend class="fpe__legende"><h3 class="fpe__titre">Quelle séance ?</h3></legend>
+          <div class="fpe__groupe fpe__cartes" data-libelle="Séance">
+            <label class="fpe__carte"><input type="radio" name="seance" value="1re séance d&#39;accompagnement" data-formule="premiere" data-minutes="90" required><span class="fpe__icone" aria-hidden="true">90</span><span class="fpe__carte-titre">1re séance d&#39;accompagnement</span><span class="fpe__carte-texte">1 h 30 · 90 €</span></label><label class="fpe__carte"><input type="radio" name="seance" value="Séance de suivi sur mesure" data-formule="suivi" data-minutes="75"><span class="fpe__icone" aria-hidden="true">80</span><span class="fpe__carte-titre">Séance de suivi sur mesure</span><span class="fpe__carte-texte">1 h – 1 h 15 · 80 €</span></label><label class="fpe__carte"><input type="radio" name="seance" value="Forfait 3 séances" data-formule="forfait-3" data-minutes="75"><span class="fpe__icone" aria-hidden="true">220</span><span class="fpe__carte-titre">Forfait 3 séances</span><span class="fpe__carte-texte">3 × 1 h 15 · 220 €</span></label><label class="fpe__carte"><input type="radio" name="seance" value="Forfait 5 séances" data-formule="forfait-5" data-minutes="75"><span class="fpe__icone" aria-hidden="true">360</span><span class="fpe__carte-titre">Forfait 5 séances</span><span class="fpe__carte-texte">5 × 1 h 15 · 360 €</span></label><label class="fpe__carte"><input type="radio" name="seance" value="Bébé et enfant jusqu&#39;à 5 ans" data-formule="enfant-5" data-minutes="30"><span class="fpe__icone" aria-hidden="true">40</span><span class="fpe__carte-titre">Bébé et enfant jusqu&#39;à 5 ans</span><span class="fpe__carte-texte">30 min · 40 €</span></label><label class="fpe__carte"><input type="radio" name="seance" value="Enfant de 6 à 10 ans" data-formule="enfant-10" data-minutes="45"><span class="fpe__icone" aria-hidden="true">55</span><span class="fpe__carte-titre">Enfant de 6 à 10 ans</span><span class="fpe__carte-texte">45 min · 55 €</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="fpe__etape" data-etape="Créneau">
+          <legend class="fpe__legende"><h3 class="fpe__titre">Quel jour, à quelle heure ?</h3></legend>
+          <div class="fpe__groupe fpe__puces rdv-jours" data-libelle="Jour" role="group" aria-label="Jour" data-rdv-jours></div>
+          <div class="fpe__groupe fpe__puces rdv-heures" data-libelle="Heure" role="group" aria-label="Heure" data-rdv-heures><p class="rdv-aide">Choisissez d&#39;abord un jour.</p></div>
+          <div class="fpe__champ rdv-sansjs"><label for="r-creneau">Jour et heure souhaités</label><input id="r-creneau" name="creneau_texte"></div>
+          <p class="rdv-aide">Les créneaux suivent les horaires du cabinet ; Carole confirme selon ses disponibilités.</p>
+        </fieldset>
+        <fieldset class="fpe__etape" data-etape="Coordonnées">
+          <legend class="fpe__legende"><h3 class="fpe__titre">Vos coordonnées</h3></legend>
+          <div class="fpe__champ"><label for="r-prenom">Prénom</label><input id="r-prenom" name="prenom" autocomplete="given-name" required></div>
+          <div class="fpe__champ"><label for="r-nom">Nom</label><input id="r-nom" name="nom" autocomplete="family-name" required></div>
+          <div class="fpe__champ"><label for="r-tel">Téléphone</label><input id="r-tel" name="tel" type="tel" autocomplete="tel" required></div>
+          <div class="fpe__champ"><label for="r-email">E-mail</label><input id="r-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="fpe__champ"><label for="r-message">Un mot pour Carole (facultatif)</label><textarea id="r-message" name="message" rows="3"></textarea></div>
+          <label class="fpe__case"><input type="checkbox" name="accord" required data-hors-recap><span>J'accepte que ces informations servent seulement à me répondre. <span class="a-completer">Politique de confidentialité : à compléter</span>.</span></label>
+        </fieldset>
+        <fieldset class="fpe__etape" data-etape="Récapitulatif" data-recap>
+          <legend class="fpe__legende"><h3 class="fpe__titre">Votre demande de rendez-vous</h3></legend>
+          <div class="fpe__recap"></div>
+        </fieldset>
+        <div class="fpe__nav"><button type="button" class="bouton bouton--contour" data-precedent>Retour</button><button type="button" class="bouton" data-suivant>Continuer</button><button type="submit" class="bouton">Demander ce rendez-vous</button></div>
+      </form>
+      <div class="fpe__fin" hidden><h3>Demande notée (démonstration)</h3><p data-resume></p><p>Sur le vrai site, Carole confirmera ce créneau par SMS. Ici, rien n&#39;a été envoyé.</p><button type="button" class="bouton bouton--contour" data-recommencer>Nouvelle demande</button></div>
+    </div>
+  </div>
+</section>
+<section class="ccq bande bande--ciel" id="carte-cadeau" data-module="carte-cadeau-qui-se-compose" data-cachet="CZ" aria-labelledby="ccq-titre">
+  <div class="ccq__grille conteneur">
+    <div class="ccq__tete section-tete"><p class="surtitre" data-anime>Carte cadeau</p><h2 id="ccq-titre" class="titre " data-anime="lignes">Offrir une parenthèse</h2><p data-anime>Une carte papier à retirer au cabinet (envoi postal en France : 5 €) ou une carte électronique envoyée par e-mail avec votre message. Valable 3 mois.</p></div>
+    <div class="ccq__scene" aria-hidden="true">
+      <div class="ccq__plateau"><div class="ccq__paquet"><div class="ccq__carte">
+        <svg class="ccq__cadre" viewBox="0 0 160 100" preserveAspectRatio="none"><rect x="3.2" y="3.2" width="153.6" height="93.6" rx="5" ry="5" pathLength="1"/></svg>
+        <div class="ccq__carte-haut">
+          <span class="ccq__logo"><img src="/assets/images/logo-embleme.png" alt="" width="46" height="40"></span>
+          <span class="ccq__noms"><span class="ccq__type">Carte cadeau</span><span class="ccq__maison">Cap ZENergie</span></span>
+          <span class="ccq__quantite" data-ccq-quantite hidden>× 1</span>
+        </div>
+        <div class="ccq__carte-bas">
+          <p class="ccq__montant"><span data-ccq-montant>60</span><span class="ccq__devise">€</span></p>
+          <div class="ccq__dedicace"><p class="ccq__pour" data-ccq-pour></p><p class="ccq__mot" data-ccq-mot></p><p class="ccq__de" data-ccq-de></p></div>
+        </div>
+        <span class="ccq__reflet"></span>
+      </div></div></div>
+      <p class="ccq__ticket" data-ccq-ticket></p>
+    </div>
+    <form class="ccq__form" action="#ccq-titre" method="get" novalidate>
+      <fieldset class="ccq__champ ccq__montants">
+        <legend class="ccq__libelle">La séance offerte</legend>
+        <div class="ccq__puces ccq__puces--seances">
+          <label class="ccq__puce"><input type="radio" name="montant" value="60" checked><span><b>Séance Détente « Bulle de Soi »</b> 45 min · 60 €</span></label><label class="ccq__puce"><input type="radio" name="montant" value="90"><span><b>Massage relaxant sur mesure</b> 1 h 15 · 90 €</span></label><label class="ccq__puce"><input type="radio" name="montant" value="150"><span><b>Soin Signature « Massage Quintessence »</b> 2 h · 150 €</span></label>
+        </div>
+        <p class="ccq__erreur" id="ccq-erreur-montant" data-ccq-erreur="montant" aria-live="polite"></p>
+      </fieldset>
+      <fieldset class="ccq__champ">
+        <legend class="ccq__libelle">Le format</legend>
+        <div class="ccq__puces">
+          <label class="ccq__puce"><input type="radio" name="support" value="electronique" checked><span>Électronique, par e-mail</span></label>
+          <label class="ccq__puce"><input type="radio" name="support" value="papier"><span>Papier, au cabinet</span></label>
+        </div>
+      </fieldset>
+      <div class="ccq__champ">
+        <label class="ccq__libelle" for="ccq-qte">Nombre de cartes</label>
+        <div class="ccq__qte">
+          <button type="button" data-ccq-moins aria-label="Une carte de moins" aria-controls="ccq-qte">−</button>
+          <input type="number" id="ccq-qte" name="quantite" value="1" min="1" max="10" step="1" inputmode="numeric">
+          <button type="button" data-ccq-plus aria-label="Une carte de plus" aria-controls="ccq-qte">+</button>
+        </div>
+      </div>
+      <div class="ccq__deux">
+        <div class="ccq__champ"><label class="ccq__libelle" for="ccq-pour">Pour</label><input type="text" id="ccq-pour" name="pour" maxlength="30" autocomplete="off"></div>
+        <div class="ccq__champ"><label class="ccq__libelle" for="ccq-de">De la part de</label><input type="text" id="ccq-de" name="de" maxlength="30" autocomplete="given-name"></div>
+      </div>
+      <div class="ccq__champ">
+        <label class="ccq__libelle" for="ccq-mot">Un petit mot <span class="ccq__facultatif">facultatif</span></label>
+        <textarea id="ccq-mot" name="mot" rows="2" maxlength="120" aria-describedby="ccq-reste"></textarea>
+        <p class="ccq__aide" id="ccq-reste"><span data-ccq-reste>120</span> caractères au plus</p>
+      </div>
+      <p class="ccq__total"><span>Total</span><output data-ccq-total for="ccq-qte">60 €</output></p>
+      <p class="visuellement-cache" aria-live="polite" data-ccq-annonce></p>
+      <div class="ccq__actions">
+        <button type="submit" class="bouton ccq__offrir">Offrir cette carte</button>
+        <button type="button" class="bouton bouton--contour" data-ccq-reprendre hidden>Composer une autre carte</button>
+      </div>
+      <p class="ccq__statut" role="status" data-ccq-statut hidden></p>
+      <p class="ccq__note">Hors forfaits et 1re séance d&#39;accompagnement. Démonstration : rien n&#39;est envoyé.</p>
+    </form>
+  </div>
+</section>
+<section class="atelier-page conteneur" id="atelier">
+  <div class="atelier-page-grille">
+    <div class="atelier-page-texte">
+      <p class="surtitre" data-anime>Atelier collectif</p>
+      <h2 class="titre" data-anime="lignes">Voyage au cœur de Soi</h2>
+      <p class="atelier-sous" data-anime>Ancrage, souffle et verticalité intérieure</p>
+      <p class="atelier-date" data-anime><span class="atelier-jour">Vendredi 15 janvier 2027</span> <span class="atelier-compte" data-compte-a-rebours="2027-01-15" data-textes="{&quot;dans&quot;:&quot;Dans {n} jours&quot;,&quot;demain&quot;:&quot;Demain&quot;,&quot;aujourdhui&quot;:&quot;Aujourd&#39;hui&quot;}"></span></p>
+      <ul class="atelier-programme" data-anime="cascade"><li>Respiration, pour calmer l&#39;esprit et se recentrer</li><li>Mouvements doux, à refaire ensuite au quotidien</li><li>Méditation guidée</li></ul>
+      <p class="atelier-prix" data-anime><strong data-prix>25 €</strong> par personne, à régler à l&#39;avance · Horaire confirmé à l&#39;inscription</p>
+      <p class="actions" data-anime><a href="/contact?sujet=atelier#formulaire" class="bouton" data-libelle="Contact">Réserver ma place</a><a class="bouton bouton--contour" href="tel:+33607759323">SMS ou appel : 06 07 75 93 23</a></p>
+    </div>
+    <div class="atelier-prevoir">
+      <figure class="media atelier-page-media" data-grok data-fx="zoom" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/atelier-mobile-640.webp 640w, /assets/images/grok/atelier-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 40vw">
+    <img src="/assets/images/grok/atelier-1440.webp" srcset="/assets/images/grok/atelier-640.webp 640w, /assets/images/grok/atelier-960.webp 960w, /assets/images/grok/atelier-1440.webp 1440w" sizes="(max-width: 760px) 100vw, 40vw" alt="Tapis de yoga disposés en cercle avec coussins et couvertures" width="1440" height="960" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <h3 class="mini-titre">À prévoir</h3>
+      <ul class="liste-simple"><li>Arriver 15 minutes avant le début</li><li>Tenue souple, bouteille d&#39;eau, tapis de yoga et, selon l&#39;atelier, une couverture</li><li>Chaussures laissées dans la salle d&#39;attente, téléphone en pause</li><li>Signaler tout problème de santé</li></ul>
+    </div>
+  </div>
+</section>
+<section class="faq bande bande--ciel" id="questions">
+  <div class="conteneur faq-grille">
+    <div>
+      <div class="section-tete"><h2 class="titre " data-anime="lignes">Questions fréquentes</h2></div>
+      <figure class="media faq-media" data-grok data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/apres-seance-960.webp" srcset="/assets/images/grok/apres-seance-640.webp 640w, /assets/images/grok/apres-seance-960.webp 960w" sizes="(max-width: 760px) 100vw, 34vw" alt="Un verre d&#39;eau et une serviette pliée sur une table en bois" width="960" height="640" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    </div>
+    <div class="faq-liste" data-anime="cascade">
+      <details class="faq-item"><summary>Combien de séances faut-il ?</summary><p>Carole n&#39;a pas de baguette magique : le nombre et le rythme des séances dépendent de chacun. La première séance sert à les définir ensemble. Les séances de suivi sont espacées d&#39;une à trois semaines.</p></details><details class="faq-item"><summary>Comment se passe la première séance ?</summary><p>Elle dure environ 1 h 30 : un échange sur vos attentes, vos habitudes de vie et votre santé, une séance courte adaptée, puis un retour sur vos ressentis.</p></details><details class="faq-item"><summary>La réflexologie remplace-t-elle un traitement ?</summary><p>Non. La réflexologie et les soins énergétiques ne remplacent ni un traitement ni un diagnostic médical. Ils peuvent accompagner un suivi médical ou psychologique.</p></details><details class="faq-item"><summary>Y a-t-il des précautions ?</summary><p>Certaines techniques demandent des précautions, ou ne conviennent pas : en cas de grossesse, de fièvre, de phlébite, d&#39;épilepsie, de problèmes cardiaques ou de troubles psychiatriques. Signalez tout problème de santé avant la séance.</p></details><details class="faq-item"><summary>Et après la séance ?</summary><p>Buvez de l&#39;eau, reposez-vous si possible et suivez les conseils donnés. Carole reste disponible entre deux séances pour répondre à vos questions.</p></details><details class="faq-item"><summary>Puis-je venir en entretien préventif ?</summary><p>Oui : après un accompagnement, une séance par mois, par trimestre ou à chaque changement de saison, selon votre situation.</p></details>
+      <p class="mediation">Médiation de la consommation : CNPM, 27 avenue de la Libération, 42400 Saint-Chamond.</p>
+    </div>
+  </div>
+</section>
+<section class="appel bande bande--nuit" id="fin">
+  <figure class="media appel-fond" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/horizon-nuit-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/horizon-nuit-1440.webp" srcset="/assets/images/grok/horizon-nuit-960.webp 960w, /assets/images/grok/horizon-nuit-1440.webp 1440w, /assets/images/grok/horizon-nuit-1920.webp 1920w" sizes="100vw" alt="" width="1440" height="810" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <span class="appel-soleil" data-effet="coucher" aria-hidden="true"></span>
+  <div class="conteneur appel-contenu">
+    <h2 class="titre" data-anime="lignes">Une question avant de réserver ?</h2>
+    <p class="appel-texte" data-anime>Carole répond entre deux séances, par téléphone ou par SMS.</p>
+    <p class="actions" data-anime>
+      <a href="/contact#formulaire" class="bouton" data-libelle="Contact" data-survol="magnetique">Écrire à Carole</a>
+      <a class="bouton bouton--clair" href="tel:+33607759323">Appeler 06 07 75 93 23</a>
+    </p>
+    <p class="appel-infos" data-anime><span>10 avenue Louis Breguet, 78140 Vélizy-Villacoublay</span><span data-statut-jour data-h="{&quot;fuseau&quot;:&quot;Europe/Paris&quot;,&quot;seuil_ferme_bientot&quot;:30,&quot;regle_feries&quot;:&quot;ferme&quot;,&quot;feries&quot;:[],&quot;adresses&quot;:[{&quot;id&quot;:&quot;cabinet&quot;,&quot;nom&quot;:&quot;Le cabinet de Vélizy&quot;,&quot;adresse&quot;:&quot;10 avenue Louis Breguet, 78140 Vélizy-Villacoublay&quot;,&quot;telephone&quot;:&quot;06 07 75 93 23&quot;,&quot;semaine&quot;:{&quot;lundi&quot;:[],&quot;mardi&quot;:[&quot;14:30-18:00&quot;],&quot;mercredi&quot;:[&quot;14:30-19:00&quot;],&quot;jeudi&quot;:[&quot;10:30-19:30&quot;],&quot;vendredi&quot;:[&quot;10:30-19:30&quot;],&quot;samedi&quot;:[&quot;14:30-17:00&quot;],&quot;dimanche&quot;:[]},&quot;exceptions&quot;:[]}]}"></span></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-logo"><img src="/assets/images/logo-embleme-clair.png" alt="" width="46" height="40"><span>Cap <b>ZEN</b>ergie</span></p>
+      <p>Réflexologue corporelle et énergéticienne</p>
+      <p class="pied-sante">La réflexologie et les soins énergétiques ne remplacent pas un traitement ni un diagnostic médical.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Le cabinet</p>
+      <p>10 avenue Louis Breguet, 78140 Vélizy-Villacoublay<br><a href="tel:+33607759323">06 07 75 93 23</a><br><span class="email" aria-label="E-mail">contact@capzenergie.fr</span></p>
+      <p class="pied-titre">Horaires</p>
+      <p>Mar. 14 h 30 – 18 h · Mer. 14 h 30 – 19 h<br>Jeu. et ven. 10 h 30 – 19 h 30 · Sam. 14 h 30 – 17 h</p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/carole" data-libelle="Carole">Carole</a></li><li><a href="/seances-et-tarifs" data-libelle="Séances et tarifs" aria-current="page">Séances et tarifs</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Carole</p>
+      <ul><li><a href="https://www.facebook.com/capzenergie/" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li><li><a href="https://www.instagram.com/carole_reflex_energie/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li><li><a href="https://www.linkedin.com/in/carole-pluche-reflex-capzenergie" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li></ul>
+      <p class="pied-titre"><a href="#haut" data-sans-transition>Retour en haut ↑</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Praticienne agréée FFMBE · Réflexologue adhérente au SPR · Membre de l&#39;APS Vélizy</p>
+    <p>TVA non applicable, article 293 B du CGI · SIREN 839 422 193</p>
+    <p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p>
+    <p>Maquette de démonstration : les formulaires, la réservation et la carte cadeau sont simulés.</p>
+    <p>© Cap ZENergie, Carole Pluche</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33607759323">Appeler</a>
+  <a class="bouton" href="/seances-et-tarifs#rendez-vous" data-libelle="Séances et tarifs">Rendez-vous</a>
+</div>
+</body>
+</html>

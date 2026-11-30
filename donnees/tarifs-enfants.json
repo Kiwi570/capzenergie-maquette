@@ -1,0 +1,24 @@
+[
+ {
+  "id": "bebe",
+  "nom": "Bébé et enfant jusqu'à 5 ans",
+  "duree": "30 min",
+  "prix": "40",
+  "formule": "enfant-5"
+ },
+ {
+  "id": "enfant",
+  "nom": "Enfant de 6 à 10 ans",
+  "duree": "45 min",
+  "prix": "55",
+  "formule": "enfant-10"
+ },
+ {
+  "id": "ado",
+  "nom": "Adolescent dès 11 ans",
+  "duree": "1 h 15",
+  "prix": null,
+  "formule": "suivi",
+  "note": "Tarif de la séance adulte"
+ }
+]

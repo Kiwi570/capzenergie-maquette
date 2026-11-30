@@ -1,0 +1,18 @@
+{
+ "id": "20261130-141301-rapide-cible-partiel",
+ "date": "2026-11-30T14:21:33.675Z",
+ "niveau": "rapide",
+ "pages": "/,/accompagnements,/entreprises,/carole,/seances-et-tarifs,/contact,/404",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "parcours",
+  "mouvement"
+ ],
+ "version": "1",
+ "echecs": 4,
+ "aRegarder": 25,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

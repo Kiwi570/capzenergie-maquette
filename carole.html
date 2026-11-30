@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Carole Pluche · Réflexologue et énergéticienne</title>
+<meta name="description" content="De l&#39;aéronautique à la réflexologie : le parcours, les formations, les techniques et les engagements de Carole Pluche.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://capzenergie-maquette.vercel.app/carole">
+<style>:root{--fond:#EEF2F2;--texte:#14243A;--voile-fond:#14243A;--ouverture-fond:#14243A;--menu-fond:#EEF2F2}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#EEF2F2">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cap ZENergie">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Carole Pluche · Réflexologue et énergéticienne">
+<meta property="og:description" content="De l&#39;aéronautique à la réflexologie : le parcours, les formations, les techniques et les engagements de Carole Pluche.">
+<meta property="og:url" content="https://capzenergie-maquette.vercel.app/carole">
+<meta property="og:image" content="https://capzenergie-maquette.vercel.app/assets/partage/carole-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portrait de Carole Pluche face à la mer">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><span class="voile-soleil"></span><span data-voile-libelle>Carole</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <p class="ouverture-nom">Cap <b>ZEN</b>ergie</p>
+  <div class="ouverture-scene">
+    <svg class="ouverture-horizon" viewBox="0 0 1200 200" preserveAspectRatio="none"><path d="M0 100 H1200" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+    <span class="ouverture-soleil" data-ouverture-objet></span>
+  </div>
+  <p class="ouverture-ligne">Réflexologie · Soins énergétiques</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Cap ZENergie, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-embleme.png" alt="" width="46" height="40"><span class="entete-nom"><span>Cap <b>ZEN</b>ergie</span><small>Carole Pluche · Réflexologue</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/carole" data-libelle="Carole" aria-current="page">Carole</a></li><li><a href="/seances-et-tarifs" data-libelle="Séances et tarifs">Séances et tarifs</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/seances-et-tarifs#rendez-vous" data-libelle="Séances et tarifs"><span class="masque-court">Prendre rendez-vous</span><span class="seul-court">Rendez-vous</span></a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/accompagnements" class="menu-lien" data-libelle="Accompagnements">Accompagnements</a></li><li style="--i:2"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:3"><a href="/carole" class="menu-lien" data-libelle="Carole" aria-current="page">Carole</a></li><li style="--i:4"><a href="/seances-et-tarifs" class="menu-lien" data-libelle="Séances et tarifs">Séances et tarifs</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33607759323">Appeler 06 07 75 93 23</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-portrait" id="debut">
+  <div class="conteneur ouv-portrait-grille">
+    <figure class="media ouv-portrait-media" data-iris-centre data-effet="portrait" style="--cadrage:50% 30%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/carole-portrait-mobile-640.webp 640w, /assets/images/carole-portrait-mobile-1080.webp 1080w" sizes="(max-width: 760px) 60vw, 38vw">
+    <img src="/assets/images/carole-portrait-1200.webp" srcset="/assets/images/carole-portrait-480.webp 480w, /assets/images/carole-portrait-720.webp 720w, /assets/images/carole-portrait-960.webp 960w, /assets/images/carole-portrait-1200.webp 1200w" sizes="(max-width: 760px) 60vw, 38vw" alt="Carole Pluche, souriante, assise face à la mer au coucher du soleil" width="1200" height="1500" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+    <div class="ouv-portrait-texte">
+      <p class="surtitre ouv-apparait">Qui suis-je ?</p>
+      <h1 class="ouv-titre ouv-titre--nom"><span class="ligne-masque"><span class="ouv-ligne">Carole</span></span><span class="ligne-masque"><span class="ouv-ligne"><em>Pluche</em></span></span></h1>
+      <p class="ouv-role ouv-apparait">Réflexologue corporelle et énergéticienne</p>
+      <p class="ouv-intro ouv-apparait masque-ecran-bas">Une formation scientifique, plus de vingt ans dans l&#39;aéronautique, plus de dix ans de yoga, puis un nouveau cap : accompagner les autres vers plus de sérénité.</p>
+      <p class="actions ouv-apparait"><a href="/seances-et-tarifs#rendez-vous" class="bouton" data-libelle="Séances et tarifs" data-action-principale>Prendre rendez-vous</a></p>
+      <p class="ouv-info ouv-apparait" data-info-cle><strong>Praticienne agréée FFMBE · adhérente au SPR</strong></p>
+    </div>
+  </div>
+</section>
+<section class="citation bande bande--nuit" id="citation">
+  <blockquote class="conteneur citation-bloc" data-effet="citation">
+    <p class="citation-texte" data-citation>« Un voyage de mille lieues commence toujours par un premier pas. »</p>
+    <footer data-anime>Lao Tseu</footer>
+  </blockquote>
+</section>
+<section class="parcours conteneur" id="parcours">
+  <div class="parcours-visuel">
+    <figure class="media parcours-media hublot-forme" data-grok data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/hublot-960.webp" srcset="/assets/images/grok/hublot-480.webp 480w, /assets/images/grok/hublot-720.webp 720w, /assets/images/grok/hublot-960.webp 960w" sizes="(max-width: 760px) 80vw, 34vw" alt="Vue par un hublot d&#39;avion sur une mer de nuages au lever du soleil" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+  <div class="parcours-texte">
+    <div class="section-tete"><h2 class="titre " data-anime="lignes">Le parcours</h2></div>
+    <div class="frise">
+      <svg class="frise-trait" viewBox="0 0 20 600" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M10 0 V600" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+      <ol class="frise-liste" data-anime="cascade">
+        <li><span class="frise-annee">Avant</span><h3>Une formation scientifique</h3><p>Puis plus de vingt ans dans l&#39;aéronautique.</p></li><li><span class="frise-annee">2009</span><h3>Une maladie auto-immune</h3><p>Le point de départ vers les approches complémentaires de santé, qui l&#39;intéressaient depuis l&#39;adolescence.</p></li><li><span class="frise-annee">2016</span><h3>Les premières formations</h3><p>Anatomie et physiologie, massage assis Amma, aromathérapie, puis réflexologies et énergétique.</p></li><li><span class="frise-annee">2018</span><h3>Cap ZENergie</h3><p>Carole donne un nom à son activité, pour les enfants, les adultes, les sportifs et les entreprises.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+<section class="carole-techniques bande bande--ciel" id="techniques">
+  <div class="conteneur">
+    <div class="section-tete"><h2 class="titre " data-anime="lignes">Les techniques</h2><p data-anime>Réflexologie plantaire, crânienne, faciale, auriculaire, abdominale et dorsale, combinées à des soins énergétiques.</p></div>
+    <div class="techniques-grille" data-anime="cascade">
+      <article class="technique technique--clair">
+        <figure class="media technique-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/reflexologie-pied-960.webp" srcset="/assets/images/reflexologie-pied-480.webp 480w, /assets/images/reflexologie-pied-720.webp 720w, /assets/images/reflexologie-pied-960.webp 960w" sizes="(max-width: 760px) 90vw, 30vw" alt="Réflexologie plantaire : pression du pouce sous la voûte d&#39;un pied" width="960" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Réflexologie corporelle</h3><p>Plantaire, crânienne, auriculaire, abdominale, dorsale : stimuler les zones réflexes pour détendre et rééquilibrer.</p>
+      </article><article class="technique technique--clair">
+        <figure class="media technique-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/energetique-960.webp" srcset="/assets/images/grok/energetique-480.webp 480w, /assets/images/grok/energetique-720.webp 720w, /assets/images/grok/energetique-960.webp 960w" sizes="(max-width: 760px) 90vw, 30vw" alt="Table de soin couverte de lin blanc dans la lumière du matin" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <h3>Soins énergétiques</h3><p>Libérer les tensions physiques et émotionnelles, les blocages profonds, avec l&#39;énergétique chinoise et ses cinq éléments.</p>
+      </article><article class="technique technique--clair">
+        <figure class="media technique-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/reflexes-960.webp" srcset="/assets/images/grok/reflexes-480.webp 480w, /assets/images/grok/reflexes-720.webp 720w, /assets/images/grok/reflexes-960.webp 960w" sizes="(max-width: 760px) 90vw, 30vw" alt="Tapis de sol, planche d&#39;équilibre et balles souples dans une pièce claire" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <h3>Réflexes archaïques</h3><p>Des mouvements simples, présentés pour les troubles de l&#39;apprentissage et la concentration, à tout âge.</p>
+      </article><article class="technique technique--clair">
+        <figure class="media technique-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/respiration-960.webp" srcset="/assets/images/grok/respiration-480.webp 480w, /assets/images/grok/respiration-720.webp 720w, /assets/images/grok/respiration-960.webp 960w" sizes="(max-width: 760px) 90vw, 30vw" alt="Une personne de dos face à une fenêtre ouverte sur la campagne au matin" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <h3>Cohérence cardiaque</h3><p>Des exercices respiratoires à apprendre en séance, puis à refaire chez soi, quelques minutes par jour.</p>
+      </article><article class="technique technique--clair">
+        <figure class="media technique-media" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/massage-dos-mobile-640.webp 640w, /assets/images/massage-dos-mobile-1080.webp 1080w" sizes="(max-width: 760px) 90vw, 30vw">
+    <img src="/assets/images/massage-dos-1440.webp" srcset="/assets/images/massage-dos-640.webp 640w, /assets/images/massage-dos-960.webp 960w, /assets/images/massage-dos-1440.webp 1440w" sizes="(max-width: 760px) 90vw, 30vw" alt="Massage du dos d&#39;un homme allongé sur une table" width="1440" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Massages</h3><p>Drainant lymphatique, massage chinois Chong Mai, massage assis Amma sur chaise ergonomique.</p>
+      </article>
+      <article class="technique technique--texte">
+        <h3>Énergétique chinoise</h3><p>Analyse des déséquilibres selon les cinq éléments : digitopuncture, acupression, massage énergétique Chong Mai, massage abdominal Chi Nei Tsang.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<div class="valeurs" data-fx="mots-geants" aria-hidden="true" data-ruban data-visuel>
+  <p data-fx-rangee>Empathie · Écoute · Bienveillance · Sur-mesure · Efficacité · Empathie · Écoute · Bienveillance · Sur-mesure · Efficacité · </p>
+  <p data-fx-rangee data-sens="-1">Bienveillance · Sur-mesure · Efficacité · Empathie · Écoute · Bienveillance · Sur-mesure · Efficacité · Empathie · Écoute · </p>
+</div>
+<section class="formations conteneur" id="formations">
+  <div class="formations-grille">
+    <div>
+      <div class="section-tete"><h2 class="titre " data-anime="lignes">Formée depuis 2016</h2></div>
+      <ul class="pastilles pastilles--grandes"><li>Anatomie et physiologie</li><li>Massage assis Amma</li><li>Aromathérapie pratique</li><li>Maître Praticien en Réflexologies</li><li>Maître Praticien en Énergétique</li><li>Intervenant Professionnel en Cohérence cardiaque</li><li>Praticien 1 en Hypnose</li><li>Magnétisme et soins énergétiques</li></ul>
+      <h3 class="mini-titre">Ce qui guide chaque séance</h3>
+      <p class="valeurs-liste">Empathie, Écoute, Bienveillance, Sur-mesure, Efficacité.</p>
+    </div>
+    <div class="engagements">
+      <h3 class="mini-titre">Engagements</h3>
+      <p>Les échanges pendant les séances sont strictement confidentiels. Carole exerce selon un code de déontologie, avec ces adhésions :</p>
+      <ul class="engagements-liste">
+        <li><img src="/assets/images/logo-ffmbe-240.webp" alt="" width="240" height="63" loading="lazy"><span>Praticienne agréée par la Fédération Française de Massages Bien-être</span></li>
+        <li><img src="/assets/images/logo-spr-240.webp" alt="" width="240" height="67" loading="lazy"><span>Réflexologue adhérente au Syndicat Professionnel des Réflexologues</span></li>
+        <li><img src="/assets/images/logo-aps-240.webp" alt="" width="240" height="38" loading="lazy"><span>Membre de l&#39;Association des Professionnels de Santé de Vélizy-Villacoublay</span></li>
+      </ul>
+      <figure class="media engagements-media" data-fx="zoom" style="--cadrage:72% 50%">
+  <picture>
+    <img src="/assets/images/salon-960.webp" srcset="/assets/images/salon-640.webp 640w, /assets/images/salon-960.webp 960w" sizes="(max-width: 760px) 100vw, 36vw" alt="Le stand Cap ZENergie au salon du bien-être de Jouy-en-Josas" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="appel bande bande--nuit" id="fin">
+  <figure class="media appel-fond" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/horizon-nuit-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/horizon-nuit-1440.webp" srcset="/assets/images/grok/horizon-nuit-960.webp 960w, /assets/images/grok/horizon-nuit-1440.webp 1440w, /assets/images/grok/horizon-nuit-1920.webp 1920w" sizes="100vw" alt="" width="1440" height="810" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <span class="appel-soleil" data-effet="coucher" aria-hidden="true"></span>
+  <div class="conteneur appel-contenu">
+    <h2 class="titre" data-anime="lignes">Faire connaissance</h2>
+    <p class="appel-texte" data-anime>La première séance commence par un échange : vos attentes, vos questions, votre rythme.</p>
+    <p class="actions" data-anime>
+      <a href="/seances-et-tarifs#rendez-vous" class="bouton" data-libelle="Séances et tarifs" data-survol="magnetique">Prendre rendez-vous</a>
+      <a class="bouton bouton--clair" href="tel:+33607759323">Appeler 06 07 75 93 23</a>
+    </p>
+    <p class="appel-infos" data-anime><span>10 avenue Louis Breguet, 78140 Vélizy-Villacoublay</span><span data-statut-jour data-h="{&quot;fuseau&quot;:&quot;Europe/Paris&quot;,&quot;seuil_ferme_bientot&quot;:30,&quot;regle_feries&quot;:&quot;ferme&quot;,&quot;feries&quot;:[],&quot;adresses&quot;:[{&quot;id&quot;:&quot;cabinet&quot;,&quot;nom&quot;:&quot;Le cabinet de Vélizy&quot;,&quot;adresse&quot;:&quot;10 avenue Louis Breguet, 78140 Vélizy-Villacoublay&quot;,&quot;telephone&quot;:&quot;06 07 75 93 23&quot;,&quot;semaine&quot;:{&quot;lundi&quot;:[],&quot;mardi&quot;:[&quot;14:30-18:00&quot;],&quot;mercredi&quot;:[&quot;14:30-19:00&quot;],&quot;jeudi&quot;:[&quot;10:30-19:30&quot;],&quot;vendredi&quot;:[&quot;10:30-19:30&quot;],&quot;samedi&quot;:[&quot;14:30-17:00&quot;],&quot;dimanche&quot;:[]},&quot;exceptions&quot;:[]}]}"></span></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-logo"><img src="/assets/images/logo-embleme-clair.png" alt="" width="46" height="40"><span>Cap <b>ZEN</b>ergie</span></p>
+      <p>Réflexologue corporelle et énergéticienne</p>
+      <p class="pied-sante">La réflexologie et les soins énergétiques ne remplacent pas un traitement ni un diagnostic médical.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Le cabinet</p>
+      <p>10 avenue Louis Breguet, 78140 Vélizy-Villacoublay<br><a href="tel:+33607759323">06 07 75 93 23</a><br><span class="email" aria-label="E-mail">contact@capzenergie.fr</span></p>
+      <p class="pied-titre">Horaires</p>
+      <p>Mar. 14 h 30 – 18 h · Mer. 14 h 30 – 19 h<br>Jeu. et ven. 10 h 30 – 19 h 30 · Sam. 14 h 30 – 17 h</p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/carole" data-libelle="Carole" aria-current="page">Carole</a></li><li><a href="/seances-et-tarifs" data-libelle="Séances et tarifs">Séances et tarifs</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Carole</p>
+      <ul><li><a href="https://www.facebook.com/capzenergie/" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li><li><a href="https://www.instagram.com/carole_reflex_energie/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li><li><a href="https://www.linkedin.com/in/carole-pluche-reflex-capzenergie" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li></ul>
+      <p class="pied-titre"><a href="#haut" data-sans-transition>Retour en haut ↑</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Praticienne agréée FFMBE · Réflexologue adhérente au SPR · Membre de l&#39;APS Vélizy</p>
+    <p>TVA non applicable, article 293 B du CGI · SIREN 839 422 193</p>
+    <p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p>
+    <p>Maquette de démonstration : les formulaires, la réservation et la carte cadeau sont simulés.</p>
+    <p>© Cap ZENergie, Carole Pluche</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33607759323">Appeler</a>
+  <a class="bouton" href="/seances-et-tarifs#rendez-vous" data-libelle="Séances et tarifs">Rendez-vous</a>
+</div>
+</body>
+</html>

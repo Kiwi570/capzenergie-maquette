@@ -1,0 +1,450 @@
+[
+ {
+  "source": "recu/logo-transparent.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Cap ZENergie, Carole Pluche"
+ },
+ {
+  "source": "recu/carole-pluche-reflexologue-corporelle-25.jpg",
+  "nom": "carole-seance",
+  "role": "portrait",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "mobile": "4:5",
+  "beaute": 4,
+  "page": "accueil",
+  "alt": "Carole Pluche pendant une séance, les mains posées sur le dos d'une personne allongée"
+ },
+ {
+  "source": "recu/clients-disent-2.jpg",
+  "nom": "carole-portrait",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   720,
+   960,
+   1200
+  ],
+  "mobile": "4:5",
+  "beaute": 4,
+  "page": "carole",
+  "alt": "Carole Pluche, souriante, assise face à la mer au coucher du soleil"
+ },
+ {
+  "source": "recu/carole-pluche-reflexologue-corporelle-33.png",
+  "nom": "massage-dos",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   960,
+   1440
+  ],
+  "mobile": "4:5",
+  "beaute": 4,
+  "alt": "Massage du dos d'un homme allongé sur une table, mains à plat sur les omoplates"
+ },
+ {
+  "source": "recu/carole-pluche-reflexologue-corporelle-32.jpg",
+  "nom": "reflexologie-pied",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   720,
+   960
+  ],
+  "beaute": 4,
+  "alt": "Réflexologie plantaire : pression du pouce sous la voûte d'un pied"
+ },
+ {
+  "source": "recu/carole-pluche-reflexologue-corporelle-31.jpg",
+  "nom": "sportif-jambe",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960,
+   1440
+  ],
+  "mobile": "4:5",
+  "beaute": 4,
+  "alt": "Carole Pluche masse le mollet d'un sportif lors d'une course"
+ },
+ {
+  "source": "recu/carole-pluche-reflexologue-corporelle-28.jpg",
+  "nom": "sportif-plein-air",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960,
+   1440
+  ],
+  "beaute": 3,
+  "alt": "Séance en plein air sous une tente, pendant une randonnée VTT"
+ },
+ {
+  "source": "recu/carole-pluche-reflexologue-corporelle-26.jpg",
+  "nom": "mains-dos",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   800
+  ],
+  "beaute": 3,
+  "alt": "Mains qui glissent le long du dos, en gros plan"
+ },
+ {
+  "source": "recu/carole-pluche-reflexologue-corporelle-35.jpg",
+  "nom": "carole-cabinet",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   800
+  ],
+  "beaute": 3,
+  "alt": "Carole Pluche en séance, la personne allongée sous une couverture"
+ },
+ {
+  "source": "recu/information-reservation.jpg",
+  "nom": "cabinet",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960,
+   1440
+  ],
+  "mobile": "4:5",
+  "beaute": 3,
+  "cadrage": [
+   55,
+   55
+  ],
+  "alt": "Le cabinet de Vélizy : table de soin, grande fenêtre, bibliothèque et lampe de sel"
+ },
+ {
+  "source": "recu/information-reservation-2.jpg",
+  "nom": "cabinet-table",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   720,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Table de soin du cabinet, serviettes pliées, mur prune et galets au mur"
+ },
+ {
+  "source": "recu/salle-attente.png",
+  "nom": "salle-attente",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Salle d'attente du cabinet, trois chaises bleues et une lampe allumée"
+ },
+ {
+  "source": "recu/massage-assis-amma.jpg",
+  "nom": "amma",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Massage assis Amma sur chaise ergonomique, lors d'un événement"
+ },
+ {
+  "source": "recu/salon-bien-etre-jouy.jpg",
+  "nom": "salon",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960
+  ],
+  "beaute": 3,
+  "cadrage": [
+   70,
+   50
+  ],
+  "alt": "Le stand Cap ZENergie au salon du bien-être de Jouy-en-Josas"
+ },
+ {
+  "source": "recu/grok/g-horizon-aube.jpg",
+  "nom": "grok/horizon-aube",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "largeurs": [
+   960,
+   1440,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "haut",
+  "page": "Accueil",
+  "emplacement": "fond de « Une minute pour respirer »",
+  "priorite": "Indispensable",
+  "gabarit": "section-fond",
+  "beaute": 4,
+  "alt": "Ciel pâle de l'aube au-dessus d'un horizon de collines dans la brume",
+  "consigne_scene": "Vast pale dawn sky above a very low horizon of misty fields and soft wooded hills in the lowest fifth of the image, a small warm coral sun just touching the horizon line, very soft gradient from pale blue-grey at the top to warm apricot near the horizon, almost empty, large calm empty area in the upper two thirds"
+ },
+ {
+  "source": "recu/grok/g-horizon-nuit.jpg",
+  "nom": "grok/horizon-nuit",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "largeurs": [
+   960,
+   1440,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "haut",
+  "page": "Accueil",
+  "emplacement": "fond de l'appel final",
+  "priorite": "Indispensable",
+  "gabarit": "section-fond",
+  "beaute": 4,
+  "alt": "Heure bleue sur un horizon de champs, dernière lueur corail",
+  "consigne_scene": "Deep blue hour sky just after sunset above a very low dark horizon of fields and gentle hills in the lowest fifth of the image, a thin band of fading coral and apricot glow along the horizon, one or two early stars high in the sky, smooth night blue gradient, almost empty, large calm dark area in the upper two thirds for light text"
+ },
+ {
+  "source": "recu/grok/g-respiration.jpg",
+  "nom": "grok/respiration",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   720,
+   960
+  ],
+  "page": "Accueil",
+  "emplacement": "carte « Respiration et cohérence cardiaque »",
+  "priorite": "Conseillée",
+  "gabarit": "portrait-generique",
+  "beaute": 4,
+  "alt": "Une personne de dos, enveloppée d'une couverture, face à une fenêtre ouverte sur la campagne au matin",
+  "consigne_scene": "Seen strictly from behind, a person sitting calmly on a low cushion in front of a large open window, shoulders relaxed, wrapped in a soft pale linen blanket, softly blurred hair, looking out at misty fields and a low warm sun on the horizon, face never visible"
+ },
+ {
+  "source": "recu/grok/g-energetique.jpg",
+  "nom": "grok/energetique",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   720,
+   960
+  ],
+  "page": "Accueil",
+  "emplacement": "carte « Soins énergétiques »",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "beaute": 4,
+  "alt": "Table de soin couverte de lin blanc, couverture pliée et bol en céramique dans la lumière du matin",
+  "consigne_scene": "A quiet treatment room seen from a low angle: a padded table covered with white linen, a folded pale blue wool blanket at its end, a small ceramic bowl on a wooden stool, soft morning light through a sheer curtain drawing long soft shadows, peaceful and empty"
+ },
+ {
+  "source": "recu/grok/g-reflexes.jpg",
+  "nom": "grok/reflexes",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   720,
+   960
+  ],
+  "page": "Accueil",
+  "emplacement": "carte « Réflexes archaïques »",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "beaute": 4,
+  "alt": "Tapis de sol, planche d'équilibre en bois et balles souples dans une pièce claire",
+  "consigne_scene": "A bright calm room with a soft pale grey floor mat, a curved wooden balance board, three soft felt balls in coral, sky blue and sand colours and a folded blanket, gentle morning light from a window, peaceful and empty, playful but quiet"
+ },
+ {
+  "source": "recu/grok/g-atelier.jpg",
+  "nom": "grok/atelier",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   960,
+   1440
+  ],
+  "mobile": "4:5",
+  "page": "Accueil et Séances et tarifs",
+  "emplacement": "atelier collectif",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "beaute": 4,
+  "alt": "Tapis de yoga disposés en cercle avec coussins et couvertures, lumière douce du soir",
+  "consigne_scene": "A small calm room prepared for a group relaxation session, eight pale yoga mats arranged in a circle on a light wooden floor, a round cushion and a folded wool blanket on each mat, warm soft evening lamp light, a large dark window showing deep blue dusk, peaceful and empty"
+ },
+ {
+  "source": "recu/grok/g-stress.jpg",
+  "nom": "grok/stress",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   720,
+   960
+  ],
+  "mobile": "4:5",
+  "page": "Accompagnements",
+  "emplacement": "carte et volet « Stress et émotions »",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "beaute": 4,
+  "alt": "Fenêtre ouverte, voilage de lin soulevé par la brise, tasse de thé sur le rebord",
+  "consigne_scene": "A tall open window with a sheer white linen curtain gently lifted by the breeze, a simple ceramic cup of tea steaming on the wide windowsill, soft morning light, beyond the window a blurred view of misty fields under a pale sky, calm and airy"
+ },
+ {
+  "source": "recu/grok/g-enfants.jpg",
+  "nom": "grok/enfants",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   720,
+   960
+  ],
+  "mobile": "4:5",
+  "page": "Accompagnements",
+  "emplacement": "carte « Enfants »",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "beaute": 4,
+  "alt": "Un nid douillet de couvertures et de coussins avec un petit lapin en tricot",
+  "consigne_scene": "A soft cozy nest made of pale blue and cream knitted blankets and round cushions on a low bed, a small knitted rabbit toy resting in the middle, warm gentle afternoon light from a window, tender and reassuring, peaceful and empty"
+ },
+ {
+  "source": "recu/grok/g-enfants-2.jpg",
+  "nom": "grok/enfants-2",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   960,
+   1440
+  ],
+  "page": "Accompagnements",
+  "emplacement": "volet « Enfants »",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "beaute": 4,
+  "alt": "Petites chaussettes tricotées, hochet en bois et couverture de laine sur un drap blanc",
+  "consigne_scene": "Flat lay seen from above on a white cotton sheet: a small folded wool blanket in pale sky blue, a pair of tiny knitted baby socks, a round wooden rattle and a soft cotton muslin cloth, soft morning light, tender and minimal"
+ },
+ {
+  "source": "recu/grok/g-entreprise.jpg",
+  "nom": "grok/entreprise",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "largeurs": [
+   960,
+   1440,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "Entreprises",
+  "emplacement": "ouverture plein cadre",
+  "priorite": "Indispensable",
+  "gabarit": "scene-metier",
+  "beaute": 4,
+  "alt": "Coin calme d'un bureau moderne avec une chaise de massage ergonomique et des plantes",
+  "consigne_scene": "A bright calm corner of a modern open office prepared for a short wellbeing break: an empty black ergonomic massage chair with a face cushion in the right half of the image, a tall green plant, a folded white towel on a stool, large windows with soft daylight and a pale sky, light oak floor, the left half of the image calm and uncluttered, peaceful and empty"
+ },
+ {
+  "source": "recu/grok/g-entreprise-atelier.jpg",
+  "nom": "grok/entreprise-atelier",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   960,
+   1440
+  ],
+  "page": "Entreprises",
+  "emplacement": "ateliers collectifs",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "beaute": 4,
+  "alt": "Salle de réunion préparée pour un atelier : chaises en cercle, tapis et coussins",
+  "consigne_scene": "A modern meeting room transformed for a relaxation workshop: the long table pushed against the wall, six chairs arranged in a circle, a pale yoga mat and a round cushion in front of each chair, soft daylight from large windows, calm and empty"
+ },
+ {
+  "source": "recu/grok/g-hublot.jpg",
+  "nom": "grok/hublot",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   720,
+   960
+  ],
+  "page": "Carole",
+  "emplacement": "parcours « vingt ans dans l'aéronautique »",
+  "priorite": "Conseillée",
+  "gabarit": "scene-metier",
+  "beaute": 4,
+  "alt": "Vue par un hublot d'avion sur une mer de nuages au lever du soleil",
+  "consigne_scene": "View through a rounded aircraft cabin window from inside, the oval window frame softly blurred in the foreground, beyond it a calm sea of clouds lit by a low warm coral sunrise and a pale blue sky, serene and luminous"
+ },
+ {
+  "source": "recu/grok/g-apres-seance.jpg",
+  "nom": "grok/apres-seance",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   960
+  ],
+  "page": "Séances et tarifs",
+  "emplacement": "après la séance",
+  "priorite": "Facultative",
+  "gabarit": "texture",
+  "beaute": 4,
+  "alt": "Un verre d'eau et une serviette pliée sur une table en bois près d'une fenêtre",
+  "consigne_scene": "A simple clear glass of water and a neatly folded white cotton towel on a pale oak side table near a window, morning sunlight passing through the glass and casting bright reflections on the wood, a small sprig of green leaves beside it, minimal and fresh"
+ },
+ {
+  "source": "recu/grok/g-404.jpg",
+  "nom": "grok/page-404",
+  "role": "404",
+  "ratio": "16:9",
+  "largeurs": [
+   960,
+   1440,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "haut",
+  "page": "404",
+  "emplacement": "ouverture",
+  "priorite": "Conseillée",
+  "gabarit": "404",
+  "beaute": 4,
+  "alt": "Une vieille barrière de bois grande ouverte sur un chemin d'herbe dans la lumière du matin"
+ }
+]

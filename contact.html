@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact et accès · Cap ZENergie, Vélizy</title>
+<meta name="description" content="Le cabinet au 10 avenue Louis Breguet à Vélizy-Villacoublay : horaires, accès en tram T6, parking gratuit et formulaire de contact.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://capzenergie-maquette.vercel.app/contact">
+<style>:root{--fond:#EEF2F2;--texte:#14243A;--voile-fond:#14243A;--ouverture-fond:#14243A;--menu-fond:#EEF2F2}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/js/modules/horaires-ouvert-maintenant/module.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#EEF2F2">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cap ZENergie">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact et accès · Cap ZENergie, Vélizy">
+<meta property="og:description" content="Le cabinet au 10 avenue Louis Breguet à Vélizy-Villacoublay : horaires, accès en tram T6, parking gratuit et formulaire de contact.">
+<meta property="og:url" content="https://capzenergie-maquette.vercel.app/contact">
+<meta property="og:image" content="https://capzenergie-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La salle d&#39;attente du cabinet Cap ZENergie">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><span class="voile-soleil"></span><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <p class="ouverture-nom">Cap <b>ZEN</b>ergie</p>
+  <div class="ouverture-scene">
+    <svg class="ouverture-horizon" viewBox="0 0 1200 200" preserveAspectRatio="none"><path d="M0 100 H1200" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+    <span class="ouverture-soleil" data-ouverture-objet></span>
+  </div>
+  <p class="ouverture-ligne">Réflexologie · Soins énergétiques</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Cap ZENergie, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-embleme.png" alt="" width="46" height="40"><span class="entete-nom"><span>Cap <b>ZEN</b>ergie</span><small>Carole Pluche · Réflexologue</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/carole" data-libelle="Carole">Carole</a></li><li><a href="/seances-et-tarifs" data-libelle="Séances et tarifs">Séances et tarifs</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/seances-et-tarifs#rendez-vous" data-libelle="Séances et tarifs"><span class="masque-court">Prendre rendez-vous</span><span class="seul-court">Rendez-vous</span></a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/accompagnements" class="menu-lien" data-libelle="Accompagnements">Accompagnements</a></li><li style="--i:2"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:3"><a href="/carole" class="menu-lien" data-libelle="Carole">Carole</a></li><li style="--i:4"><a href="/seances-et-tarifs" class="menu-lien" data-libelle="Séances et tarifs">Séances et tarifs</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33607759323">Appeler 06 07 75 93 23</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-contact" id="debut">
+  <div class="conteneur ouv-contact-grille">
+    <div class="ouv-contact-texte">
+      <p class="surtitre ouv-apparait">Contact et accès</p>
+      <h1 class="ouv-titre ouv-titre--moyen"><span class="ligne-masque"><span class="ouv-ligne">Venir au cabinet</span></span></h1>
+      <p class="ouv-intro ouv-apparait">10 avenue Louis Breguet, à Vélizy-Villacoublay, entre le théâtre L&#39;Onde et la piscine municipale. Entrée côté cour, 1er étage avec ascenseur.</p>
+      <p class="actions ouv-apparait"><a class="bouton" href="tel:+33607759323" data-action-principale>Appeler Carole · 06 07 75 93 23</a></p>
+      <p class="ouv-info ouv-apparait" data-info-cle><strong>Messagerie pendant les séances : laissez un message ou un SMS.</strong></p>
+      <p class="ouv-apparait contact-email"><span class="mini-titre">E-mail</span> <span class="email">contact@capzenergie.fr</span></p>
+    </div>
+    <div class="horaires ouv-contact-horaires ouv-apparait" data-module="horaires-ouvert-maintenant">
+  <div class="horaires__grille">
+    <div class="horaires__cadran" aria-hidden="true" data-effet="cadran" data-iris-centre="disque"></div>
+    <div class="horaires__texte">
+      <h2 class="horaires__titre">Le cabinet reçoit</h2>
+      <p class="horaires__statut" data-horaires-statut><span class="horaires__pastille" aria-hidden="true"></span><span>Horaires</span></p>
+      <noscript><style>.horaires__cadran{display:none!important}.horaires__grille{grid-template-columns:minmax(0,1fr)!important}</style></noscript>
+      <script type="application/json" data-horaires>{"fuseau":"Europe/Paris","seuil_ferme_bientot":30,"regle_feries":"ferme","feries":[],"adresses":[{"id":"cabinet","nom":"Le cabinet de Vélizy","adresse":"10 avenue Louis Breguet, 78140 Vélizy-Villacoublay","telephone":"06 07 75 93 23","semaine":{"lundi":[],"mardi":["14:30-18:00"],"mercredi":["14:30-19:00"],"jeudi":["10:30-19:30"],"vendredi":["10:30-19:30"],"samedi":["14:30-17:00"],"dimanche":[]},"exceptions":[]}]}</script>
+      <div class="horaires__texte-adresse" data-horaires-texte><div class="horaires__bloc" id="horaires-cabinet"><dl class="horaires__semaine" aria-label="Horaires de la semaine : Le cabinet de Vélizy"><div class="horaires__jour"><dt>Lundi</dt><dd><span class="horaires__ferme">Fermé</span></dd></div><div class="horaires__jour"><dt>Mardi</dt><dd>14 h 30 – 18 h</dd></div><div class="horaires__jour"><dt>Mercredi</dt><dd>14 h 30 – 19 h</dd></div><div class="horaires__jour"><dt>Jeudi</dt><dd>10 h 30 – 19 h 30</dd></div><div class="horaires__jour"><dt>Vendredi</dt><dd>10 h 30 – 19 h 30</dd></div><div class="horaires__jour"><dt>Samedi</dt><dd>14 h 30 – 17 h</dd></div><div class="horaires__jour"><dt>Dimanche</dt><dd><span class="horaires__ferme">Fermé</span></dd></div></dl><address class="horaires__adresse"><span>10 avenue Louis Breguet, 78140 Vélizy-Villacoublay</span><a class="horaires__tel" href="tel:0607759323">06 07 75 93 23</a></address></div></div>
+      <p class="horaires__note">Horaires indicatifs, séances sur rendez-vous. Jours fériés et vacances : appelez avant de venir.</p>
+    </div>
+  </div>
+</div>
+  </div>
+</section>
+<section class="acces bande bande--ciel" id="acces">
+  <div class="conteneur acces-grille">
+    <div class="acces-plan">
+      <svg viewBox="0 0 520 420" role="img" aria-labelledby="plan-titre" data-fx="trace" data-visuel>
+        <title id="plan-titre">Plan d&#39;accès simplifié</title>
+        <path class="plan-route" d="M0 300 C 140 290, 300 300, 520 280" data-fx-trait/>
+        <path class="plan-tram" d="M60 0 C 90 140, 120 260, 150 420" data-fx-trait/>
+        <path class="plan-chemin" d="M150 236 C 210 226, 250 214, 300 196" data-fx-trait/>
+        <rect class="plan-batiment" x="300" y="120" width="120" height="90" rx="10"/>
+        <rect class="plan-batiment plan-batiment--cabinet" x="300" y="160" width="62" height="50" rx="8"/>
+        <rect class="plan-batiment" x="380" y="40" width="110" height="60" rx="10"/>
+        <rect class="plan-parking" x="190" y="320" width="120" height="70" rx="10"/>
+        <circle class="plan-station" cx="132" cy="236" r="12"/>
+        <circle class="plan-repere" cx="331" cy="185" r="16" data-repere/>
+        <text x="300" y="112" data-repere>L&#39;Onde</text>
+        <text x="380" y="32" data-repere>Piscine</text>
+        <text x="306" y="236" class="plan-cabinet" data-repere>Cap ZENergie</text>
+        <text x="200" y="410" data-repere>Parking</text>
+        <text x="100" y="268" data-repere>T6</text>
+        <text x="380" y="276" data-repere>Av. Louis Breguet</text>
+      </svg>
+    </div>
+    <div class="acces-texte">
+      <div class="section-tete"><h2 class="titre " data-anime="lignes">Comment venir</h2></div>
+      <ul class="acces-liste" data-anime="cascade">
+        <li><span class="acces-pastille" aria-hidden="true">T6</span><span>Tram T6, stations Robert Wagner ou L&#39;Onde</span></li><li><span class="acces-pastille" aria-hidden="true">Bus</span><span>Bus 23, 31, 32, 33, 34, 39, 42 et 307, mêmes stations</span></li><li><span class="acces-pastille" aria-hidden="true">Auto</span><span>Sortie 1 depuis Versailles, sortie 31 depuis Vélizy 2 ou Créteil, direction Vélizy Centre</span></li><li><span class="acces-pastille" aria-hidden="true">P</span><span>Parking public de L&#39;Onde : 3 heures gratuites, 3e sous-sol</span></li><li><span class="acces-pastille" aria-hidden="true">→</span><span>Suivre « Onde » puis « Cabinets médicaux » ; l&#39;entrée est en face de la sortie piétonne du parking</span></li>
+      </ul>
+      <figure class="media acces-media" data-anime="rideau" style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/salle-attente-960.webp" srcset="/assets/images/salle-attente-640.webp 640w, /assets/images/salle-attente-960.webp 960w" sizes="(max-width: 760px) 100vw, 40vw" alt="La salle d&#39;attente, trois chaises bleues et une lampe allumée" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="formulaire-bloc conteneur" id="formulaire">
+  <div class="section-tete"><h2 class="titre " data-anime="lignes">Écrire à Carole</h2><p data-anime>Une information, un rendez-vous, une carte cadeau : Carole vous répond rapidement.</p><p data-anime>Séances au cabinet, en entreprise ou à distance.</p></div>
+  <form data-formulaire class="formulaire" action="#" novalidate data-anime>
+    <div class="formulaire-deux">
+      <div class="champ"><label for="f-prenom">Prénom</label><input id="f-prenom" name="prenom" autocomplete="given-name" required></div>
+      <div class="champ"><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="family-name" required></div>
+    </div>
+    <div class="formulaire-deux">
+      <div class="champ"><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" required></div>
+      <div class="champ"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+    </div>
+    <div class="formulaire-deux">
+      <div class="champ"><label for="f-sujet">Votre demande</label>
+        <select id="f-sujet" name="sujet">
+          <option value="info" selected>Une information</option>
+          <option value="rendez-vous">Un rendez-vous</option>
+          <option value="cadeau">Une carte cadeau</option>
+          <option value="entreprise">Une intervention en entreprise</option>
+          <option value="atelier">L&#39;atelier collectif</option>
+        </select></div>
+      <div class="champ"><label for="f-entreprise">Entreprise (facultatif)</label><input id="f-entreprise" name="entreprise" autocomplete="organization"></div>
+    </div>
+    <div class="champ"><label for="f-message">Votre message</label><textarea id="f-message" name="message" rows="5" required></textarea></div>
+    <p class="mention-donnees">Vos coordonnées servent seulement à vous répondre. <span class="a-completer">Politique de confidentialité : à compléter</span>.</p>
+    <button type="submit" class="bouton">Envoyer le message</button>
+    <p data-message-envoi role="status" tabindex="-1" hidden></p>
+  </form>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-logo"><img src="/assets/images/logo-embleme-clair.png" alt="" width="46" height="40"><span>Cap <b>ZEN</b>ergie</span></p>
+      <p>Réflexologue corporelle et énergéticienne</p>
+      <p class="pied-sante">La réflexologie et les soins énergétiques ne remplacent pas un traitement ni un diagnostic médical.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Le cabinet</p>
+      <p>10 avenue Louis Breguet, 78140 Vélizy-Villacoublay<br><a href="tel:+33607759323">06 07 75 93 23</a><br><span class="email" aria-label="E-mail">contact@capzenergie.fr</span></p>
+      <p class="pied-titre">Horaires</p>
+      <p>Mar. 14 h 30 – 18 h · Mer. 14 h 30 – 19 h<br>Jeu. et ven. 10 h 30 – 19 h 30 · Sam. 14 h 30 – 17 h</p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/carole" data-libelle="Carole">Carole</a></li><li><a href="/seances-et-tarifs" data-libelle="Séances et tarifs">Séances et tarifs</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Carole</p>
+      <ul><li><a href="https://www.facebook.com/capzenergie/" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li><li><a href="https://www.instagram.com/carole_reflex_energie/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li><li><a href="https://www.linkedin.com/in/carole-pluche-reflex-capzenergie" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li></ul>
+      <p class="pied-titre"><a href="#haut" data-sans-transition>Retour en haut ↑</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Praticienne agréée FFMBE · Réflexologue adhérente au SPR · Membre de l&#39;APS Vélizy</p>
+    <p>TVA non applicable, article 293 B du CGI · SIREN 839 422 193</p>
+    <p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p>
+    <p>Maquette de démonstration : les formulaires, la réservation et la carte cadeau sont simulés.</p>
+    <p>© Cap ZENergie, Carole Pluche</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33607759323">Appeler</a>
+  <a class="bouton" href="/seances-et-tarifs#rendez-vous" data-libelle="Séances et tarifs">Rendez-vous</a>
+</div>
+</body>
+</html>

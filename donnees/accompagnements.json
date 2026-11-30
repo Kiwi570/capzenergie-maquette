@@ -1,0 +1,116 @@
+[
+ {
+  "id": "stress-emotions",
+  "numero": "01",
+  "titre": "Stress et émotions",
+  "carte": "grok/stress",
+  "carteAlt": "Fenêtre ouverte, voilage de lin soulevé par la brise",
+  "image": "grok/respiration",
+  "imageAlt": "Une personne de dos, enveloppée d’une couverture, face à une fenêtre ouverte sur la campagne",
+  "accroche": "Retrouver sérénité et équilibre quand le stress prend le dessus.",
+  "texte": "Le stress vient du travail, des examens, de la charge mentale, d'un changement de poste, d'une séparation ou d'un deuil. Il peut se traduire par de la fatigue, un sommeil agité, de l'irritabilité, des tensions, des maux de tête ou de dos, des troubles digestifs. La libération émotionnelle agit sur les tensions liées à un stress dont vous connaissez l'origine, sans avoir à raconter votre histoire, et peut compléter un suivi psychologique.",
+  "situations": [
+   "Stress, surmenage, burn-out",
+   "Charge mentale",
+   "Deuil, séparation",
+   "Blocages émotionnels",
+   "Sommeil agité",
+   "Examens, changement de poste"
+  ],
+  "techniques": [
+   "Réflexologie corporelle",
+   "Soins énergétiques",
+   "Cohérence cardiaque",
+   "Libération émotionnelle"
+  ],
+  "format": "1re séance 1 h 30 · 90 €, puis séances de suivi 1 h – 1 h 15 · 80 €",
+  "formule": "premiere"
+ },
+ {
+  "id": "douleurs",
+  "numero": "02",
+  "titre": "Douleurs et tensions",
+  "carte": "mains-dos",
+  "carteAlt": "Mains qui glissent le long du dos",
+  "image": "massage-dos",
+  "imageAlt": "Massage du dos d’un homme allongé sur une table",
+  "accroche": "Accompagner les tensions musculaires et articulaires, sans manipulation ni craquement.",
+  "texte": "Les troubles musculo-squelettiques touchent les muscles, les articulations, les tendons et les nerfs : nuque et dos, épaules, coudes, poignets, genoux, chevilles. Ils s'installent souvent avec des mouvements répétés, le stress ou la posture. Carole utilise la neuro-réflexologie manuelle et fréquentielle, des techniques à médiation réflexe : pression manuelle, lumière, aimants, détection des points sensibles, avec des techniques respiratoires et énergétiques.",
+  "situations": [
+   "Nuque et dos",
+   "Épaules, bras, mains",
+   "Genoux, chevilles, pieds",
+   "Maux de tête",
+   "Tensions liées au travail",
+   "Des enfants aux seniors"
+  ],
+  "techniques": [
+   "Neuro-réflexologie",
+   "Réflexologie dorsale",
+   "Massages",
+   "Exercices respiratoires"
+  ],
+  "format": "1re séance 1 h 30 · 90 €, puis séances de suivi · 80 €",
+  "formule": "premiere"
+ },
+ {
+  "id": "sportifs",
+  "numero": "03",
+  "titre": "Sportifs",
+  "carte": "sportif-jambe",
+  "carteAlt": "Massage du mollet d'un sportif lors d'une course",
+  "image": "reflexologie-pied",
+  "imageAlt": "Réflexologie plantaire sur le pied d'un sportif",
+  "accroche": "Faire du sport, c'est bien. En renforcer les bienfaits, c'est mieux.",
+  "texte": "Cyclisme, natation, tennis, running, danse : en repoussant ses limites, on accumule tensions, courbatures et crampes, et le corps compense en modifiant ses gestes et ses appuis. La séance s'adapte au sportif et à sa discipline, en complément du préparateur, du kinésithérapeute ou de l'ostéopathe. Carole s'est formée auprès de Gilles Bone, ostéopathe, et du Dr Philippe Malafosse, médecin du sport.",
+  "avant": "Avant l'effort : préparer le corps, stimuler la circulation.",
+  "apres": "Après l'effort : relâcher les courbatures, revenir au calme physique et nerveux.",
+  "situations": [
+   "Préparation",
+   "Récupération",
+   "Courbatures, crampes",
+   "Retour au calme",
+   "Clubs et entraîneurs",
+   "Compétition"
+  ],
+  "techniques": [
+   "Réflexologie plantaire, crânienne, dorsale, abdominale",
+   "Massage lymphatique par réflexologie",
+   "Magnétisme",
+   "Cohérence cardiaque"
+  ],
+  "evenements": [
+   "Randonnées VTT La Jovacienne, depuis 2019",
+   "Trail Trifouillette, Igny, 2025",
+   "Course des 4 clochers, 2025"
+  ],
+  "format": "Séance simple 1 h · séance complète 1 h 30 (pieds, jambes, ventre, dos) · séance express après l'effort",
+  "formule": "suivi"
+ },
+ {
+  "id": "enfants",
+  "numero": "04",
+  "titre": "Enfants et adolescents",
+  "carte": "grok/enfants",
+  "carteAlt": "Un nid douillet de couvertures et de coussins",
+  "image": "grok/enfants-2",
+  "imageAlt": "Petites chaussettes tricotées, hochet en bois et couverture de laine",
+  "accroche": "Douceur, équilibre et confiance, à chaque âge son rythme.",
+  "texte": "Les séances sont possibles dès la naissance : le toucher est très léger pour les bébés, plus précis pour les enfants et les adolescents. Carole accueille l'enfant et son parent, adapte la séance à son âge et à sa sensibilité, puis donne quelques conseils simples à refaire à la maison.",
+  "situations": [
+   "Émotions, peurs, agitation",
+   "Confiance en soi",
+   "Sommeil",
+   "Concentration, apprentissages, DYS",
+   "Maux de ventre, tensions",
+   "Rentrée, déménagement, séparation"
+  ],
+  "techniques": [
+   "Réflexologie",
+   "Réflexes archaïques",
+   "Soins énergétiques"
+  ],
+  "format": "Jusqu'à 5 ans · 30 min · 40 € · De 6 à 10 ans · 45 min · 55 € · Dès 11 ans · 1 h 15, tarif adulte",
+  "formule": "enfant-5"
+ }
+]

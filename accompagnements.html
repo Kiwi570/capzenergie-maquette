@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Accompagnements · Cap ZENergie, Vélizy</title>
+<meta name="description" content="Stress et émotions, douleurs et tensions, sportifs, enfants : les accompagnements de Carole Pluche, réflexologue à Vélizy.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://capzenergie-maquette.vercel.app/accompagnements">
+<style>:root{--fond:#EEF2F2;--texte:#14243A;--voile-fond:#14243A;--ouverture-fond:#14243A;--menu-fond:#EEF2F2}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#EEF2F2">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cap ZENergie">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Accompagnements · Cap ZENergie, Vélizy">
+<meta property="og:description" content="Stress et émotions, douleurs et tensions, sportifs, enfants : les accompagnements de Carole Pluche, réflexologue à Vélizy.">
+<meta property="og:url" content="https://capzenergie-maquette.vercel.app/accompagnements">
+<meta property="og:image" content="https://capzenergie-maquette.vercel.app/assets/partage/accompagnements-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les accompagnements de Cap ZENergie">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><span class="voile-soleil"></span><span data-voile-libelle>Accompagnements</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <p class="ouverture-nom">Cap <b>ZEN</b>ergie</p>
+  <div class="ouverture-scene">
+    <svg class="ouverture-horizon" viewBox="0 0 1200 200" preserveAspectRatio="none"><path d="M0 100 H1200" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+    <span class="ouverture-soleil" data-ouverture-objet></span>
+  </div>
+  <p class="ouverture-ligne">Réflexologie · Soins énergétiques</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Cap ZENergie, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-embleme.png" alt="" width="46" height="40"><span class="entete-nom"><span>Cap <b>ZEN</b>ergie</span><small>Carole Pluche · Réflexologue</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/accompagnements" data-libelle="Accompagnements" aria-current="page">Accompagnements</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/carole" data-libelle="Carole">Carole</a></li><li><a href="/seances-et-tarifs" data-libelle="Séances et tarifs">Séances et tarifs</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/seances-et-tarifs#rendez-vous" data-libelle="Séances et tarifs"><span class="masque-court">Prendre rendez-vous</span><span class="seul-court">Rendez-vous</span></a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/accompagnements" class="menu-lien" data-libelle="Accompagnements" aria-current="page">Accompagnements</a></li><li style="--i:2"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises">Entreprises</a></li><li style="--i:3"><a href="/carole" class="menu-lien" data-libelle="Carole">Carole</a></li><li style="--i:4"><a href="/seances-et-tarifs" class="menu-lien" data-libelle="Séances et tarifs">Séances et tarifs</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33607759323">Appeler 06 07 75 93 23</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-eventail" id="debut">
+  <div class="conteneur ouv-eventail-tete">
+    <p class="surtitre ouv-apparait">Accompagnements</p>
+    <h1 class="ouv-titre ouv-titre--centre"><span class="ligne-masque"><span class="ouv-ligne">Un accompagnement</span></span><span class="ligne-masque"><span class="ouv-ligne">pour <em>chaque cap</em></span></span></h1>
+    <p class="ouv-intro ouv-apparait masque-ecran-bas">Chaque personne a son rythme, son histoire et ses besoins. Choisissez ce qui vous amène.</p>
+    <p class="actions ouv-apparait"><a href="/seances-et-tarifs#rendez-vous" class="bouton" data-libelle="Séances et tarifs" data-action-principale>Prendre rendez-vous</a><span class="ouv-info" data-info-cle><strong>1re séance · 1 h 30 · 90 €</strong></span></p>
+  </div>
+  <div class="eventail" data-effet="eventail" data-iris-centre>
+    <a class="eventail-carte" href="#stress-emotions" data-sans-transition style="--i:0">
+      <figure class="media eventail-media" data-grok style="--cadrage:48% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/stress-mobile-640.webp 640w, /assets/images/grok/stress-mobile-1080.webp 1080w" sizes="(max-width: 760px) 46vw, 22vw">
+    <img src="/assets/images/grok/stress-960.webp" srcset="/assets/images/grok/stress-480.webp 480w, /assets/images/grok/stress-720.webp 720w, /assets/images/grok/stress-960.webp 960w" sizes="(max-width: 760px) 46vw, 22vw" alt="" width="960" height="1200" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <span class="eventail-legende"><span class="eventail-num">01</span><span>Stress et émotions</span></span>
+    </a><a class="eventail-carte" href="#douleurs" data-sans-transition style="--i:1">
+      <figure class="media eventail-media" style="--cadrage:50% 42%">
+  <picture>
+    <img src="/assets/images/mains-dos-800.webp" srcset="/assets/images/mains-dos-640.webp 640w, /assets/images/mains-dos-800.webp 800w" sizes="(max-width: 760px) 46vw, 22vw" alt="" width="800" height="600" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+      <span class="eventail-legende"><span class="eventail-num">02</span><span>Douleurs et tensions</span></span>
+    </a><a class="eventail-carte" href="#sportifs" data-sans-transition style="--i:2">
+      <figure class="media eventail-media" style="--cadrage:63% 20%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/sportif-jambe-mobile-640.webp 640w, /assets/images/sportif-jambe-mobile-1080.webp 1080w" sizes="(max-width: 760px) 46vw, 22vw">
+    <img src="/assets/images/sportif-jambe-1440.webp" srcset="/assets/images/sportif-jambe-640.webp 640w, /assets/images/sportif-jambe-960.webp 960w, /assets/images/sportif-jambe-1440.webp 1440w" sizes="(max-width: 760px) 46vw, 22vw" alt="" width="1440" height="1080" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <span class="eventail-legende"><span class="eventail-num">03</span><span>Sportifs</span></span>
+    </a><a class="eventail-carte" href="#enfants" data-sans-transition style="--i:3">
+      <figure class="media eventail-media" data-grok style="--cadrage:48% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/enfants-mobile-640.webp 640w, /assets/images/grok/enfants-mobile-1080.webp 1080w" sizes="(max-width: 760px) 46vw, 22vw">
+    <img src="/assets/images/grok/enfants-960.webp" srcset="/assets/images/grok/enfants-480.webp 480w, /assets/images/grok/enfants-720.webp 720w, /assets/images/grok/enfants-960.webp 960w" sizes="(max-width: 760px) 46vw, 22vw" alt="" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <span class="eventail-legende"><span class="eventail-num">04</span><span>Enfants et adolescents</span></span>
+    </a>
+  </div>
+</section>
+<nav class="sous-nav" aria-label="Les accompagnements" data-sous-nav>
+  <ul class="conteneur"><li><a href="#stress-emotions" data-sans-transition>Stress et émotions</a></li><li><a href="#douleurs" data-sans-transition>Douleurs et tensions</a></li><li><a href="#sportifs" data-sans-transition>Sportifs</a></li><li><a href="#enfants" data-sans-transition>Enfants et adolescents</a></li></ul>
+</nav>
+<section class="volet" id="stress-emotions" data-volet>
+  <div class="conteneur volet-grille">
+    <div class="volet-texte">
+      <p class="volet-num" data-anime aria-hidden="true">01</p>
+      <h2 class="titre " data-anime="lignes">Stress et émotions</h2>
+      <p class="volet-accroche" data-anime>Retrouver sérénité et équilibre quand le stress prend le dessus.</p>
+      <p data-anime>Le stress vient du travail, des examens, de la charge mentale, d&#39;un changement de poste, d&#39;une séparation ou d&#39;un deuil. Il peut se traduire par de la fatigue, un sommeil agité, de l&#39;irritabilité, des tensions, des maux de tête ou de dos, des troubles digestifs. La libération émotionnelle agit sur les tensions liées à un stress dont vous connaissez l&#39;origine, sans avoir à raconter votre histoire, et peut compléter un suivi psychologique.</p>
+      <div class="volet-listes">
+        <div data-anime><h3 class="mini-titre">Quand consulter</h3><ul class="pastilles "><li>Stress, surmenage, burn-out</li><li>Charge mentale</li><li>Deuil, séparation</li><li>Blocages émotionnels</li><li>Sommeil agité</li><li>Examens, changement de poste</li></ul></div>
+        <div data-anime><h3 class="mini-titre">Techniques</h3><ul class="pastilles pastilles--contour"><li>Réflexologie corporelle</li><li>Soins énergétiques</li><li>Cohérence cardiaque</li><li>Libération émotionnelle</li></ul></div>
+      </div>
+      <p class="volet-format" data-anime><span class="mini-titre">Séances et tarifs</span> <span data-prix>1re séance 1 h 30 · 90 €, puis séances de suivi 1 h – 1 h 15 · 80 €</span></p>
+      <p class="actions" data-anime><a href="/seances-et-tarifs?formule=premiere#rendez-vous" class="bouton" data-libelle="Séances et tarifs">Réserver pour : stress et émotions</a></p>
+    </div>
+    <div class="volet-visuels">
+      <figure class="media volet-media" data-grok data-anime="rideau" style="--cadrage:54% 32%">
+  <picture>
+    <img src="/assets/images/grok/respiration-960.webp" srcset="/assets/images/grok/respiration-480.webp 480w, /assets/images/grok/respiration-720.webp 720w, /assets/images/grok/respiration-960.webp 960w" sizes="(max-width: 760px) 100vw, 42vw" alt="Une personne de dos, enveloppée d’une couverture, face à une fenêtre ouverte sur la campagne" width="960" height="1200" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    </div>
+  </div>
+</section><section class="volet volet--inverse bande bande--ciel" id="douleurs" data-volet>
+  <div class="conteneur volet-grille">
+    <div class="volet-texte">
+      <p class="volet-num" data-anime aria-hidden="true">02</p>
+      <h2 class="titre " data-anime="lignes">Douleurs et tensions</h2>
+      <p class="volet-accroche" data-anime>Accompagner les tensions musculaires et articulaires, sans manipulation ni craquement.</p>
+      <p data-anime>Les troubles musculo-squelettiques touchent les muscles, les articulations, les tendons et les nerfs : nuque et dos, épaules, coudes, poignets, genoux, chevilles. Ils s&#39;installent souvent avec des mouvements répétés, le stress ou la posture. Carole utilise la neuro-réflexologie manuelle et fréquentielle, des techniques à médiation réflexe : pression manuelle, lumière, aimants, détection des points sensibles, avec des techniques respiratoires et énergétiques.</p>
+      <div class="volet-listes">
+        <div data-anime><h3 class="mini-titre">Quand consulter</h3><ul class="pastilles "><li>Nuque et dos</li><li>Épaules, bras, mains</li><li>Genoux, chevilles, pieds</li><li>Maux de tête</li><li>Tensions liées au travail</li><li>Des enfants aux seniors</li></ul></div>
+        <div data-anime><h3 class="mini-titre">Techniques</h3><ul class="pastilles pastilles--contour"><li>Neuro-réflexologie</li><li>Réflexologie dorsale</li><li>Massages</li><li>Exercices respiratoires</li></ul></div>
+      </div>
+      <p class="volet-format" data-anime><span class="mini-titre">Séances et tarifs</span> <span data-prix>1re séance 1 h 30 · 90 €, puis séances de suivi · 80 €</span></p>
+      <p class="actions" data-anime><a href="/seances-et-tarifs?formule=premiere#rendez-vous" class="bouton" data-libelle="Séances et tarifs">Réserver pour : douleurs et tensions</a></p>
+    </div>
+    <div class="volet-visuels">
+      <figure class="media volet-media" data-anime="rideau" style="--cadrage:68% 56%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/massage-dos-mobile-640.webp 640w, /assets/images/massage-dos-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 42vw">
+    <img src="/assets/images/massage-dos-1440.webp" srcset="/assets/images/massage-dos-640.webp 640w, /assets/images/massage-dos-960.webp 960w, /assets/images/massage-dos-1440.webp 1440w" sizes="(max-width: 760px) 100vw, 42vw" alt="Massage du dos d’un homme allongé sur une table" width="1440" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+  </div>
+</section><section class="volet" id="sportifs" data-volet>
+  <div class="conteneur volet-grille">
+    <div class="volet-texte">
+      <p class="volet-num" data-anime aria-hidden="true">03</p>
+      <h2 class="titre " data-anime="lignes">Sportifs</h2>
+      <p class="volet-accroche" data-anime>Faire du sport, c&#39;est bien. En renforcer les bienfaits, c&#39;est mieux.</p>
+      <p data-anime>Cyclisme, natation, tennis, running, danse : en repoussant ses limites, on accumule tensions, courbatures et crampes, et le corps compense en modifiant ses gestes et ses appuis. La séance s&#39;adapte au sportif et à sa discipline, en complément du préparateur, du kinésithérapeute ou de l&#39;ostéopathe. Carole s&#39;est formée auprès de Gilles Bone, ostéopathe, et du Dr Philippe Malafosse, médecin du sport.</p>
+      <div class="avant-apres" data-avant-apres data-anime>
+        <p class="avant-apres-titre">Avant ou après l&#39;effort</p>
+        <div class="avant-apres-boutons" role="tablist" aria-label="Avant ou après l&#39;effort">
+          <button type="button" role="tab" id="aa-avant" aria-selected="true" aria-controls="aa-avant-p">Avant</button>
+          <button type="button" role="tab" id="aa-apres" aria-selected="false" aria-controls="aa-apres-p" tabindex="-1">Après</button>
+        </div>
+        <p role="tabpanel" id="aa-avant-p" aria-labelledby="aa-avant">Avant l&#39;effort : préparer le corps, stimuler la circulation.</p>
+        <p role="tabpanel" id="aa-apres-p" aria-labelledby="aa-apres">Après l&#39;effort : relâcher les courbatures, revenir au calme physique et nerveux.</p>
+      </div>
+      <div class="volet-listes">
+        <div data-anime><h3 class="mini-titre">Quand consulter</h3><ul class="pastilles "><li>Préparation</li><li>Récupération</li><li>Courbatures, crampes</li><li>Retour au calme</li><li>Clubs et entraîneurs</li><li>Compétition</li></ul></div>
+        <div data-anime><h3 class="mini-titre">Techniques</h3><ul class="pastilles pastilles--contour"><li>Réflexologie plantaire, crânienne, dorsale, abdominale</li><li>Massage lymphatique par réflexologie</li><li>Magnétisme</li><li>Cohérence cardiaque</li></ul></div>
+      </div>
+      <p class="volet-format" data-anime><span class="mini-titre">Séances et tarifs</span> <span data-prix>Séance simple 1 h · séance complète 1 h 30 (pieds, jambes, ventre, dos) · séance express après l&#39;effort</span></p>
+      <div data-anime><h3 class="mini-titre">Sur le terrain</h3><ul class="liste-simple"><li>Randonnées VTT La Jovacienne, depuis 2019</li><li>Trail Trifouillette, Igny, 2025</li><li>Course des 4 clochers, 2025</li></ul></div>
+      <p class="actions" data-anime><a href="/seances-et-tarifs?formule=suivi#rendez-vous" class="bouton" data-libelle="Séances et tarifs">Réserver pour : sportifs</a></p>
+    </div>
+    <div class="volet-visuels">
+      <figure class="media volet-media" data-anime="rideau" style="--cadrage:52% 51%">
+  <picture>
+    <img src="/assets/images/reflexologie-pied-960.webp" srcset="/assets/images/reflexologie-pied-480.webp 480w, /assets/images/reflexologie-pied-720.webp 720w, /assets/images/reflexologie-pied-960.webp 960w" sizes="(max-width: 760px) 100vw, 42vw" alt="Réflexologie plantaire sur le pied d&#39;un sportif" width="960" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <figure class="media volet-media volet-media--petit" data-fx="vitesse" style="--cadrage:49% 50%">
+  <picture>
+    <img src="/assets/images/sportif-plein-air-1440.webp" srcset="/assets/images/sportif-plein-air-640.webp 640w, /assets/images/sportif-plein-air-960.webp 960w, /assets/images/sportif-plein-air-1440.webp 1440w" sizes="(max-width: 760px) 70vw, 22vw" alt="Séance en plein air sous une tente, pendant une randonnée VTT" width="1440" height="1080" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+  </div>
+</section><section class="volet volet--inverse bande bande--ciel" id="enfants" data-volet>
+  <div class="conteneur volet-grille">
+    <div class="volet-texte">
+      <p class="volet-num" data-anime aria-hidden="true">04</p>
+      <h2 class="titre " data-anime="lignes">Enfants et adolescents</h2>
+      <p class="volet-accroche" data-anime>Douceur, équilibre et confiance, à chaque âge son rythme.</p>
+      <p data-anime>Les séances sont possibles dès la naissance : le toucher est très léger pour les bébés, plus précis pour les enfants et les adolescents. Carole accueille l&#39;enfant et son parent, adapte la séance à son âge et à sa sensibilité, puis donne quelques conseils simples à refaire à la maison.</p>
+      <div class="volet-listes">
+        <div data-anime><h3 class="mini-titre">Quand consulter</h3><ul class="pastilles "><li>Émotions, peurs, agitation</li><li>Confiance en soi</li><li>Sommeil</li><li>Concentration, apprentissages, DYS</li><li>Maux de ventre, tensions</li><li>Rentrée, déménagement, séparation</li></ul></div>
+        <div data-anime><h3 class="mini-titre">Techniques</h3><ul class="pastilles pastilles--contour"><li>Réflexologie</li><li>Réflexes archaïques</li><li>Soins énergétiques</li></ul></div>
+      </div>
+      <ul class="tarifs-lignes" data-anime="cascade"><li><span>Bébé et enfant jusqu&#39;à 5 ans</span><span>30 min</span><strong data-prix>40 €</strong></li><li><span>Enfant de 6 à 10 ans</span><span>45 min</span><strong data-prix>55 €</strong></li><li><span>Adolescent dès 11 ans</span><span>1 h 15</span><strong data-prix>Tarif adulte</strong></li></ul>
+      <p class="actions" data-anime><a href="/seances-et-tarifs?formule=enfant-5#rendez-vous" class="bouton" data-libelle="Séances et tarifs">Réserver pour : enfants et adolescents</a></p>
+    </div>
+    <div class="volet-visuels">
+      <figure class="media volet-media" data-grok data-anime="rideau" style="--cadrage:36% 63%">
+  <picture>
+    <img src="/assets/images/grok/enfants-2-1440.webp" srcset="/assets/images/grok/enfants-2-640.webp 640w, /assets/images/grok/enfants-2-960.webp 960w, /assets/images/grok/enfants-2-1440.webp 1440w" sizes="(max-width: 760px) 100vw, 42vw" alt="Petites chaussettes tricotées, hochet en bois et couverture de laine" width="1440" height="960" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="rappel-sante conteneur" id="sante">
+  <p data-anime="mots">Ces séances accompagnent, elles ne remplacent ni un traitement ni un diagnostic médical. Signalez tout problème de santé.</p>
+</section>
+<section class="appel bande bande--nuit" id="fin">
+  <figure class="media appel-fond" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/horizon-nuit-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/horizon-nuit-1440.webp" srcset="/assets/images/grok/horizon-nuit-960.webp 960w, /assets/images/grok/horizon-nuit-1440.webp 1440w, /assets/images/grok/horizon-nuit-1920.webp 1920w" sizes="100vw" alt="" width="1440" height="810" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <span class="appel-soleil" data-effet="coucher" aria-hidden="true"></span>
+  <div class="conteneur appel-contenu">
+    <h2 class="titre" data-anime="lignes">Pas sûr de votre cap ?</h2>
+    <p class="appel-texte" data-anime>Appelez Carole ou commencez par une première séance : elle sert justement à faire le point.</p>
+    <p class="actions" data-anime>
+      <a href="/seances-et-tarifs#rendez-vous" class="bouton" data-libelle="Séances et tarifs" data-survol="magnetique">Prendre rendez-vous</a>
+      <a class="bouton bouton--clair" href="tel:+33607759323">Appeler 06 07 75 93 23</a>
+    </p>
+    <p class="appel-infos" data-anime><span>10 avenue Louis Breguet, 78140 Vélizy-Villacoublay</span><span data-statut-jour data-h="{&quot;fuseau&quot;:&quot;Europe/Paris&quot;,&quot;seuil_ferme_bientot&quot;:30,&quot;regle_feries&quot;:&quot;ferme&quot;,&quot;feries&quot;:[],&quot;adresses&quot;:[{&quot;id&quot;:&quot;cabinet&quot;,&quot;nom&quot;:&quot;Le cabinet de Vélizy&quot;,&quot;adresse&quot;:&quot;10 avenue Louis Breguet, 78140 Vélizy-Villacoublay&quot;,&quot;telephone&quot;:&quot;06 07 75 93 23&quot;,&quot;semaine&quot;:{&quot;lundi&quot;:[],&quot;mardi&quot;:[&quot;14:30-18:00&quot;],&quot;mercredi&quot;:[&quot;14:30-19:00&quot;],&quot;jeudi&quot;:[&quot;10:30-19:30&quot;],&quot;vendredi&quot;:[&quot;10:30-19:30&quot;],&quot;samedi&quot;:[&quot;14:30-17:00&quot;],&quot;dimanche&quot;:[]},&quot;exceptions&quot;:[]}]}"></span></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-logo"><img src="/assets/images/logo-embleme-clair.png" alt="" width="46" height="40"><span>Cap <b>ZEN</b>ergie</span></p>
+      <p>Réflexologue corporelle et énergéticienne</p>
+      <p class="pied-sante">La réflexologie et les soins énergétiques ne remplacent pas un traitement ni un diagnostic médical.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Le cabinet</p>
+      <p>10 avenue Louis Breguet, 78140 Vélizy-Villacoublay<br><a href="tel:+33607759323">06 07 75 93 23</a><br><span class="email" aria-label="E-mail">contact@capzenergie.fr</span></p>
+      <p class="pied-titre">Horaires</p>
+      <p>Mar. 14 h 30 – 18 h · Mer. 14 h 30 – 19 h<br>Jeu. et ven. 10 h 30 – 19 h 30 · Sam. 14 h 30 – 17 h</p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/accompagnements" data-libelle="Accompagnements" aria-current="page">Accompagnements</a></li><li><a href="/entreprises" data-libelle="Entreprises">Entreprises</a></li><li><a href="/carole" data-libelle="Carole">Carole</a></li><li><a href="/seances-et-tarifs" data-libelle="Séances et tarifs">Séances et tarifs</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Carole</p>
+      <ul><li><a href="https://www.facebook.com/capzenergie/" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li><li><a href="https://www.instagram.com/carole_reflex_energie/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li><li><a href="https://www.linkedin.com/in/carole-pluche-reflex-capzenergie" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li></ul>
+      <p class="pied-titre"><a href="#haut" data-sans-transition>Retour en haut ↑</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Praticienne agréée FFMBE · Réflexologue adhérente au SPR · Membre de l&#39;APS Vélizy</p>
+    <p>TVA non applicable, article 293 B du CGI · SIREN 839 422 193</p>
+    <p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p>
+    <p>Maquette de démonstration : les formulaires, la réservation et la carte cadeau sont simulés.</p>
+    <p>© Cap ZENergie, Carole Pluche</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33607759323">Appeler</a>
+  <a class="bouton" href="/seances-et-tarifs#rendez-vous" data-libelle="Séances et tarifs">Rendez-vous</a>
+</div>
+</body>
+</html>

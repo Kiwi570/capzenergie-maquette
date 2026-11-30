@@ -1,0 +1,307 @@
+{
+  "date": "2026-11-30T13:33:07.191Z",
+  "plan": "/home/claude/capzenergie-maquette/plan-images.json",
+  "attendus": 14,
+  "recus": 14,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "g-horizon-aube.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Vast pale dawn sky above a very low horizon of misty fields and soft wooded hills in the lowest fifth of the image, a small warm coral sun just touching the horizon line, very soft gradient from pale blue-grey at the top to warm apricot near the horizon, almost empty, large calm empty area in the upper two thirds. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, airy, luminous and serene mood, palette of misty pale blue-grey, soft sky blue, deep night blue and a touch of warm coral sunrise, soft early morning light with a low warm sun near the horizon, tactile light linen, pale oak wood, white cotton and smooth pale stone, set in a gentle northern French countryside of open fields and low wooded hills on a clear late autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "g-horizon-nuit.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Deep blue hour sky just after sunset above a very low dark horizon of fields and gentle hills in the lowest fifth of the image, a thin band of fading coral and apricot glow along the horizon, one or two early stars high in the sky, smooth night blue gradient, almost empty, large calm dark area in the upper two thirds for light text. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, airy, luminous and serene mood, palette of misty pale blue-grey, soft sky blue, deep night blue and a touch of warm coral sunrise, the last light of evening just after sunset, tactile light linen, pale oak wood, white cotton and smooth pale stone, set in a gentle northern French countryside of open fields and low wooded hills on a clear late autumn evening, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "g-entreprise.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A bright calm corner of a modern open office prepared for a short wellbeing break: an empty black ergonomic massage chair with a face cushion in the right half of the image, a tall green plant, a folded white towel on a stool, large windows with soft daylight and a pale sky, light oak floor, the left half of the image calm and uncluttered, peaceful and empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, airy, luminous and serene mood, palette of misty pale blue-grey, soft sky blue, deep night blue and a touch of warm coral sunrise, soft early morning light with a low warm sun near the horizon, tactile light linen, pale oak wood, white cotton and smooth pale stone, set in a gentle northern French countryside of open fields and low wooded hills on a clear late autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "g-404.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "An old weathered wooden field gate standing wide open, a grass path continuing beyond it into soft morning light, mist in the background. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, airy, luminous and serene mood, palette of misty pale blue-grey, soft sky blue, deep night blue and a touch of warm coral sunrise, soft early morning light with a low warm sun near the horizon, tactile light linen, pale oak wood, white cotton and smooth pale stone, set in a gentle northern French countryside of open fields and low wooded hills on a clear late autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/horizon-aube",
+      "attendu": "g-horizon-aube.jpg",
+      "fichier": "g-horizon-aube.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Vast pale dawn sky above a very low horizon of misty fields and soft wooded hills in the lowest fifth of the image, a small warm coral sun just touching the horizon line, very soft gradient from pale blue-grey at the top to warm apricot near the horizon, almost empty, large calm empty area in the upper two thirds. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, airy, luminous and serene mood, palette of misty pale blue-grey, soft sky blue, deep night blue and a touch of warm coral sunrise, soft early morning light with a low warm sun near the horizon, tactile light linen, pale oak wood, white cotton and smooth pale stone, set in a gentle northern French countryside of open fields and low wooded hills on a clear late autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/horizon-nuit",
+      "attendu": "g-horizon-nuit.jpg",
+      "fichier": "g-horizon-nuit.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Deep blue hour sky just after sunset above a very low dark horizon of fields and gentle hills in the lowest fifth of the image, a thin band of fading coral and apricot glow along the horizon, one or two early stars high in the sky, smooth night blue gradient, almost empty, large calm dark area in the upper two thirds for light text. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, airy, luminous and serene mood, palette of misty pale blue-grey, soft sky blue, deep night blue and a touch of warm coral sunrise, the last light of evening just after sunset, tactile light linen, pale oak wood, white cotton and smooth pale stone, set in a gentle northern French countryside of open fields and low wooded hills on a clear late autumn evening, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/respiration",
+      "attendu": "g-respiration.jpg",
+      "fichier": "g-respiration.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/energetique",
+      "attendu": "g-energetique.jpg",
+      "fichier": "g-energetique.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/reflexes",
+      "attendu": "g-reflexes.jpg",
+      "fichier": "g-reflexes.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/atelier",
+      "attendu": "g-atelier.jpg",
+      "fichier": "g-atelier.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/stress",
+      "attendu": "g-stress.jpg",
+      "fichier": "g-stress.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/enfants",
+      "attendu": "g-enfants.jpg",
+      "fichier": "g-enfants.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/enfants-2",
+      "attendu": "g-enfants-2.jpg",
+      "fichier": "g-enfants-2.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/entreprise",
+      "attendu": "g-entreprise.jpg",
+      "fichier": "g-entreprise.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A bright calm corner of a modern open office prepared for a short wellbeing break: an empty black ergonomic massage chair with a face cushion in the right half of the image, a tall green plant, a folded white towel on a stool, large windows with soft daylight and a pale sky, light oak floor, the left half of the image calm and uncluttered, peaceful and empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, airy, luminous and serene mood, palette of misty pale blue-grey, soft sky blue, deep night blue and a touch of warm coral sunrise, soft early morning light with a low warm sun near the horizon, tactile light linen, pale oak wood, white cotton and smooth pale stone, set in a gentle northern French countryside of open fields and low wooded hills on a clear late autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/entreprise-atelier",
+      "attendu": "g-entreprise-atelier.jpg",
+      "fichier": "g-entreprise-atelier.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/hublot",
+      "attendu": "g-hublot.jpg",
+      "fichier": "g-hublot.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/apres-seance",
+      "attendu": "g-apres-seance.jpg",
+      "fichier": "g-apres-seance.jpg",
+      "priorite": "Facultative",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/page-404",
+      "attendu": "g-404.jpg",
+      "fichier": "g-404.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "An old weathered wooden field gate standing wide open, a grass path continuing beyond it into soft morning light, mist in the background. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, airy, luminous and serene mood, palette of misty pale blue-grey, soft sky blue, deep night blue and a touch of warm coral sunrise, soft early morning light with a low warm sun near the horizon, tactile light linen, pale oak wood, white cotton and smooth pale stone, set in a gentle northern French countryside of open fields and low wooded hills on a clear late autumn morning, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ]
+}

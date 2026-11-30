@@ -1,0 +1,14 @@
+{ "niveaux": [
+    { "nom": "Stress ponctuel", "texte": "Une échéance, un pic de charge." },
+    { "nom": "Stress chronique", "texte": "La tension ne redescend plus." },
+    { "nom": "Burn-in", "texte": "Épuisement psychique, on tient encore." },
+    { "nom": "Burn-out", "texte": "Épuisement psychique et physique." } ],
+  "origines": ["Charge de travail et responsabilités", "Rythmes de travail", "Relations professionnelles", "Postures, manutention ou sédentarité"],
+  "seances": ["Massage assis Amma", "Réflexologie plantaire", "Réflexologie crânienne", "Réflexologie dorsale"],
+  "ateliers": ["Auto-massages", "Respiration guidée et méditation", "Aromathérapie", "Gestion et prévention du stress"],
+  "organisation": [
+    { "titre": "Sur place", "texte": "Au bureau ou lors d'un événement, dans un petit espace calme ou une salle de réunion." },
+    { "titre": "Au bon moment", "texte": "Ponctuellement ou régulièrement : pause méridienne, demi-journée ou journée." },
+    { "titre": "En tenue de travail", "texte": "Séances individuelles de 20 à 30 min, ateliers d'une durée à définir." },
+    { "titre": "Matériel fourni", "texte": "Transat, table de massage et chaise ergonomique." } ],
+  "financement": ["L'entreprise", "Le CSE", "Les salariés"] }

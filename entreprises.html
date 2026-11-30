@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Entreprises et QVT · Cap ZENergie</title>
+<meta name="description" content="Séances de 20 à 30 minutes sur le lieu de travail et ateliers collectifs : prévention du stress et des TMS, qualité de vie au travail.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://capzenergie-maquette.vercel.app/entreprises">
+<style>:root{--fond:#EEF2F2;--texte:#14243A;--voile-fond:#14243A;--ouverture-fond:#14243A;--menu-fond:#EEF2F2}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/js/modules/formulaire-par-etapes/module.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#EEF2F2">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cap ZENergie">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Entreprises et QVT · Cap ZENergie">
+<meta property="og:description" content="Séances de 20 à 30 minutes sur le lieu de travail et ateliers collectifs : prévention du stress et des TMS, qualité de vie au travail.">
+<meta property="og:url" content="https://capzenergie-maquette.vercel.app/entreprises">
+<meta property="og:image" content="https://capzenergie-maquette.vercel.app/assets/partage/entreprises-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un espace calme au bureau, chaise de massage ergonomique">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Nom du client","url":"https://nom-du-client-maquette.vercel.app/","telephone":"+33123456789","description":{"fr":"Description réelle tirée du relevé, à compléter.","en":"Real description from the survey, to be completed."}}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><span class="voile-soleil"></span><span data-voile-libelle>Entreprises</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <p class="ouverture-nom">Cap <b>ZEN</b>ergie</p>
+  <div class="ouverture-scene">
+    <svg class="ouverture-horizon" viewBox="0 0 1200 200" preserveAspectRatio="none"><path d="M0 100 H1200" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+    <span class="ouverture-soleil" data-ouverture-objet></span>
+  </div>
+  <p class="ouverture-ligne">Réflexologie · Soins énergétiques</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Cap ZENergie, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-embleme.png" alt="" width="46" height="40"><span class="entete-nom"><span>Cap <b>ZEN</b>ergie</span><small>Carole Pluche · Réflexologue</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/entreprises" data-libelle="Entreprises" aria-current="page">Entreprises</a></li><li><a href="/carole" data-libelle="Carole">Carole</a></li><li><a href="/seances-et-tarifs" data-libelle="Séances et tarifs">Séances et tarifs</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/seances-et-tarifs#rendez-vous" data-libelle="Séances et tarifs"><span class="masque-court">Prendre rendez-vous</span><span class="seul-court">Rendez-vous</span></a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/accompagnements" class="menu-lien" data-libelle="Accompagnements">Accompagnements</a></li><li style="--i:2"><a href="/entreprises" class="menu-lien" data-libelle="Entreprises" aria-current="page">Entreprises</a></li><li style="--i:3"><a href="/carole" class="menu-lien" data-libelle="Carole">Carole</a></li><li style="--i:4"><a href="/seances-et-tarifs" class="menu-lien" data-libelle="Séances et tarifs">Séances et tarifs</a></li><li style="--i:5"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33607759323">Appeler 06 07 75 93 23</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-plein bande--nuit" id="debut">
+  <figure class="media ouv-plein-fond" data-grok data-effet="plein-cadre" style="--cadrage:63% 65%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/entreprise-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/entreprise-1440.webp" srcset="/assets/images/grok/entreprise-960.webp 960w, /assets/images/grok/entreprise-1440.webp 1440w, /assets/images/grok/entreprise-1920.webp 1920w" sizes="100vw" alt="Coin calme d&#39;un bureau avec une chaise de massage ergonomique" width="1440" height="810" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur ouv-plein-grille">
+    <div class="ouv-plein-panneau" data-iris-centre>
+      <p class="surtitre ouv-apparait">Entreprises · Qualité de vie au travail</p>
+      <h1 class="ouv-titre ouv-titre--moyen"><span class="ligne-masque"><span class="ouv-ligne">Prévenir le stress</span></span><span class="ligne-masque"><span class="ouv-ligne">et les <em>TMS</em>,</span></span><span class="ligne-masque"><span class="ouv-ligne">sur place</span></span></h1>
+      <p class="ouv-intro ouv-apparait masque-ecran-tres-bas">Des séances individuelles de 20 à 30 minutes et des ateliers collectifs, au bureau ou lors d&#39;un événement.</p>
+      <p class="actions ouv-apparait"><a class="bouton" href="#devis" data-sans-transition data-action-principale>Demander un devis</a></p>
+      <p class="ouv-info ouv-apparait" data-info-cle><strong>Prise en charge possible par le CSE</strong></p>
+    </div>
+  </div>
+</section>
+<section class="paliers conteneur" id="stress">
+  <div class="section-tete"><p class="surtitre" data-anime>Les quatre niveaux du stress</p><h2 class="titre " data-anime="lignes">Le stress monte par paliers</h2><p data-anime>Fatigue, anxiété, troubles du sommeil, tensions : le stress au travail pèse aussi sur l&#39;absentéisme et la productivité. Un questionnaire permet d&#39;évaluer où en sont vos équipes.</p></div>
+  <ol class="paliers-liste" data-effet="paliers" data-visuel>
+    <li style="--i:0"><span class="palier-barre" aria-hidden="true"><span></span></span><span class="palier-num" aria-hidden="true">1</span><h3>Stress ponctuel</h3><p>Une échéance, un pic de charge.</p></li><li style="--i:1"><span class="palier-barre" aria-hidden="true"><span></span></span><span class="palier-num" aria-hidden="true">2</span><h3>Stress chronique</h3><p>La tension ne redescend plus.</p></li><li style="--i:2"><span class="palier-barre" aria-hidden="true"><span></span></span><span class="palier-num" aria-hidden="true">3</span><h3>Burn-in</h3><p>Épuisement psychique, on tient encore.</p></li><li style="--i:3"><span class="palier-barre" aria-hidden="true"><span></span></span><span class="palier-num" aria-hidden="true">4</span><h3>Burn-out</h3><p>Épuisement psychique et physique.</p></li>
+  </ol>
+  <div class="paliers-origines" data-anime><h3 class="mini-titre">D&#39;où il vient</h3><ul class="pastilles "><li>Charge de travail et responsabilités</li><li>Rythmes de travail</li><li>Relations professionnelles</li><li>Postures, manutention ou sédentarité</li></ul></div>
+</section>
+<section class="formats bande bande--ciel" id="formats">
+  <div class="conteneur">
+    <div class="section-tete"><h2 class="titre " data-anime="lignes">Deux formats</h2></div>
+    <div class="formats-grille" data-anime="cascade">
+      <article class="format-carte">
+        <figure class="media format-media" style="--cadrage:46% 41%">
+  <picture>
+    <img src="/assets/images/amma-960.webp" srcset="/assets/images/amma-640.webp 640w, /assets/images/amma-960.webp 960w" sizes="(max-width: 760px) 100vw, 45vw" alt="Massage assis Amma sur chaise ergonomique, lors d&#39;un événement" width="960" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="format-texte"><h3>Séances individuelles</h3><p class="format-duree" data-prix>20 à 30 minutes</p><ul class="pastilles pastilles--contour"><li>Massage assis Amma</li><li>Réflexologie plantaire</li><li>Réflexologie crânienne</li><li>Réflexologie dorsale</li></ul></div>
+      </article>
+      <article class="format-carte">
+        <figure class="media format-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/entreprise-atelier-1440.webp" srcset="/assets/images/grok/entreprise-atelier-640.webp 640w, /assets/images/grok/entreprise-atelier-960.webp 960w, /assets/images/grok/entreprise-atelier-1440.webp 1440w" sizes="(max-width: 760px) 100vw, 45vw" alt="Salle de réunion préparée pour un atelier" width="1440" height="960" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+        <div class="format-texte"><h3>Ateliers collectifs</h3><p class="format-duree" data-prix>Durée à définir</p><p>Une solution de mieux-être en groupe, pour toute une équipe.</p><ul class="pastilles pastilles--contour"><li>Auto-massages</li><li>Respiration guidée et méditation</li><li>Aromathérapie</li><li>Gestion et prévention du stress</li></ul></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="organisation conteneur" id="organisation">
+  <div class="section-tete"><h2 class="titre " data-anime="lignes">Comment ça s&#39;organise</h2></div>
+  <ul class="organisation-liste">
+    <li><svg class="icone" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" data-fx="trace" data-visuel><path d="M6 34 L24 8 L42 34 Z"/><path d="M14 34 V44 H34 V34"/></svg><h3>Sur place</h3><p>Au bureau ou lors d&#39;un événement, dans un petit espace calme ou une salle de réunion.</p></li><li><svg class="icone" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" data-fx="trace" data-visuel><circle cx="24" cy="24" r="17"/><path d="M24 13 V24 L32 29"/></svg><h3>Au bon moment</h3><p>Ponctuellement ou régulièrement : pause méridienne, demi-journée ou journée.</p></li><li><svg class="icone" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" data-fx="trace" data-visuel><path d="M10 42 V20 L24 10 L38 20 V42"/><path d="M18 42 V30 H30 V42"/></svg><h3>En tenue de travail</h3><p>Séances individuelles de 20 à 30 min, ateliers d&#39;une durée à définir.</p></li><li><svg class="icone" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" data-fx="trace" data-visuel><path d="M8 30 H40 V36 H8 Z"/><path d="M14 30 V20 H34 V30"/><path d="M12 36 V44 M36 36 V44"/></svg><h3>Matériel fourni</h3><p>Transat, table de massage et chaise ergonomique.</p></li>
+  </ul>
+  <div class="financement" data-anime>
+    <h3 class="mini-titre">Qui finance ?</h3>
+    <ul class="financement-liste"><li>L&#39;entreprise</li><li>Le CSE</li><li>Les salariés</li></ul>
+    <p>Contrat de 3 heures de prestations au minimum, devis personnalisé.</p>
+  </div>
+</section>
+<section class="devis bande bande--nuit" id="devis">
+  <div class="conteneur devis-grille">
+    <div class="devis-tete section-tete"><p class="surtitre" data-anime>Devis</p><h2 class="titre " data-anime="lignes">Parlons de votre équipe</h2><p data-anime>Trois étapes, une minute : Carole vous rappelle avec une proposition.</p>
+      <p data-anime><a class="lien-fleche lien-clair" href="tel:+33607759323">Appeler 06 07 75 93 23</a></p></div>
+    <div class="fpe" data-module="formulaire-par-etapes">
+      <div class="fpe__carton">
+        <form class="fpe__form" novalidate>
+          <fieldset class="fpe__etape" data-etape="Format">
+            <legend class="fpe__legende"><h3 class="fpe__titre">Quel format vous intéresse ?</h3></legend>
+            <div class="fpe__groupe fpe__cartes" data-libelle="Format">
+              <label class="fpe__carte"><input type="radio" name="format" value="Séances individuelles" required><span class="fpe__icone" aria-hidden="true">1</span><span class="fpe__carte-titre">Séances individuelles</span><span class="fpe__carte-texte">20 à 30 min par personne</span></label><label class="fpe__carte"><input type="radio" name="format" value="Atelier collectif"><span class="fpe__icone" aria-hidden="true">2</span><span class="fpe__carte-titre">Atelier collectif</span><span class="fpe__carte-texte">Pour toute une équipe</span></label><label class="fpe__carte"><input type="radio" name="format" value="Les deux"><span class="fpe__icone" aria-hidden="true">3</span><span class="fpe__carte-titre">Les deux</span><span class="fpe__carte-texte">Séances et ateliers</span></label>
+            </div>
+            <div class="fpe__groupe fpe__puces" data-libelle="Le moment" role="group" aria-label="Le moment">
+              <p class="fpe__libelle">Le moment</p>
+              <label class="fpe__puce"><input type="radio" name="moment" value="Pause méridienne" required><span>Pause méridienne</span></label><label class="fpe__puce"><input type="radio" name="moment" value="Demi-journée"><span>Demi-journée</span></label><label class="fpe__puce"><input type="radio" name="moment" value="Journée"><span>Journée</span></label><label class="fpe__puce"><input type="radio" name="moment" value="Un événement"><span>Un événement</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="fpe__etape" data-etape="Coordonnées">
+            <legend class="fpe__legende"><h3 class="fpe__titre">Vos coordonnées</h3></legend>
+            <div class="fpe__champ"><label for="d-entreprise">Entreprise</label><input id="d-entreprise" name="entreprise" autocomplete="organization" required></div>
+            <div class="fpe__champ"><label for="d-nom">Votre nom</label><input id="d-nom" name="nom" autocomplete="name" required></div>
+            <div class="fpe__champ"><label for="d-email">E-mail</label><input id="d-email" name="email" type="email" autocomplete="email" required></div>
+            <div class="fpe__champ"><label for="d-tel">Téléphone</label><input id="d-tel" name="tel" type="tel" autocomplete="tel" required></div>
+            <div class="fpe__champ"><label for="d-effectif">Nombre de personnes (environ)</label><input id="d-effectif" name="effectif" inputmode="numeric"></div>
+            <label class="fpe__case"><input type="checkbox" name="accord" required data-hors-recap><span>J'accepte que ces informations servent seulement à me répondre. <span class="a-completer">Politique de confidentialité : à compléter</span>.</span></label>
+          </fieldset>
+          <fieldset class="fpe__etape" data-etape="Récapitulatif" data-recap>
+            <legend class="fpe__legende"><h3 class="fpe__titre">Votre demande</h3></legend>
+            <div class="fpe__recap"></div>
+          </fieldset>
+          <div class="fpe__nav"><button type="button" class="bouton bouton--contour" data-precedent>Retour</button><button type="button" class="bouton" data-suivant>Continuer</button><button type="submit" class="bouton">Envoyer la demande</button></div>
+        </form>
+        <div class="fpe__fin" hidden><h3>Demande notée (démonstration)</h3><p data-resume></p><p>Sur le vrai site, Carole vous rappellera avec une proposition. Ici, rien n&#39;a été envoyé.</p><button type="button" class="bouton bouton--contour" data-recommencer>Nouvelle demande</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-logo"><img src="/assets/images/logo-embleme-clair.png" alt="" width="46" height="40"><span>Cap <b>ZEN</b>ergie</span></p>
+      <p>Réflexologue corporelle et énergéticienne</p>
+      <p class="pied-sante">La réflexologie et les soins énergétiques ne remplacent pas un traitement ni un diagnostic médical.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Le cabinet</p>
+      <p>10 avenue Louis Breguet, 78140 Vélizy-Villacoublay<br><a href="tel:+33607759323">06 07 75 93 23</a><br><span class="email" aria-label="E-mail">contact@capzenergie.fr</span></p>
+      <p class="pied-titre">Horaires</p>
+      <p>Mar. 14 h 30 – 18 h · Mer. 14 h 30 – 19 h<br>Jeu. et ven. 10 h 30 – 19 h 30 · Sam. 14 h 30 – 17 h</p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/accompagnements" data-libelle="Accompagnements">Accompagnements</a></li><li><a href="/entreprises" data-libelle="Entreprises" aria-current="page">Entreprises</a></li><li><a href="/carole" data-libelle="Carole">Carole</a></li><li><a href="/seances-et-tarifs" data-libelle="Séances et tarifs">Séances et tarifs</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre Carole</p>
+      <ul><li><a href="https://www.facebook.com/capzenergie/" target="_blank" rel="noopener">Facebook<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li><li><a href="https://www.instagram.com/carole_reflex_energie/" target="_blank" rel="noopener">Instagram<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li><li><a href="https://www.linkedin.com/in/carole-pluche-reflex-capzenergie" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (s&#39;ouvre dans un nouvel onglet)</span></a></li></ul>
+      <p class="pied-titre"><a href="#haut" data-sans-transition>Retour en haut ↑</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Praticienne agréée FFMBE · Réflexologue adhérente au SPR · Membre de l&#39;APS Vélizy</p>
+    <p>TVA non applicable, article 293 B du CGI · SIREN 839 422 193</p>
+    <p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p>
+    <p>Maquette de démonstration : les formulaires, la réservation et la carte cadeau sont simulés.</p>
+    <p>© Cap ZENergie, Carole Pluche</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33607759323">Appeler</a>
+  <a class="bouton" href="/seances-et-tarifs#rendez-vous" data-libelle="Séances et tarifs">Rendez-vous</a>
+</div>
+</body>
+</html>

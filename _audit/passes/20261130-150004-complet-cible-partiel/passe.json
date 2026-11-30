@@ -1,0 +1,16 @@
+{
+ "id": "20261130-150004-complet-cible-partiel",
+ "date": "2026-11-30T15:02:26.622Z",
+ "niveau": "complet",
+ "pages": "/,/seances-et-tarifs",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 16,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}
